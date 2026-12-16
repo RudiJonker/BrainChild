@@ -10,7 +10,9 @@
 - npm `overrides` pins `react-dom` to the same version as `react`; without it `npm install` fails on a web-only peer dependency.
 - Shared state lives in `src/store/GameContext.js` (`useGame()`); saving helpers in `src/store/storage.js`. Category list in `src/questions/categories.js` (keys = JSON file names).
 - Expo Go's floating developer-menu button sits over the top-right corner; it's not part of the app.
-- Build progress: step 1 (setup and theme) and step 2 (Players screen) done.
+- Settings live in the same store (`settings`, `updateSettings`); defaults in `DEFAULT_SETTINGS`. Sound list in `src/audio/sounds.js`.
+- Expo Go warned (Dec 2026) that its next store version will only support SDK 59. Until we upgrade the project, Expo Go auto-update should stay off on the test phone. EAS-built APKs are not affected.
+- Build progress: steps 1–3 done (setup, Players screen, question flow).
 
 ---
 

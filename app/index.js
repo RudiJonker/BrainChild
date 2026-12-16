@@ -1,7 +1,7 @@
 // Players screen (home): add players, pick categories and game length, start.
 
 import { useRef, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
@@ -15,7 +15,8 @@ import Chip from '../src/components/Chip';
 const MIN_PLAYERS = 2;
 
 export default function PlayersScreen() {
-  const { loaded, setup, addPlayer, removePlayer, toggleCategory, setGameLength } = useGame();
+  const { loaded, setup, addPlayer, removePlayer, toggleCategory, setGameLength, startGame } =
+    useGame();
   const [name, setName] = useState('');
   const [message, setMessage] = useState(''); // small hint shown under the input
   const inputRef = useRef(null);
@@ -35,6 +36,15 @@ export default function PlayersScreen() {
     setName('');
     setMessage('');
     inputRef.current?.focus(); // keep the keyboard open to add the next name
+  }
+
+  function handleStart() {
+    const started = startGame();
+    if (!started) {
+      Alert.alert('No questions', 'There are no questions in the chosen categories yet.');
+      return;
+    }
+    router.push('/game');
   }
 
   return (
@@ -158,7 +168,7 @@ export default function PlayersScreen() {
 
       {/* Start button, always visible at the bottom */}
       <View style={styles.footer}>
-        <Button title="Start game" disabled={!canStart} onPress={() => router.push('/game')} />
+        <Button title="Start game" disabled={!canStart} onPress={handleStart} />
       </View>
     </SafeAreaView>
   );
