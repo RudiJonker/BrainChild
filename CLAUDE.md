@@ -21,6 +21,7 @@
 - "No point given" check: Next question / See results asks before moving on when nobody got a point.
 - All popups use the app's own styled dialog (`src/components/Dialog.js`, `useDialog()`), not the plain Android `Alert`.
 - No repeats: a question counts as asked once revealed; ids are saved under `brainchild.asked.v1`. When the chosen categories have too few new questions (20 for a normal game, 25 for "First to 10", which picks up to 50), those categories start over and the game shows a "Fresh start" notice. Settings shows the count and has "Reset asked questions".
+- Logo and icons (my own artwork) live in `assets/brain-child/` (originals in `C:\Projects\brain-child files\BrainChild-Assets`). `app.json` uses them for the app icon, Android adaptive icon (with monochrome layer), splash screen (`expo-splash-screen` plugin) and favicon. `logo.png` sits above "Who's playing?". The launcher icon and splash only show in a real build, not in Expo Go.
 - Build progress: steps 1–6 done (setup, Players screen, question flow, scoring and leaderboard, settings, no-repeat questions). Next: step 7, EAS build of a release APK.
 
 ---

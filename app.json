@@ -5,7 +5,7 @@
     "scheme": "brainchild",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/brain-child/icon.png",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#14172B",
     "ios": {
@@ -15,20 +15,27 @@
     "android": {
       "package": "com.brainchild.app",
       "adaptiveIcon": {
-        "backgroundColor": "#14172B",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/brain-child/adaptive-foreground.png",
+        "monochromeImage": "./assets/brain-child/adaptive-monochrome.png",
+        "backgroundColor": "#14172B"
       }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/brain-child/favicon.png"
     },
     "plugins": [
       "expo-router",
       "expo-status-bar",
       "expo-audio",
-      "expo-font"
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/brain-child/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#14172B"
+        }
+      ]
     ]
   }
 }

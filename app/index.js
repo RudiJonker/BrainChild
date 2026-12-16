@@ -1,7 +1,7 @@
 // Players screen (home): add players, pick categories and game length, start.
 
 import { useRef, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
@@ -64,7 +64,12 @@ export default function PlayersScreen() {
         {/* Header */}
         <View style={styles.header}>
           <View style={{ flex: 1 }}>
-            <Text style={styles.label}>BRAIN CHILD</Text>
+            <Image
+              source={require('../assets/brain-child/logo.png')}
+              style={styles.logo}
+              resizeMode="contain"
+              accessibilityLabel="Brain Child"
+            />
             <Text style={styles.title}>Who’s playing?</Text>
           </View>
           <Pressable
@@ -196,11 +201,9 @@ const styles = StyleSheet.create({
     alignItems: 'flex-start',
     marginTop: spacing.sm,
   },
-  label: {
-    color: colors.accent,
-    fontFamily: fonts.bodyBold,
-    fontSize: 13,
-    letterSpacing: 1.5,
+  logo: {
+    width: 155,
+    height: 34,
   },
   title: {
     color: colors.text,
