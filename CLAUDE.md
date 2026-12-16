@@ -2,6 +2,7 @@
 
 ## Project notes (decisions made during the build)
 
+- Distribution: family-only, shared as a release `.apk` file. Not for the Play Store (revisit only if that ever changes).
 - Project folder is `C:\Projects\brain-child` (no space). `create-expo-app` refuses names with spaces, and spaces in the path can break local Android (Gradle) builds. EAS cloud builds don't care either way.
 - Expo SDK 58, Expo Router. Screens live in `app/` at the project root (not `src/app/`); everything else lives in `src/`.
 - `AGENTS.md` is Expo's own general guidance from the template. Where it mentions TypeScript, `tsc` or `src/app/`, this brief wins: plain JavaScript only, screens in `app/`.
