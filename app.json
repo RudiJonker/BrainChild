@@ -14,6 +14,7 @@
     },
     "android": {
       "package": "com.brainchild.app",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/brain-child/adaptive-foreground.png",
         "monochromeImage": "./assets/brain-child/adaptive-monochrome.png",
