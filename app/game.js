@@ -139,6 +139,12 @@ export default function GameScreen() {
     else startCountdown();
   }
 
+  // Someone answered straight away: stop reading/counting and show the answer
+  function skipToAnswer() {
+    stopQuestion();
+    setPhase('answered');
+  }
+
   function handleNext() {
     stopQuestion();
     if (isLast || !nextQuestion()) {
@@ -160,7 +166,7 @@ export default function GameScreen() {
   }
 
   function handleUndo() {
-    const lastId = game.pointLog[game.pointLog.length - 1];
+    const lastId = game.pointLog[game.pointLog.length - 1]?.playerId;
     if (!lastId) return;
     undoPoint();
     setFlashId(lastId);
@@ -218,15 +224,9 @@ export default function GameScreen() {
         {phase === 'reading' && (
           <View style={styles.statusRow}>
             <Feather name="volume-2" size={18} color={colors.muted} />
-            <Text style={styles.statusText}>Reading question aloud…</Text>
-            <Pressable
-              onPress={readAloud}
-              hitSlop={8}
-              style={({ pressed }) => [styles.smallButton, pressed && { opacity: 0.7 }]}
-            >
-              <Feather name="rotate-ccw" size={14} color={colors.text} />
-              <Text style={styles.smallButtonText}>Repeat</Text>
-            </Pressable>
+            <Text style={styles.statusText}>Reading aloud…</Text>
+            <SmallButton icon="rotate-ccw" label="Repeat" onPress={readAloud} />
+            <SmallButton icon="skip-forward" label="Skip" onPress={skipToAnswer} />
           </View>
         )}
 
@@ -245,6 +245,9 @@ export default function GameScreen() {
                   },
                 ]}
               />
+            </View>
+            <View style={{ marginTop: spacing.md }}>
+              <SmallButton icon="skip-forward" label="Skip to answer" onPress={skipToAnswer} />
             </View>
           </View>
         )}
@@ -274,7 +277,11 @@ export default function GameScreen() {
   // ---------- The screen ----------
 
   const canGoNext = phase === 'timesUp' || phase === 'answered';
-  const canScore = phase !== 'hidden'; // points only after the question is revealed
+  // One point per question: who (if anyone) got the point for this question?
+  const awardedId = game.pointLog.find((p) => p.questionIndex === game.index)?.playerId;
+  const awardedName = game.players.find((p) => p.id === awardedId)?.name;
+  // Points only after the question is revealed, and only until one is given
+  const canScore = phase !== 'hidden' && !awardedId;
   const progress = firstTo ? Math.min(1, topScore / POINTS_TO_WIN) : (game.index + 1) / total;
 
   return (
@@ -311,7 +318,9 @@ export default function GameScreen() {
 
       {/* Scoring */}
       <View style={styles.scoreHeader}>
-        <Text style={styles.scoreLabel}>WHO GOT IT? TAP FOR +1</Text>
+        <Text style={[styles.scoreLabel, awardedName && { color: colors.accent }]} numberOfLines={1}>
+          {awardedName ? `POINT TO ${awardedName.toUpperCase()}` : 'WHO GOT IT? TAP FOR +1'}
+        </Text>
         <Pressable
           onPress={handleUndo}
           disabled={game.pointLog.length === 0}
@@ -327,6 +336,7 @@ export default function GameScreen() {
       <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.grid}>
         {game.players.map((player, index) => {
           const flashing = flashId === player.id;
+          const isAwarded = awardedId === player.id; // got this question's point
           return (
             <Pressable
               key={player.id}
@@ -335,15 +345,15 @@ export default function GameScreen() {
               accessibilityLabel={`Give ${player.name} a point`}
               style={({ pressed }) => [
                 styles.tile,
-                !canScore && { opacity: 0.5 },
-                (pressed || flashing) && styles.tileFlash,
+                !canScore && !isAwarded && { opacity: 0.5 },
+                (pressed || flashing || isAwarded) && styles.tileFlash,
               ]}
             >
               <View style={[styles.dot, { backgroundColor: playerColor(index) }]} />
               <Text style={styles.tileName} numberOfLines={1}>
                 {player.name}
               </Text>
-              <Text style={[styles.tileScore, flashing && { color: colors.accent }]}>
+              <Text style={[styles.tileScore, (flashing || isAwarded) && { color: colors.accent }]}>
                 {game.scores[player.id] || 0}
               </Text>
             </Pressable>
@@ -362,6 +372,20 @@ export default function GameScreen() {
         <Button title="End game" variant="secondary" onPress={confirmEnd} style={{ flex: 1 }} />
       </View>
     </SafeAreaView>
+  );
+}
+
+// A small rounded button with an icon, used for Repeat and Skip
+function SmallButton({ icon, label, onPress }) {
+  return (
+    <Pressable
+      onPress={onPress}
+      hitSlop={6}
+      style={({ pressed }) => [styles.smallButton, pressed && { opacity: 0.7 }]}
+    >
+      <Feather name={icon} size={14} color={colors.text} />
+      <Text style={styles.smallButtonText}>{label}</Text>
+    </Pressable>
   );
 }
 
@@ -547,6 +571,8 @@ const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   scoreLabel: {
+    flexShrink: 1,
+    marginRight: spacing.md,
     color: colors.muted,
     fontFamily: fonts.bodyBold,
     fontSize: 13,

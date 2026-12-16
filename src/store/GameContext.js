@@ -142,7 +142,7 @@ export function GameProvider({ children }) {
       questions,
       index: 0, // which question we're on (0 = the first)
       scores: Object.fromEntries(setup.players.map((p) => [p.id, 0])),
-      pointLog: [], // player ids in the order points were given (for Undo)
+      pointLog: [], // points in the order given: [{ playerId, questionIndex }] (for Undo)
       askedIds: [], // ids of the questions that were revealed
     });
     return true;
@@ -160,23 +160,27 @@ export function GameProvider({ children }) {
     setGame((g) => (g.askedIds.includes(questionId) ? g : { ...g, askedIds: [...g.askedIds, questionId] }));
   }
 
-  // Give a player 1 point
+  // Give a player 1 point. Only one point can be given per question.
   function givePoint(playerId) {
-    setGame((g) => ({
-      ...g,
-      scores: { ...g.scores, [playerId]: (g.scores[playerId] || 0) + 1 },
-      pointLog: [...g.pointLog, playerId],
-    }));
+    setGame((g) => {
+      const alreadyGiven = g.pointLog.some((p) => p.questionIndex === g.index);
+      if (alreadyGiven) return g;
+      return {
+        ...g,
+        scores: { ...g.scores, [playerId]: (g.scores[playerId] || 0) + 1 },
+        pointLog: [...g.pointLog, { playerId, questionIndex: g.index }],
+      };
+    });
   }
 
-  // Take back the last point that was given
+  // Take back the last point that was given (so it can go to someone else)
   function undoPoint() {
     setGame((g) => {
       if (g.pointLog.length === 0) return g;
-      const last = g.pointLog[g.pointLog.length - 1];
+      const { playerId } = g.pointLog[g.pointLog.length - 1];
       return {
         ...g,
-        scores: { ...g.scores, [last]: Math.max(0, g.scores[last] - 1) },
+        scores: { ...g.scores, [playerId]: Math.max(0, g.scores[playerId] - 1) },
         pointLog: g.pointLog.slice(0, -1),
       };
     });
