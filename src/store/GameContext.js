@@ -33,7 +33,14 @@ export const DEFAULT_SETTINGS = {
   answerTime: 5, // seconds
   readAloud: true,
   speechRate: 'normal', // normal or slower
+  difficulties: ['easy', 'medium', 'hard'], // which difficulties to include (at least one)
 };
+
+export const DIFFICULTIES = [
+  { key: 'easy', label: 'Easy' },
+  { key: 'medium', label: 'Medium' },
+  { key: 'hard', label: 'Hard' },
+];
 
 const GameContext = createContext(null);
 
@@ -104,15 +111,28 @@ export function GameProvider({ children }) {
     setSettings((s) => ({ ...s, ...changes }));
   }
 
+  // Turn a difficulty on or off. The last one that's on can't be turned off.
+  function toggleDifficulty(key) {
+    setSettings((s) => {
+      const on = s.difficulties.includes(key);
+      if (on && s.difficulties.length === 1) return s;
+      const difficulties = on
+        ? s.difficulties.filter((d) => d !== key)
+        : DIFFICULTIES.map((d) => d.key).filter((d) => d === key || s.difficulties.includes(d));
+      return { ...s, difficulties };
+    });
+  }
+
   // ---------- The game ----------
 
-  // Start a new game with the current players and choices.
-  // Returns false if there are no questions for the chosen categories.
+  // Start a new game with the current players and choices (scores start at 0).
+  // Returns false if there are no questions for the chosen categories and difficulties.
   function startGame() {
     const firstTo = setup.gameLength === 'firstTo10';
     const questions = pickQuestions(
       setup.categories,
-      firstTo ? MAX_QUESTIONS_FIRST_TO : QUESTIONS_PER_GAME
+      firstTo ? MAX_QUESTIONS_FIRST_TO : QUESTIONS_PER_GAME,
+      settings.difficulties
     );
     if (questions.length === 0) return false;
 
@@ -121,6 +141,9 @@ export function GameProvider({ children }) {
       players: setup.players, // a copy of who is playing this game
       questions,
       index: 0, // which question we're on (0 = the first)
+      scores: Object.fromEntries(setup.players.map((p) => [p.id, 0])),
+      pointLog: [], // player ids in the order points were given (for Undo)
+      askedIds: [], // ids of the questions that were revealed
     });
     return true;
   }
@@ -132,6 +155,33 @@ export function GameProvider({ children }) {
     return true;
   }
 
+  // Remember that a question was shown (for the "from X questions" count)
+  function markRevealed(questionId) {
+    setGame((g) => (g.askedIds.includes(questionId) ? g : { ...g, askedIds: [...g.askedIds, questionId] }));
+  }
+
+  // Give a player 1 point
+  function givePoint(playerId) {
+    setGame((g) => ({
+      ...g,
+      scores: { ...g.scores, [playerId]: (g.scores[playerId] || 0) + 1 },
+      pointLog: [...g.pointLog, playerId],
+    }));
+  }
+
+  // Take back the last point that was given
+  function undoPoint() {
+    setGame((g) => {
+      if (g.pointLog.length === 0) return g;
+      const last = g.pointLog[g.pointLog.length - 1];
+      return {
+        ...g,
+        scores: { ...g.scores, [last]: Math.max(0, g.scores[last] - 1) },
+        pointLog: g.pointLog.slice(0, -1),
+      };
+    });
+  }
+
   const value = {
     loaded,
     setup,
@@ -141,9 +191,13 @@ export function GameProvider({ children }) {
     setGameLength,
     settings,
     updateSettings,
+    toggleDifficulty,
     game,
     startGame,
     nextQuestion,
+    markRevealed,
+    givePoint,
+    undoPoint,
   };
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
 }

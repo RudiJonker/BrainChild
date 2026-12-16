@@ -62,10 +62,13 @@ function shuffle(list) {
   return a;
 }
 
-// Pick up to "count" random questions from the chosen categories.
-export function pickQuestions(categories, count) {
+// Pick up to "count" random questions from the chosen categories,
+// using only the chosen difficulties (easy / medium / hard).
+export function pickQuestions(categories, count, difficulties = ['easy', 'medium', 'hard']) {
   const all = loadAll();
   const keys = categories.includes(MIXED) ? CATEGORIES.map((c) => c.key) : categories;
-  const pool = keys.flatMap((key) => all[key] || []);
+  const pool = keys
+    .flatMap((key) => all[key] || [])
+    .filter((q) => difficulties.includes(q.difficulty.toLowerCase()));
   return shuffle(pool).slice(0, count);
 }

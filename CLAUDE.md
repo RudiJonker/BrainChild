@@ -1,4 +1,4 @@
-# Brain Child: project setup and context
+﻿# Brain Child: project setup and context
 
 ## Project notes (decisions made during the build)
 
@@ -13,7 +13,7 @@
 - Expo Go's floating developer-menu button sits over the top-right corner; it's not part of the app.
 - Settings live in the same store (`settings`, `updateSettings`); defaults in `DEFAULT_SETTINGS`. Sound list in `src/audio/sounds.js`.
 - Expo Go warned (Dec 2026) that its next store version will only support SDK 59. Until we upgrade the project, Expo Go auto-update should stay off on the test phone. EAS-built APKs are not affected.
-- Build progress: steps 1–3 done (setup, Players screen, question flow).
+- Build progress: steps 1â€“3 done (setup, Players screen, question flow).
 
 ---
 
@@ -65,7 +65,7 @@ Top: back button, "Question X of 20" (or the leader's score in "First to 10" mod
 
 The question card goes through these states:
 1. **Hidden**: one big "Reveal question" button with a speaker icon. Nobody, including the host, has seen the question yet.
-2. **Reading**: the question text appears and is **read aloud** with text-to-speech. Show "Reading question aloud…" and a small "Repeat" button that reads it again.
+2. **Reading**: the question text appears and is **read aloud** with text-to-speech. Show "Reading question aloudâ€¦" and a small "Repeat" button that reads it again.
 3. **Countdown**: starts **only after the reading has finished**. Show the seconds left (default 5, configurable) as a large number with a shrinking bar.
 4. **Time's up**: play the chosen time's-up sound, show "Time's up!" and a "Show answer" button.
 5. **Answered**: the answer appears in a highlighted box.
@@ -109,7 +109,7 @@ Dark theme, matching the mockup I approved:
 
 - Player colours, in order: `#FFC845`, `#7FD1C7`, `#F49A7A`, `#A9B8FF`, `#E3A6E8` (repeat if there are more players).
 - Fonts: **Space Grotesk** (headings, numbers and big buttons) and **Inter** (everything else), via `@expo-google-fonts`.
-- Rounded corners (12–20 px), large touch targets (at least 44 px), no emoji in the UI; use line icons (for example from `@expo/vector-icons`).
+- Rounded corners (12â€“20 px), large touch targets (at least 44 px), no emoji in the UI; use line icons (for example from `@expo/vector-icons`).
 - Put the colours and font names in one theme file so they are easy to change.
 
 ---
@@ -144,7 +144,7 @@ Brain Child/
     audio/
       sounds.js             maps sound names to files and plays them
       speech.js             text-to-speech helpers
-    components/             shared UI pieces (buttons, chips, player tiles…)
+    components/             shared UI pieces (buttons, chips, player tilesâ€¦)
   assets/
     questions/              one JSON file per category
       music.json
@@ -177,7 +177,7 @@ One JSON file per category in `assets/questions/`. Each file is an array:
 ]
 ```
 
-- `id`: unique, made from the category prefix plus a number (`music-001`, `sa-014`…)
+- `id`: unique, made from the category prefix plus a number (`music-001`, `sa-014`â€¦)
 - `difficulty`: `easy`, `medium` or `hard` (not used for filtering yet, but keep it)
 - Validate the files when they load. Skip (and log in development) any entry with missing fields or a duplicate id, instead of crashing.
 
@@ -185,7 +185,7 @@ One JSON file per category in `assets/questions/`. Each file is an array:
 - Use only the selected categories (Mixed = all), and pick at random.
 - **No repeats:** store the ids of asked questions on the phone and skip them in future games. When a category runs out, reset its history automatically and tell the host with a small notice.
 
-Create each category file now with 1–2 sample questions so everything works end to end. I will replace them with the full question sets later.
+Create each category file now with 1â€“2 sample questions so everything works end to end. I will replace them with the full question sets later.
 
 ---
 

@@ -1,41 +1,71 @@
 // Question and scoring screen.
 // The question card goes through 5 stages ("phases"):
 //   hidden -> reading -> countdown -> timesUp -> answered
-// (Scoring is added in step 4.)
+// Below it, the host taps a player's tile to give them a point.
 
 import { useEffect, useRef, useState } from 'react';
-import { Alert, Animated, BackHandler, Easing, Pressable, StyleSheet, Text, View } from 'react-native';
+import {
+  Alert,
+  Animated,
+  BackHandler,
+  Easing,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Redirect, router } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
 import { useKeepAwake } from 'expo-keep-awake';
+import * as Haptics from 'expo-haptics';
 
-import { colors, fonts, radius, spacing, touchTarget } from '../src/theme';
-import { useGame } from '../src/store/GameContext';
+import { colors, fonts, playerColor, radius, spacing, touchTarget } from '../src/theme';
+import { useGame, POINTS_TO_WIN } from '../src/store/GameContext';
 import { categoryLabel } from '../src/questions/categories';
 import { speakQuestion, stopSpeaking } from '../src/audio/speech';
 import { playSound, preloadSound } from '../src/audio/sounds';
 import Button from '../src/components/Button';
 
+const FIRST_TO_END_DELAY = 1500; // ms to wait before ending a "First to 10" game (time for Undo)
+
 export default function GameScreen() {
   useKeepAwake(); // keep the screen on during the game
 
-  const { game, settings, nextQuestion } = useGame();
+  const { game, settings, nextQuestion, markRevealed, givePoint, undoPoint } = useGame();
   const [phase, setPhase] = useState('hidden');
   const [secondsLeft, setSecondsLeft] = useState(settings.answerTime);
+  const [flashId, setFlashId] = useState(null); // the player tile that was just tapped
   const timerBar = useRef(new Animated.Value(1)).current; // 1 = full bar, 0 = empty
   const timerRef = useRef(null);
+  const flashRef = useRef(null);
+
+  const firstTo = game?.mode === 'firstTo10';
+  const topScore = game ? Math.max(0, ...Object.values(game.scores)) : 0;
+
+  // Stop everything that's running for the current question
+  function stopQuestion() {
+    stopSpeaking();
+    clearInterval(timerRef.current);
+    timerBar.stopAnimation();
+  }
+
+  function finishGame() {
+    stopQuestion();
+    router.replace('/leaderboard');
+  }
 
   // Load the time's-up sound in advance so it plays instantly
   useEffect(() => {
     preloadSound(settings.sound, settings.dingPitch);
   }, [settings.sound, settings.dingPitch]);
 
-  // When leaving this screen: stop reading and stop the timer
+  // When leaving this screen: stop reading, the timer and the tile highlight
   useEffect(() => {
     return () => {
-      stopSpeaking();
-      clearInterval(timerRef.current);
+      stopQuestion();
+      clearTimeout(flashRef.current);
     };
   }, []);
 
@@ -48,13 +78,20 @@ export default function GameScreen() {
     return () => sub.remove();
   }, []);
 
+  // "First to 10": when someone reaches 10, end the game after a short pause.
+  // If Undo brings them back below 10 in that pause, the game carries on.
+  useEffect(() => {
+    if (!firstTo || topScore < POINTS_TO_WIN) return;
+    const timer = setTimeout(finishGame, FIRST_TO_END_DELAY);
+    return () => clearTimeout(timer);
+  }, [firstTo, topScore]);
+
   // No game in progress (for example after the app reloaded): go home
   if (!game) return <Redirect href="/" />;
 
   const question = game.questions[game.index];
   const total = game.questions.length;
   const isLast = game.index + 1 >= total;
-  const firstTo = game.mode === 'firstTo10';
 
   // ---------- The stages ----------
 
@@ -97,20 +134,9 @@ export default function GameScreen() {
   }
 
   function handleReveal() {
+    markRevealed(question.id);
     if (settings.readAloud) readAloud();
     else startCountdown();
-  }
-
-  // Stop everything that's running for the current question
-  function stopQuestion() {
-    stopSpeaking();
-    clearInterval(timerRef.current);
-    timerBar.stopAnimation();
-  }
-
-  function finishGame() {
-    stopQuestion();
-    router.replace('/leaderboard');
   }
 
   function handleNext() {
@@ -121,6 +147,28 @@ export default function GameScreen() {
     }
     setPhase('hidden');
   }
+
+  // ---------- Scoring ----------
+
+  function handlePoint(playerId) {
+    givePoint(playerId);
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+    // Briefly highlight the tile that was tapped
+    setFlashId(playerId);
+    clearTimeout(flashRef.current);
+    flashRef.current = setTimeout(() => setFlashId(null), 600);
+  }
+
+  function handleUndo() {
+    const lastId = game.pointLog[game.pointLog.length - 1];
+    if (!lastId) return;
+    undoPoint();
+    setFlashId(lastId);
+    clearTimeout(flashRef.current);
+    flashRef.current = setTimeout(() => setFlashId(null), 600);
+  }
+
+  // ---------- Confirmations ----------
 
   function confirmEnd() {
     Alert.alert('End game?', 'Go to the final scores now?', [
@@ -226,6 +274,8 @@ export default function GameScreen() {
   // ---------- The screen ----------
 
   const canGoNext = phase === 'timesUp' || phase === 'answered';
+  const canScore = phase !== 'hidden'; // points only after the question is revealed
+  const progress = firstTo ? Math.min(1, topScore / POINTS_TO_WIN) : (game.index + 1) / total;
 
   return (
     <SafeAreaView style={styles.screen} edges={['top', 'bottom']}>
@@ -240,7 +290,9 @@ export default function GameScreen() {
           <Feather name="chevron-left" size={26} color={colors.muted} />
         </Pressable>
         <Text style={styles.topTitle}>
-          {firstTo ? `Question ${game.index + 1}` : `Question ${game.index + 1} of ${total}`}
+          {firstTo
+            ? `Leader: ${topScore} of ${POINTS_TO_WIN}`
+            : `Question ${game.index + 1} of ${total}`}
         </Text>
         <View style={styles.categoryChip}>
           <Text style={styles.categoryText} numberOfLines={1}>
@@ -249,18 +301,55 @@ export default function GameScreen() {
         </View>
       </View>
 
-      {/* Progress bar (in "First to 10" mode there's no fixed number of questions) */}
+      {/* Progress bar: questions done, or the leader's score in "First to 10" */}
       <View style={styles.progressTrack}>
-        {!firstTo && (
-          <View style={[styles.progressFill, { width: `${((game.index + 1) / total) * 100}%` }]} />
-        )}
+        <View style={[styles.progressFill, { width: `${progress * 100}%` }]} />
       </View>
 
       {/* Question card */}
       <View style={styles.card}>{renderCard()}</View>
 
-      {/* Scoring goes here in step 4 */}
-      <View style={{ flex: 1 }} />
+      {/* Scoring */}
+      <View style={styles.scoreHeader}>
+        <Text style={styles.scoreLabel}>WHO GOT IT? TAP FOR +1</Text>
+        <Pressable
+          onPress={handleUndo}
+          disabled={game.pointLog.length === 0}
+          hitSlop={12}
+          accessibilityLabel="Undo last point"
+        >
+          <Text style={[styles.undoText, game.pointLog.length === 0 && { opacity: 0.35 }]}>
+            Undo
+          </Text>
+        </Pressable>
+      </View>
+
+      <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.grid}>
+        {game.players.map((player, index) => {
+          const flashing = flashId === player.id;
+          return (
+            <Pressable
+              key={player.id}
+              onPress={() => handlePoint(player.id)}
+              disabled={!canScore}
+              accessibilityLabel={`Give ${player.name} a point`}
+              style={({ pressed }) => [
+                styles.tile,
+                !canScore && { opacity: 0.5 },
+                (pressed || flashing) && styles.tileFlash,
+              ]}
+            >
+              <View style={[styles.dot, { backgroundColor: playerColor(index) }]} />
+              <Text style={styles.tileName} numberOfLines={1}>
+                {player.name}
+              </Text>
+              <Text style={[styles.tileScore, flashing && { color: colors.accent }]}>
+                {game.scores[player.id] || 0}
+              </Text>
+            </Pressable>
+          );
+        })}
+      </ScrollView>
 
       {/* Bottom buttons */}
       <View style={styles.bottomRow}>
@@ -328,7 +417,7 @@ const styles = StyleSheet.create({
   },
   card: {
     marginTop: spacing.lg,
-    minHeight: 300,
+    minHeight: 280,
     borderRadius: radius.lg,
     backgroundColor: colors.card,
     padding: spacing.lg,
@@ -336,7 +425,7 @@ const styles = StyleSheet.create({
   // Hidden stage
   revealBox: {
     flex: 1,
-    minHeight: 268,
+    minHeight: 248,
     borderRadius: radius.md,
     borderWidth: 2,
     borderStyle: 'dashed',
@@ -448,6 +537,66 @@ const styles = StyleSheet.create({
     fontFamily: fonts.heading,
     fontSize: 24,
     marginTop: spacing.xs,
+  },
+  // Scoring
+  scoreHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginTop: spacing.xl,
+    marginBottom: spacing.md,
+  },
+  scoreLabel: {
+    color: colors.muted,
+    fontFamily: fonts.bodyBold,
+    fontSize: 13,
+    letterSpacing: 1.2,
+  },
+  undoText: {
+    color: colors.muted,
+    fontFamily: fonts.bodyMedium,
+    fontSize: 15,
+    textDecorationLine: 'underline',
+  },
+  grid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    rowGap: 10,
+    paddingBottom: spacing.sm,
+  },
+  tile: {
+    width: '48.5%',
+    minHeight: 56,
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: spacing.lg,
+    borderRadius: radius.sm,
+    borderWidth: 1.5,
+    borderColor: colors.border,
+    backgroundColor: colors.card,
+  },
+  tileFlash: {
+    borderColor: colors.accent,
+    backgroundColor: colors.border,
+  },
+  dot: {
+    width: 10,
+    height: 10,
+    borderRadius: 5,
+  },
+  tileName: {
+    flex: 1,
+    color: colors.text,
+    fontFamily: fonts.bodyMedium,
+    fontSize: 16,
+    marginLeft: spacing.md,
+  },
+  tileScore: {
+    color: colors.text,
+    fontFamily: fonts.heading,
+    fontSize: 22,
+    marginLeft: spacing.sm,
   },
   bottomRow: {
     flexDirection: 'row',

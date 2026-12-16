@@ -41,7 +41,10 @@ export default function PlayersScreen() {
   function handleStart() {
     const started = startGame();
     if (!started) {
-      Alert.alert('No questions', 'There are no questions in the chosen categories yet.');
+      Alert.alert(
+        'No questions',
+        'There are no questions for the chosen categories and difficulty levels. Try picking more categories, or turn on more difficulty levels in Settings.'
+      );
       return;
     }
     router.push('/game');
