@@ -146,7 +146,21 @@ export default function GameScreen() {
     setPhase('answered');
   }
 
+  // "Next question" / "See results": first check that a point was given
   function handleNext() {
+    const pointGiven = game.pointLog.some((p) => p.questionIndex === game.index);
+    if (pointGiven) {
+      goToNext();
+      return;
+    }
+    // Safety check, in case the host forgot to tap the player who got it right
+    Alert.alert('No point given', 'Nobody got a point for this question. Did someone answer correctly?', [
+      { text: 'Give a point', style: 'cancel' }, // closes the popup so the host can tap a player
+      { text: 'Nobody knew it', onPress: goToNext },
+    ]);
+  }
+
+  function goToNext() {
     stopQuestion();
     if (isLast || !nextQuestion()) {
       finishGame();
