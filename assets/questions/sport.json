@@ -1,0 +1,16 @@
+[
+  {
+    "id": "sport-001",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "How many players does each team have on the field in a game of soccer?",
+    "answer": "11"
+  },
+  {
+    "id": "sport-002",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which country won the 2019 Rugby World Cup in Japan?",
+    "answer": "South Africa"
+  }
+]

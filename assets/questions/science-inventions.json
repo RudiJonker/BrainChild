@@ -1,0 +1,16 @@
+[
+  {
+    "id": "sci-001",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au"
+  },
+  {
+    "id": "sci-002",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "In which year was the first iPhone released?",
+    "answer": "2007"
+  }
+]

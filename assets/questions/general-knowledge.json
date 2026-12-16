@@ -1,0 +1,16 @@
+[
+  {
+    "id": "gk-001",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many sides does a hexagon have?",
+    "answer": "Six"
+  },
+  {
+    "id": "gk-002",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What colour do you get when you mix blue and yellow?",
+    "answer": "Green"
+  }
+]

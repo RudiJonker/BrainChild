@@ -1,0 +1,16 @@
+[
+  {
+    "id": "sa-001",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the nickname of South Africa's national cricket team?",
+    "answer": "The Proteas"
+  },
+  {
+    "id": "sa-002",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Name South Africa's three capital cities.",
+    "answer": "Pretoria, Cape Town and Bloemfontein"
+  }
+]

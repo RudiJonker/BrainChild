@@ -1,0 +1,16 @@
+[
+  {
+    "id": "music-001",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released the album \"21\", featuring the song \"Rolling in the Deep\"?",
+    "answer": "Adele"
+  },
+  {
+    "id": "music-002",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which artist released the 2019 hit \"Blinding Lights\"?",
+    "answer": "The Weeknd"
+  }
+]

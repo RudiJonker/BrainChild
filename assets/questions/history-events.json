@@ -1,0 +1,16 @@
+[
+  {
+    "id": "hist-001",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which wall in Germany fell in 1989?",
+    "answer": "The Berlin Wall"
+  },
+  {
+    "id": "hist-002",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which country hosted the 2012 Summer Olympics?",
+    "answer": "The United Kingdom (London)"
+  }
+]

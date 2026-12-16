@@ -1,0 +1,16 @@
+[
+  {
+    "id": "geo-001",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital city of Australia?",
+    "answer": "Canberra"
+  },
+  {
+    "id": "geo-002",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the longest river in Africa?",
+    "answer": "The Nile"
+  }
+]

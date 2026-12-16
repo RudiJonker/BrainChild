@@ -1,0 +1,16 @@
+[
+  {
+    "id": "film-001",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In the series \"Stranger Things\", what is the name of the girl with psychokinetic powers?",
+    "answer": "Eleven"
+  },
+  {
+    "id": "film-002",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Disney film features the song \"Let It Go\"?",
+    "answer": "Frozen"
+  }
+]
