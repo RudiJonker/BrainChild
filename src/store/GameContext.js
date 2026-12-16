@@ -42,6 +42,16 @@ export const DIFFICULTIES = [
   { key: 'hard', label: 'Hard' },
 ];
 
+export const ANSWER_TIMES = [5, 10, 15]; // seconds
+
+// Turn one difficulty on or off in a list. The last one that's on stays on.
+export function toggleDifficultyIn(current, key) {
+  const on = current.includes(key);
+  if (on && current.length === 1) return current;
+  if (on) return current.filter((d) => d !== key);
+  return DIFFICULTIES.map((d) => d.key).filter((d) => d === key || current.includes(d));
+}
+
 const GameContext = createContext(null);
 
 export function GameProvider({ children }) {
@@ -111,17 +121,6 @@ export function GameProvider({ children }) {
     setSettings((s) => ({ ...s, ...changes }));
   }
 
-  // Turn a difficulty on or off. The last one that's on can't be turned off.
-  function toggleDifficulty(key) {
-    setSettings((s) => {
-      const on = s.difficulties.includes(key);
-      if (on && s.difficulties.length === 1) return s;
-      const difficulties = on
-        ? s.difficulties.filter((d) => d !== key)
-        : DIFFICULTIES.map((d) => d.key).filter((d) => d === key || s.difficulties.includes(d));
-      return { ...s, difficulties };
-    });
-  }
 
   // ---------- The game ----------
 
@@ -195,7 +194,6 @@ export function GameProvider({ children }) {
     setGameLength,
     settings,
     updateSettings,
-    toggleDifficulty,
     game,
     startGame,
     nextQuestion,

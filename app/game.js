@@ -21,6 +21,7 @@ import { Feather } from '@expo/vector-icons';
 import { useKeepAwake } from 'expo-keep-awake';
 import * as Haptics from 'expo-haptics';
 
+import { goBack } from '../src/navigation';
 import { colors, fonts, playerColor, radius, spacing, touchTarget } from '../src/theme';
 import { useGame, POINTS_TO_WIN } from '../src/store/GameContext';
 import { categoryLabel } from '../src/questions/categories';
@@ -191,7 +192,7 @@ export default function GameScreen() {
         style: 'destructive',
         onPress: () => {
           stopQuestion();
-          router.back();
+          goBack();
         },
       },
     ]);

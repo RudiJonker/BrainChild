@@ -15,7 +15,10 @@
 - Expo Go warned (Dec 2026) that its next store version will only support SDK 59. Until we upgrade the project, Expo Go auto-update should stay off on the test phone. EAS-built APKs are not affected.
 - Difficulty filter (added at my request): `settings.difficulties` (easy/medium/hard, at least one stays on), applied in `pickQuestions`. The on/off switches go on the Settings screen.
 - Never edit files with PowerShell `Get-Content`/`Set-Content`: it garbles UTF-8 characters such as "–" and "’". Use the editor tools or Node instead.
-- Build progress: steps 1–4 done (setup, Players screen, question flow, scoring and leaderboard).
+- Game rules added at my request: only one point per question (Undo frees it up); Skip buttons while reading and during the countdown jump straight to the answer.
+- Settings screen edits a draft; Save stores it, leaving with unsaved changes asks to discard. `goBack()` in `src/navigation.js` falls back to the Players screen when there's no screen behind.
+- Testing tip: open a screen directly with `adb shell am start -a android.intent.action.VIEW -d "exp://<PC-IP>:8081/--/settings"` (Expo Go's floating button covers the gear icon).
+- Build progress: steps 1–5 done (setup, Players screen, question flow, scoring and leaderboard, settings).
 
 ---
 
