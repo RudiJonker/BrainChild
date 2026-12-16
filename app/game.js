@@ -344,6 +344,14 @@ export default function GameScreen() {
         <View style={[styles.progressFill, { width: `${progress * 100}%` }]} />
       </View>
 
+      {/* Notice when categories had to start over (shown until the first reveal) */}
+      {game.notice && game.index === 0 && phase === 'hidden' && (
+        <View style={styles.notice}>
+          <Feather name="refresh-cw" size={16} color={colors.chip} />
+          <Text style={styles.noticeText}>{game.notice}</Text>
+        </View>
+      )}
+
       {/* Question card */}
       <View style={styles.card}>{renderCard()}</View>
 
@@ -469,6 +477,23 @@ const styles = StyleSheet.create({
     height: '100%',
     borderRadius: 3,
     backgroundColor: colors.accent,
+  },
+  notice: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    marginTop: spacing.md,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: radius.sm,
+    backgroundColor: colors.card,
+  },
+  noticeText: {
+    flex: 1,
+    color: colors.muted,
+    fontFamily: fonts.body,
+    fontSize: 13,
+    lineHeight: 18,
   },
   card: {
     marginTop: spacing.lg,

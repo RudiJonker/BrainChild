@@ -6,15 +6,9 @@ import { Redirect, router } from 'expo-router';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 
 import { colors, fonts, playerColor, radius, spacing } from '../src/theme';
-import { useGame } from '../src/store/GameContext';
+import { useGame, joinNames } from '../src/store/GameContext';
 import Button from '../src/components/Button';
 import { useDialog } from '../src/components/Dialog';
-
-// "Cam", "Cam & Josh", "Cam, Josh & Ninx"
-function joinNames(names) {
-  if (names.length <= 1) return names.join('');
-  return `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
-}
 
 function plural(count, word) {
   return `${count} ${word}${count === 1 ? '' : 's'}`;

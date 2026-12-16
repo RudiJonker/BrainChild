@@ -1,20 +1,25 @@
 // The game store: one shared place for the players, game choices, settings
 // and the game in progress. Every screen can read it with useGame().
-// The setup and the settings are saved on the phone; the game in progress is not.
+// The setup, the settings and the list of asked questions are saved on the phone;
+// the game in progress is not.
 
 import { createContext, useContext, useEffect, useState } from 'react';
 import { loadJSON, saveJSON } from './storage';
-import { CATEGORIES, MIXED } from '../questions/categories';
-import { pickQuestions } from '../questions';
+import { CATEGORIES, MIXED, categoryLabel } from '../questions/categories';
+import { pickQuestions, questionIdsIn } from '../questions';
 
 const SETUP_KEY = 'brainchild.setup.v1';
 const SETTINGS_KEY = 'brainchild.settings.v1';
+const ASKED_KEY = 'brainchild.asked.v1'; // ids of questions asked in earlier games
 
 export const MAX_PLAYERS = 12;
 export const MAX_NAME_LENGTH = 20;
 export const QUESTIONS_PER_GAME = 20;
 export const POINTS_TO_WIN = 10;
-const MAX_QUESTIONS_FIRST_TO = 200; // "First to 10" just keeps going until someone wins
+// "First to 10" has no fixed length: pick up to 50 questions, and only start
+// categories over if fewer than 25 new ones are left.
+const FIRST_TO_MAX_QUESTIONS = 50;
+const FIRST_TO_MIN_NEW = 25;
 
 export const GAME_LENGTHS = [
   { value: 'questions20', label: `${QUESTIONS_PER_GAME} questions` },
@@ -58,17 +63,21 @@ export function GameProvider({ children }) {
   const [setup, setSetup] = useState(DEFAULT_SETUP);
   const [settings, setSettings] = useState(DEFAULT_SETTINGS);
   const [loaded, setLoaded] = useState(false);
+  const [askedIds, setAskedIds] = useState([]); // questions asked in earlier games
   const [game, setGame] = useState(null); // the game in progress (null = no game)
 
   // Load the saved setup and settings once, when the app starts
   useEffect(() => {
-    Promise.all([loadJSON(SETUP_KEY, DEFAULT_SETUP), loadJSON(SETTINGS_KEY, DEFAULT_SETTINGS)]).then(
-      ([savedSetup, savedSettings]) => {
-        setSetup({ ...DEFAULT_SETUP, ...savedSetup });
-        setSettings({ ...DEFAULT_SETTINGS, ...savedSettings });
-        setLoaded(true);
-      }
-    );
+    Promise.all([
+      loadJSON(SETUP_KEY, DEFAULT_SETUP),
+      loadJSON(SETTINGS_KEY, DEFAULT_SETTINGS),
+      loadJSON(ASKED_KEY, []),
+    ]).then(([savedSetup, savedSettings, savedAsked]) => {
+      setSetup({ ...DEFAULT_SETUP, ...savedSetup });
+      setSettings({ ...DEFAULT_SETTINGS, ...savedSettings });
+      setAskedIds(Array.isArray(savedAsked) ? savedAsked : []);
+      setLoaded(true);
+    });
   }, []);
 
   // Save whenever something changes (but not before loading has finished)
@@ -78,6 +87,9 @@ export function GameProvider({ children }) {
   useEffect(() => {
     if (loaded) saveJSON(SETTINGS_KEY, settings);
   }, [settings, loaded]);
+  useEffect(() => {
+    if (loaded) saveJSON(ASKED_KEY, askedIds);
+  }, [askedIds, loaded]);
 
   // ---------- Players and game choices ----------
 
@@ -122,18 +134,38 @@ export function GameProvider({ children }) {
   }
 
 
+  // Forget which questions were asked, so all of them can come up again
+  function resetAskedQuestions() {
+    setAskedIds([]);
+  }
+
   // ---------- The game ----------
 
   // Start a new game with the current players and choices (scores start at 0).
   // Returns false if there are no questions for the chosen categories and difficulties.
   function startGame() {
     const firstTo = setup.gameLength === 'firstTo10';
-    const questions = pickQuestions(
-      setup.categories,
-      firstTo ? MAX_QUESTIONS_FIRST_TO : QUESTIONS_PER_GAME,
-      settings.difficulties
-    );
+    const { questions, resetCategories } = pickQuestions({
+      categories: setup.categories,
+      count: firstTo ? FIRST_TO_MAX_QUESTIONS : QUESTIONS_PER_GAME,
+      minCount: firstTo ? FIRST_TO_MIN_NEW : QUESTIONS_PER_GAME,
+      difficulties: settings.difficulties,
+      askedIds,
+    });
     if (questions.length === 0) return false;
+
+    // Categories that ran out of new questions start over: clear their history
+    // and prepare a small notice for the host.
+    let notice = null;
+    if (resetCategories.length > 0) {
+      const ids = questionIdsIn(resetCategories);
+      setAskedIds((list) => list.filter((id) => !ids.has(id)));
+      const names = resetCategories.map((key) => categoryLabel(key, { short: true }));
+      notice =
+        resetCategories.length === CATEGORIES.length
+          ? 'Fresh start: you’ve been through the questions, so some may come up again.'
+          : `Fresh start for ${joinNames(names)}: some questions may come up again.`;
+    }
 
     setGame({
       mode: setup.gameLength,
@@ -142,7 +174,8 @@ export function GameProvider({ children }) {
       index: 0, // which question we're on (0 = the first)
       scores: Object.fromEntries(setup.players.map((p) => [p.id, 0])),
       pointLog: [], // points in the order given: [{ playerId, questionIndex }] (for Undo)
-      askedIds: [], // ids of the questions that were revealed
+      askedIds: [], // ids of the questions revealed in this game
+      notice, // shown at the start of the game if categories started over
     });
     return true;
   }
@@ -154,9 +187,11 @@ export function GameProvider({ children }) {
     return true;
   }
 
-  // Remember that a question was shown (for the "from X questions" count)
+  // Remember that a question was shown: for this game's "from X questions" count,
+  // and in the saved history so it doesn't come up in later games
   function markRevealed(questionId) {
     setGame((g) => (g.askedIds.includes(questionId) ? g : { ...g, askedIds: [...g.askedIds, questionId] }));
+    setAskedIds((list) => (list.includes(questionId) ? list : [...list, questionId]));
   }
 
   // Give a player 1 point. Only one point can be given per question.
@@ -194,6 +229,8 @@ export function GameProvider({ children }) {
     setGameLength,
     settings,
     updateSettings,
+    askedIds,
+    resetAskedQuestions,
     game,
     startGame,
     nextQuestion,
@@ -202,6 +239,12 @@ export function GameProvider({ children }) {
     undoPoint,
   };
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
+}
+
+// "Music", "Music & Sport", "Music, Sport & Science"
+export function joinNames(names) {
+  if (names.length <= 1) return names.join('');
+  return `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
 }
 
 // Use this in any screen to get the game store

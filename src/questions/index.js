@@ -62,13 +62,55 @@ function shuffle(list) {
   return a;
 }
 
-// Pick up to "count" random questions from the chosen categories,
-// using only the chosen difficulties (easy / medium / hard).
-export function pickQuestions(categories, count, difficulties = ['easy', 'medium', 'hard']) {
+// Pick random questions for a game.
+//   categories:   the chosen category keys (or [MIXED] for all)
+//   count:        how many questions we'd like
+//   minCount:     if fewer NEW questions than this are left, start categories over
+//   difficulties: which levels to use (easy / medium / hard)
+//   askedIds:     ids of questions asked in earlier games (these are skipped)
+// Returns { questions, resetCategories }. "resetCategories" lists the categories
+// that had to start over, so their history can be cleared and the host told.
+export function pickQuestions({
+  categories,
+  count,
+  minCount = count,
+  difficulties = ['easy', 'medium', 'hard'],
+  askedIds = [],
+}) {
   const all = loadAll();
+  const asked = new Set(askedIds);
   const keys = categories.includes(MIXED) ? CATEGORIES.map((c) => c.key) : categories;
-  const pool = keys
-    .flatMap((key) => all[key] || [])
-    .filter((q) => difficulties.includes(q.difficulty.toLowerCase()));
-  return shuffle(pool).slice(0, count);
+
+  // The questions in each category that match the chosen difficulties
+  const eligible = {};
+  for (const key of keys) {
+    eligible[key] = (all[key] || []).filter((q) => difficulties.includes(q.difficulty.toLowerCase()));
+  }
+
+  // First choice: questions that haven't been asked before
+  const fresh = keys.flatMap((key) => eligible[key].filter((q) => !asked.has(q.id)));
+  let questions = shuffle(fresh).slice(0, count);
+  let resetCategories = [];
+
+  // Not enough new ones left: start over the categories that have asked questions,
+  // and top up with those (new questions still come first).
+  if (questions.length < minCount) {
+    resetCategories = keys.filter((key) => eligible[key].some((q) => asked.has(q.id)));
+    const repeats = resetCategories.flatMap((key) => eligible[key].filter((q) => asked.has(q.id)));
+    questions = [...questions, ...shuffle(repeats).slice(0, count - questions.length)];
+  }
+
+  return { questions, resetCategories };
+}
+
+// All question ids in the given categories (used to clear their history)
+export function questionIdsIn(keys) {
+  const all = loadAll();
+  return new Set(keys.flatMap((key) => (all[key] || []).map((q) => q.id)));
+}
+
+// How many questions the app has in total
+export function totalQuestionCount() {
+  const all = loadAll();
+  return Object.values(all).reduce((sum, list) => sum + list.length, 0);
 }

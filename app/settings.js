@@ -1,5 +1,6 @@
-// Settings: time's-up sound, ding pitch, answer time, difficulty and read-aloud.
-// Changes are kept in a "draft" until you tap Save.
+// Settings: time's-up sound, ding pitch, answer time, difficulty, read-aloud
+// and question history. Changes are kept in a "draft" until you tap Save
+// (except "Reset asked questions", which happens straight away after confirming).
 
 import { useEffect, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
@@ -12,6 +13,7 @@ import { colors, fonts, radius, spacing, touchTarget } from '../src/theme';
 import { useGame, ANSWER_TIMES, DIFFICULTIES, toggleDifficultyIn } from '../src/store/GameContext';
 import { PITCHES, SOUND_OPTIONS, playSound } from '../src/audio/sounds';
 import { speakQuestion, stopSpeaking } from '../src/audio/speech';
+import { totalQuestionCount } from '../src/questions';
 import Button from '../src/components/Button';
 import Segmented from '../src/components/Segmented';
 import { useDialog } from '../src/components/Dialog';
@@ -22,11 +24,12 @@ const SPEECH_SPEEDS = [
 ];
 
 export default function SettingsScreen() {
-  const { settings, updateSettings } = useGame();
+  const { settings, updateSettings, askedIds, resetAskedQuestions } = useGame();
   const showDialog = useDialog();
   const [draft, setDraft] = useState(settings); // the settings being edited
   const changed = JSON.stringify(draft) !== JSON.stringify(settings);
 
+  const total = totalQuestionCount();
   const soundHasPitch = SOUND_OPTIONS.find((s) => s.key === draft.sound)?.hasPitch;
 
   function change(changes) {
@@ -48,6 +51,18 @@ export default function SettingsScreen() {
   function pickSpeed(key) {
     change({ speechRate: key });
     speakQuestion('This is how the questions will sound.', { slower: key === 'slower' });
+  }
+
+  function confirmResetHistory() {
+    showDialog({
+      icon: 'refresh-cw',
+      title: 'Reset asked questions?',
+      message: 'All questions can come up again, including ones you’ve already played.',
+      buttons: [
+        { text: 'Cancel', style: 'cancel' },
+        { text: 'Reset', style: 'destructive', onPress: resetAskedQuestions },
+      ],
+    });
   }
 
   function handleSave() {
@@ -189,6 +204,27 @@ export default function SettingsScreen() {
             />
           </>
         )}
+
+        {/* Question history */}
+        <Text style={styles.sectionLabel}>QUESTION HISTORY</Text>
+        <View style={styles.historyBox}>
+          <Text style={styles.historyText}>
+            <Text style={styles.historyCount}>{Math.min(askedIds.length, total)}</Text> of {total}{' '}
+            questions asked so far. They won’t come up again until a category runs out.
+          </Text>
+          <Pressable
+            onPress={confirmResetHistory}
+            disabled={askedIds.length === 0}
+            style={({ pressed }) => [
+              styles.resetButton,
+              askedIds.length === 0 && { opacity: 0.4 },
+              pressed && { opacity: 0.7 },
+            ]}
+          >
+            <Feather name="refresh-cw" size={16} color={colors.timesUp} />
+            <Text style={styles.resetText}>Reset asked questions</Text>
+          </Pressable>
+        </View>
       </ScrollView>
 
       {/* Save */}
@@ -312,6 +348,38 @@ const styles = StyleSheet.create({
   switchText: {
     color: colors.text,
     fontFamily: fonts.bodyMedium,
+    fontSize: 15,
+  },
+  historyBox: {
+    borderRadius: radius.sm,
+    backgroundColor: colors.card,
+    padding: spacing.lg,
+  },
+  historyText: {
+    color: colors.muted,
+    fontFamily: fonts.body,
+    fontSize: 14,
+    lineHeight: 20,
+  },
+  historyCount: {
+    color: colors.text,
+    fontFamily: fonts.heading,
+    fontSize: 16,
+  },
+  resetButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.sm,
+    minHeight: 48,
+    marginTop: spacing.md,
+    borderRadius: radius.sm,
+    borderWidth: 1.5,
+    borderColor: colors.timesUp,
+  },
+  resetText: {
+    color: colors.timesUp,
+    fontFamily: fonts.bodyBold,
     fontSize: 15,
   },
   footer: {
