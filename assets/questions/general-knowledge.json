@@ -3,14 +3,560 @@
     "id": "gk-001",
     "category": "General Knowledge",
     "difficulty": "easy",
-    "question": "How many sides does a hexagon have?",
-    "answer": "Six"
+    "question": "How many days are there in a leap year?",
+    "answer": "Three hundred and sixty-six"
   },
   {
     "id": "gk-002",
     "category": "General Knowledge",
-    "difficulty": "medium",
-    "question": "What colour do you get when you mix blue and yellow?",
+    "difficulty": "easy",
+    "question": "How many sides does a hexagon have?",
+    "answer": "Six"
+  },
+  {
+    "id": "gk-003",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which colour do you get when you mix blue and yellow?",
     "answer": "Green"
+  },
+  {
+    "id": "gk-004",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "According to the saying, which fruit a day keeps the doctor away?",
+    "answer": "An apple"
+  },
+  {
+    "id": "gk-005",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is a baby kangaroo called?",
+    "answer": "A joey"
+  },
+  {
+    "id": "gk-006",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is a group of lions called?",
+    "answer": "A pride"
+  },
+  {
+    "id": "gk-007",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What do caterpillars turn into?",
+    "answer": "Butterflies or moths"
+  },
+  {
+    "id": "gk-008",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the name of Mario's brother in the Nintendo games?",
+    "answer": "Luigi"
+  },
+  {
+    "id": "gk-009",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which block-building video game was created by Mojang?",
+    "answer": "Minecraft"
+  },
+  {
+    "id": "gk-010",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "In which video game do players jump out of a Battle Bus?",
+    "answer": "Fortnite"
+  },
+  {
+    "id": "gk-011",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What colour is a ruby?",
+    "answer": "Red"
+  },
+  {
+    "id": "gk-012",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many letters are there in the English alphabet?",
+    "answer": "Twenty-six"
+  },
+  {
+    "id": "gk-013",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which month has twenty-eight days in a normal year?",
+    "answer": "February"
+  },
+  {
+    "id": "gk-014",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which white bird is a symbol of peace?",
+    "answer": "The dove"
+  },
+  {
+    "id": "gk-015",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What do you call a shape with three sides?",
+    "answer": "A triangle"
+  },
+  {
+    "id": "gk-016",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What does a thermometer measure?",
+    "answer": "Temperature"
+  },
+  {
+    "id": "gk-017",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the main ingredient in guacamole?",
+    "answer": "Avocado"
+  },
+  {
+    "id": "gk-018",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "From which country does sushi come?",
+    "answer": "Japan"
+  },
+  {
+    "id": "gk-019",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which coffee drink is made with espresso and a thick layer of milk foam?",
+    "answer": "Cappuccino"
+  },
+  {
+    "id": "gk-020",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which app made short dance videos hugely popular around 2020?",
+    "answer": "TikTok"
+  },
+  {
+    "id": "gk-021",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which app has a white ghost on a yellow background as its logo?",
+    "answer": "Snapchat"
+  },
+  {
+    "id": "gk-022",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "In text messages, what do the letters L O L stand for?",
+    "answer": "Laugh out loud"
+  },
+  {
+    "id": "gk-023",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many legs does an insect have?",
+    "answer": "Six"
+  },
+  {
+    "id": "gk-024",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is a baby frog called?",
+    "answer": "A tadpole"
+  },
+  {
+    "id": "gk-025",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which colour do you get when you mix red and white?",
+    "answer": "Pink"
+  },
+  {
+    "id": "gk-026",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "On which date is Christmas Day?",
+    "answer": "25 December"
+  },
+  {
+    "id": "gk-027",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the name of Ash's yellow Pokémon partner?",
+    "answer": "Pikachu"
+  },
+  {
+    "id": "gk-028",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "In which board game do you buy properties and collect rent?",
+    "answer": "Monopoly"
+  },
+  {
+    "id": "gk-029",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Who lives at the North Pole and delivers presents at Christmas?",
+    "answer": "Father Christmas, or Santa Claus"
+  },
+  {
+    "id": "gk-030",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which of Santa's reindeer has a shiny red nose?",
+    "answer": "Rudolph"
+  },
+  {
+    "id": "gk-031",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which sea creature has eight arms?",
+    "answer": "The octopus"
+  },
+  {
+    "id": "gk-032",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many wheels does a tricycle have?",
+    "answer": "Three"
+  },
+  {
+    "id": "gk-033",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many seconds are there in one hour?",
+    "answer": "Three thousand six hundred"
+  },
+  {
+    "id": "gk-034",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many months of the year have thirty-one days?",
+    "answer": "Seven"
+  },
+  {
+    "id": "gk-035",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many squares are there on a chessboard?",
+    "answer": "Sixty-four"
+  },
+  {
+    "id": "gk-036",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "In chess, which piece can only move diagonally?",
+    "answer": "The bishop"
+  },
+  {
+    "id": "gk-037",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What do you call a word that reads the same backwards, like \"level\"?",
+    "answer": "A palindrome"
+  },
+  {
+    "id": "gk-038",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which Hindu festival is known as the festival of lights?",
+    "answer": "Diwali"
+  },
+  {
+    "id": "gk-039",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which nut is the main ingredient of marzipan?",
+    "answer": "Almonds"
+  },
+  {
+    "id": "gk-040",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which word game uses letter tiles with different point values?",
+    "answer": "Scrabble"
+  },
+  {
+    "id": "gk-041",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which number does the Roman numeral L stand for?",
+    "answer": "Fifty"
+  },
+  {
+    "id": "gk-042",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is an eight-sided shape called?",
+    "answer": "An octagon"
+  },
+  {
+    "id": "gk-043",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the plural of mouse?",
+    "answer": "Mice"
+  },
+  {
+    "id": "gk-044",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which star sign is represented by a lion?",
+    "answer": "Leo"
+  },
+  {
+    "id": "gk-045",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which star sign is represented by a set of scales?",
+    "answer": "Libra"
+  },
+  {
+    "id": "gk-046",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which wedding anniversary is celebrated after twenty-five years?",
+    "answer": "Silver"
+  },
+  {
+    "id": "gk-047",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many years are there in a millennium?",
+    "answer": "One thousand"
+  },
+  {
+    "id": "gk-048",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which sports brand has a logo called the swoosh?",
+    "answer": "Nike"
+  },
+  {
+    "id": "gk-049",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which car brand has a prancing horse as its logo?",
+    "answer": "Ferrari"
+  },
+  {
+    "id": "gk-050",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which car brand has four linked rings as its logo?",
+    "answer": "Audi"
+  },
+  {
+    "id": "gk-051",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which coffee chain has a green mermaid as its logo?",
+    "answer": "Starbucks"
+  },
+  {
+    "id": "gk-052",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the word for a word with the opposite meaning of another word?",
+    "answer": "An antonym"
+  },
+  {
+    "id": "gk-053",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What do you call a person who doesn't eat meat or fish?",
+    "answer": "A vegetarian"
+  },
+  {
+    "id": "gk-054",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the main language spoken in Brazil?",
+    "answer": "Portuguese"
+  },
+  {
+    "id": "gk-055",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the main ingredient of hummus?",
+    "answer": "Chickpeas"
+  },
+  {
+    "id": "gk-056",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which Italian dish is made of layers of flat pasta, meat sauce and cheese?",
+    "answer": "Lasagne"
+  },
+  {
+    "id": "gk-057",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "In which card game do players try to get as close to twenty-one as possible?",
+    "answer": "Blackjack"
+  },
+  {
+    "id": "gk-058",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many cards are there in a standard deck, without jokers?",
+    "answer": "Fifty-two"
+  },
+  {
+    "id": "gk-059",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which Danish company makes colourful plastic building bricks?",
+    "answer": "Lego"
+  },
+  {
+    "id": "gk-060",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "In slang, what does \"GOAT\" stand for?",
+    "answer": "Greatest of all time"
+  },
+  {
+    "id": "gk-061",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What does \"FOMO\" stand for?",
+    "answer": "Fear of missing out"
+  },
+  {
+    "id": "gk-062",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is a baby goat called?",
+    "answer": "A kid"
+  },
+  {
+    "id": "gk-063",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which black and white animal eats mostly bamboo?",
+    "answer": "The giant panda"
+  },
+  {
+    "id": "gk-064",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "In which country did the ancient Olympic Games begin?",
+    "answer": "Greece"
+  },
+  {
+    "id": "gk-065",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which spice, made from crocus flowers, is the most expensive by weight?",
+    "answer": "Saffron"
+  },
+  {
+    "id": "gk-066",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a group of crows called?",
+    "answer": "A murder"
+  },
+  {
+    "id": "gk-067",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which number does the Roman numeral M stand for?",
+    "answer": "One thousand"
+  },
+  {
+    "id": "gk-068",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the word for an extreme fear of spiders?",
+    "answer": "Arachnophobia"
+  },
+  {
+    "id": "gk-069",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the square root of one hundred and forty-four?",
+    "answer": "Twelve"
+  },
+  {
+    "id": "gk-070",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "On a standard dice, what do the numbers on opposite sides always add up to?",
+    "answer": "Seven"
+  },
+  {
+    "id": "gk-071",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which wedding anniversary is celebrated after sixty years?",
+    "answer": "Diamond"
+  },
+  {
+    "id": "gk-072",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a group of owls called?",
+    "answer": "A parliament"
+  },
+  {
+    "id": "gk-073",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which is the only letter of the alphabet that does not appear in any US state name?",
+    "answer": "Q"
+  },
+  {
+    "id": "gk-074",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which language has the most native speakers in the world?",
+    "answer": "Mandarin Chinese"
+  },
+  {
+    "id": "gk-075",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the only mammal that can truly fly?",
+    "answer": "The bat"
+  },
+  {
+    "id": "gk-076",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which fruit has its seeds on the outside?",
+    "answer": "The strawberry"
+  },
+  {
+    "id": "gk-077",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "From which country does Gouda cheese come?",
+    "answer": "The Netherlands"
+  },
+  {
+    "id": "gk-078",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a baby swan called?",
+    "answer": "A cygnet"
+  },
+  {
+    "id": "gk-079",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the value of pi to two decimal places?",
+    "answer": "3.14"
+  },
+  {
+    "id": "gk-080",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "How many zeros are there in one million?",
+    "answer": "Six"
   }
 ]

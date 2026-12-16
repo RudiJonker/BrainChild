@@ -3,14 +3,560 @@
     "id": "sport-001",
     "category": "Sport",
     "difficulty": "easy",
-    "question": "How many players does each team have on the field in a game of soccer?",
-    "answer": "11"
+    "question": "How many players does a soccer team have on the field?",
+    "answer": "Eleven"
   },
   {
     "id": "sport-002",
     "category": "Sport",
-    "difficulty": "medium",
-    "question": "Which country won the 2019 Rugby World Cup in Japan?",
+    "difficulty": "easy",
+    "question": "How many players does a rugby union team have on the field?",
+    "answer": "Fifteen"
+  },
+  {
+    "id": "sport-003",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which country won the 2022 FIFA World Cup in Qatar?",
+    "answer": "Argentina"
+  },
+  {
+    "id": "sport-004",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which Jamaican sprinter set the 100 metres world record of nine point five eight seconds in 2009?",
+    "answer": "Usain Bolt"
+  },
+  {
+    "id": "sport-005",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport do players hit a shuttlecock over a net?",
+    "answer": "Badminton"
+  },
+  {
+    "id": "sport-006",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What is the nickname of South Africa's national soccer team?",
+    "answer": "Bafana Bafana"
+  },
+  {
+    "id": "sport-007",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What is the nickname of South Africa's national rugby team?",
+    "answer": "Springboks"
+  },
+  {
+    "id": "sport-008",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What is the nickname of South Africa's national cricket team?",
+    "answer": "Proteas"
+  },
+  {
+    "id": "sport-009",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "How many rings are there on the Olympic flag?",
+    "answer": "Five"
+  },
+  {
+    "id": "sport-010",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which American swimmer won a record twenty-three Olympic gold medals?",
+    "answer": "Michael Phelps"
+  },
+  {
+    "id": "sport-011",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Cristiano Ronaldo plays for which national team?",
+    "answer": "Portugal"
+  },
+  {
+    "id": "sport-012",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In tennis, what word is used for a score of zero?",
+    "answer": "Love"
+  },
+  {
+    "id": "sport-013",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Serena and Venus Williams are famous for playing which sport?",
+    "answer": "Tennis"
+  },
+  {
+    "id": "sport-014",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "How many holes are there in a standard round of golf?",
+    "answer": "Eighteen"
+  },
+  {
+    "id": "sport-015",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which sport is played on ice with sticks and a puck?",
+    "answer": "Ice hockey"
+  },
+  {
+    "id": "sport-016",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which country hosted the 2010 FIFA World Cup?",
     "answer": "South Africa"
+  },
+  {
+    "id": "sport-017",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which basketball legend wore number twenty-three for the Chicago Bulls?",
+    "answer": "Michael Jordan"
+  },
+  {
+    "id": "sport-018",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which famous cycling race is held in France every July?",
+    "answer": "Tour de France"
+  },
+  {
+    "id": "sport-019",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which motor sport do Lewis Hamilton and Max Verstappen compete?",
+    "answer": "Formula One"
+  },
+  {
+    "id": "sport-020",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "How often is the FIFA World Cup held?",
+    "answer": "Every four years"
+  },
+  {
+    "id": "sport-021",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Muhammad Ali was a world champion in which sport?",
+    "answer": "Boxing"
+  },
+  {
+    "id": "sport-022",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which city hosted the 2012 Summer Olympics?",
+    "answer": "London"
+  },
+  {
+    "id": "sport-023",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which Brazilian city hosted the 2016 Summer Olympics?",
+    "answer": "Rio de Janeiro"
+  },
+  {
+    "id": "sport-024",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In cricket, how many balls are bowled in a normal over?",
+    "answer": "Six"
+  },
+  {
+    "id": "sport-025",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which Springbok captain lifted the Rugby World Cup trophy in 2019?",
+    "answer": "Siya Kolisi"
+  },
+  {
+    "id": "sport-026",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which two soccer clubs play in the Soweto Derby?",
+    "answer": "Kaizer Chiefs and Orlando Pirates"
+  },
+  {
+    "id": "sport-027",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport would you see a slam dunk?",
+    "answer": "Basketball"
+  },
+  {
+    "id": "sport-028",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport can you score a hole in one?",
+    "answer": "Golf"
+  },
+  {
+    "id": "sport-029",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "The Super Bowl is the final of which sport?",
+    "answer": "American football"
+  },
+  {
+    "id": "sport-030",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport do you score a try?",
+    "answer": "Rugby"
+  },
+  {
+    "id": "sport-031",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What is the highest score you can get with three darts?",
+    "answer": "One hundred and eighty"
+  },
+  {
+    "id": "sport-032",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What colour jersey does the leader of the Tour de France wear?",
+    "answer": "Yellow"
+  },
+  {
+    "id": "sport-033",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Lionel Messi spent most of his career at which Spanish club?",
+    "answer": "Barcelona"
+  },
+  {
+    "id": "sport-034",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "On what surface is Wimbledon played?",
+    "answer": "Grass"
+  },
+  {
+    "id": "sport-035",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What kind of flag is waved at the end of a motor race?",
+    "answer": "Chequered flag"
+  },
+  {
+    "id": "sport-036",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which golfer won the 1997 Masters at just twenty-one years old?",
+    "answer": "Tiger Woods"
+  },
+  {
+    "id": "sport-037",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many Rugby World Cups had the Springboks won by the end of 2023?",
+    "answer": "Four"
+  },
+  {
+    "id": "sport-038",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In which year did South Africa host and win the Rugby World Cup for the first time?",
+    "answer": "1995"
+  },
+  {
+    "id": "sport-039",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which South African sprinter broke the 400 metres world record at the 2016 Rio Olympics?",
+    "answer": "Wayde van Niekerk"
+  },
+  {
+    "id": "sport-040",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which famous ultramarathon is run between Durban and Pietermaritzburg?",
+    "answer": "Comrades Marathon"
+  },
+  {
+    "id": "sport-041",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Cape Town ultramarathon is named after the Atlantic and Indian oceans?",
+    "answer": "Two Oceans Marathon"
+  },
+  {
+    "id": "sport-042",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which South African swimmer beat Michael Phelps to win 200 metres butterfly gold at London 2012?",
+    "answer": "Chad le Clos"
+  },
+  {
+    "id": "sport-043",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which South African swimmer won 200 metres breaststroke gold at the Tokyo Olympics?",
+    "answer": "Tatjana Schoenmaker"
+  },
+  {
+    "id": "sport-044",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which South African golfer is nicknamed \"The Big Easy\"?",
+    "answer": "Ernie Els"
+  },
+  {
+    "id": "sport-045",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Proteas batsman was nicknamed \"Mr 360\"?",
+    "answer": "AB de Villiers"
+  },
+  {
+    "id": "sport-046",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What is the nickname of Kaizer Chiefs?",
+    "answer": "Amakhosi"
+  },
+  {
+    "id": "sport-047",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Soweto stadium, nicknamed Soccer City, hosted the 2010 World Cup final?",
+    "answer": "FNB Stadium"
+  },
+  {
+    "id": "sport-048",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which country won the 2010 FIFA World Cup in South Africa?",
+    "answer": "Spain"
+  },
+  {
+    "id": "sport-049",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Formula One driver equalled Michael Schumacher's record of seven world titles in 2020?",
+    "answer": "Lewis Hamilton"
+  },
+  {
+    "id": "sport-050",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Tennis legend Roger Federer comes from which country?",
+    "answer": "Switzerland"
+  },
+  {
+    "id": "sport-051",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which tennis player is nicknamed the \"King of Clay\"?",
+    "answer": "Rafael Nadal"
+  },
+  {
+    "id": "sport-052",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which football club plays its home games at Old Trafford?",
+    "answer": "Manchester United"
+  },
+  {
+    "id": "sport-053",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Liverpool star Mohamed Salah plays for which national team?",
+    "answer": "Egypt"
+  },
+  {
+    "id": "sport-054",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which English club won the Premier League in 2016 against odds of five thousand to one?",
+    "answer": "Leicester City"
+  },
+  {
+    "id": "sport-055",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which club went the whole 2003 to 2004 Premier League season unbeaten?",
+    "answer": "Arsenal"
+  },
+  {
+    "id": "sport-056",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In cricket, what is it called when a batter is out without scoring a run?",
+    "answer": "A duck"
+  },
+  {
+    "id": "sport-057",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In golf, what is a score of one under par on a hole called?",
+    "answer": "A birdie"
+  },
+  {
+    "id": "sport-058",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many players does a netball team have on the court?",
+    "answer": "Seven"
+  },
+  {
+    "id": "sport-059",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many players does a basketball team have on the court?",
+    "answer": "Five"
+  },
+  {
+    "id": "sport-060",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many tennis Grand Slam tournaments are played each year?",
+    "answer": "Four"
+  },
+  {
+    "id": "sport-061",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "The Ashes is a cricket series between England and which country?",
+    "answer": "Australia"
+  },
+  {
+    "id": "sport-062",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many overs does each team get in a T20 cricket match?",
+    "answer": "Twenty"
+  },
+  {
+    "id": "sport-063",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which country shocked the Springboks at the 2015 Rugby World Cup in Brighton?",
+    "answer": "Japan"
+  },
+  {
+    "id": "sport-064",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which country hosted the 2023 Rugby World Cup?",
+    "answer": "France"
+  },
+  {
+    "id": "sport-065",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which Springbok wing equalled Jonah Lomu's record of eight tries at one World Cup in 2007?",
+    "answer": "Bryan Habana"
+  },
+  {
+    "id": "sport-066",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "In which year did Bafana Bafana win the Africa Cup of Nations?",
+    "answer": "1996"
+  },
+  {
+    "id": "sport-067",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which South African golfer is nicknamed \"The Black Knight\"?",
+    "answer": "Gary Player"
+  },
+  {
+    "id": "sport-068",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which Proteas batsman hit six sixes in one over at the 2007 Cricket World Cup?",
+    "answer": "Herschelle Gibbs"
+  },
+  {
+    "id": "sport-069",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which country did South Africa beat in the 2025 World Test Championship final at Lord's?",
+    "answer": "Australia"
+  },
+  {
+    "id": "sport-070",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "What is the maximum break in snooker?",
+    "answer": "One hundred and forty-seven"
+  },
+  {
+    "id": "sport-071",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Roughly how many kilometres long is a marathon?",
+    "answer": "About 42 km"
+  },
+  {
+    "id": "sport-072",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which Eastern Cape town is famous among surfers for a wave called Supertubes?",
+    "answer": "Jeffreys Bay"
+  },
+  {
+    "id": "sport-073",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "In cricket, what do the letters L B W stand for?",
+    "answer": "Leg before wicket"
+  },
+  {
+    "id": "sport-074",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "In golf, what is a score of two under par on a hole called?",
+    "answer": "An eagle"
+  },
+  {
+    "id": "sport-075",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which Pretoria stadium is home to the Bulls rugby team?",
+    "answer": "Loftus Versfeld"
+  },
+  {
+    "id": "sport-076",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "How many Olympic gold medals did Usain Bolt finish his career with?",
+    "answer": "Eight"
+  },
+  {
+    "id": "sport-077",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Mamelodi Sundowns are known as the Brazilians. What is their other popular nickname?",
+    "answer": "Masandawana"
+  },
+  {
+    "id": "sport-078",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "What was Muhammad Ali's name at birth?",
+    "answer": "Cassius Clay"
+  },
+  {
+    "id": "sport-079",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which Proteas fielder became famous for a flying run-out of Inzamam-ul-Haq at the 1992 World Cup?",
+    "answer": "Jonty Rhodes"
+  },
+  {
+    "id": "sport-080",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "At which Johannesburg stadium did the Springboks win the 1995 Rugby World Cup final?",
+    "answer": "Ellis Park"
   }
 ]

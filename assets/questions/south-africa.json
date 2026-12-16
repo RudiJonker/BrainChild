@@ -3,14 +3,560 @@
     "id": "sa-001",
     "category": "South Africa",
     "difficulty": "easy",
-    "question": "What is the nickname of South Africa's national cricket team?",
-    "answer": "The Proteas"
+    "question": "What is the name of South Africa's currency?",
+    "answer": "The rand"
   },
   {
     "id": "sa-002",
     "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a barbecue?",
+    "answer": "A braai"
+  },
+  {
+    "id": "sa-003",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of the spiced farm-style sausage usually cooked in a coil on the braai?",
+    "answer": "Boerewors"
+  },
+  {
+    "id": "sa-004",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of the dried, cured meat snack loved by South Africans?",
+    "answer": "Biltong"
+  },
+  {
+    "id": "sa-005",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which Durban dish is a hollowed-out loaf of bread filled with curry?",
+    "answer": "Bunny chow"
+  },
+  {
+    "id": "sa-006",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of the maize porridge eaten all over South Africa?",
+    "answer": "Pap"
+  },
+  {
+    "id": "sa-007",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which Cape Malay dish is spiced mince baked with an egg topping?",
+    "answer": "Bobotie"
+  },
+  {
+    "id": "sa-008",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of the twisted, syrupy fried pastry popular in South Africa?",
+    "answer": "Koeksister"
+  },
+  {
+    "id": "sa-009",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "When a South African says \"now now\", what do they mean?",
+    "answer": "Soon, in a little while"
+  },
+  {
+    "id": "sa-010",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "In South Africa, what is a \"robot\" on the road?",
+    "answer": "A traffic light"
+  },
+  {
+    "id": "sa-011",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a pickup truck?",
+    "answer": "A bakkie"
+  },
+  {
+    "id": "sa-012",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What does the South African word \"lekker\" mean?",
+    "answer": "Nice or great"
+  },
+  {
+    "id": "sa-013",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call sports shoes or sneakers?",
+    "answer": "Takkies"
+  },
+  {
+    "id": "sa-014",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is South Africa's national animal?",
+    "answer": "The springbok"
+  },
+  {
+    "id": "sa-015",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is South Africa's national flower?",
+    "answer": "The king protea"
+  },
+  {
+    "id": "sa-016",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "The Big Five are the lion, leopard, elephant, buffalo and which other animal?",
+    "answer": "The rhino"
+  },
+  {
+    "id": "sa-017",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of the red bush tea that grows only in South Africa?",
+    "answer": "Rooibos"
+  },
+  {
+    "id": "sa-018",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of the spicy vegetable relish served with pap and braai meat?",
+    "answer": "Chakalaka"
+  },
+  {
+    "id": "sa-019",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call scheduled power cuts?",
+    "answer": "Load shedding"
+  },
+  {
+    "id": "sa-020",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of South Africa's national electricity company?",
+    "answer": "Eskom"
+  },
+  {
+    "id": "sa-021",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which popular nickname for South Africa comes from the isiXhosa word for south?",
+    "answer": "Mzansi"
+  },
+  {
+    "id": "sa-022",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which loud plastic horn became famous at the 2010 World Cup?",
+    "answer": "The vuvuzela"
+  },
+  {
+    "id": "sa-023",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What does the South African greeting \"howzit\" mean?",
+    "answer": "Hello, how are you?"
+  },
+  {
+    "id": "sa-024",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which word, starting with E, do South Africans say to show surprise or frustration?",
+    "answer": "Eish"
+  },
+  {
+    "id": "sa-025",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which South African city is famous for its beachfront called the Golden Mile?",
+    "answer": "Durban"
+  },
+  {
+    "id": "sa-026",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which South African restaurant chain is famous for its peri-peri chicken?",
+    "answer": "Nando's"
+  },
+  {
+    "id": "sa-027",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call flip-flop sandals?",
+    "answer": "Slops or plakkies"
+  },
+  {
+    "id": "sa-028",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is a shebeen?",
+    "answer": "An informal tavern or bar"
+  },
+  {
+    "id": "sa-029",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a small informal shop selling everyday goods from home?",
+    "answer": "A spaza shop"
+  },
+  {
+    "id": "sa-030",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of the deep-fried dough bread often filled with curried mince?",
+    "answer": "Vetkoek"
+  },
+  {
+    "id": "sa-031",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which large flightless bird is farmed around Oudtshoorn?",
+    "answer": "The ostrich"
+  },
+  {
+    "id": "sa-032",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a cob of corn?",
+    "answer": "A mielie"
+  },
+  {
+    "id": "sa-033",
+    "category": "South Africa",
     "difficulty": "medium",
-    "question": "Name South Africa's three capital cities.",
-    "answer": "Pretoria, Cape Town and Bloemfontein"
+    "question": "How many official languages does South Africa have?",
+    "answer": "Twelve"
+  },
+  {
+    "id": "sa-034",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "How many colours are there on the South African flag?",
+    "answer": "Six"
+  },
+  {
+    "id": "sa-035",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which language is spoken at home by the most South Africans?",
+    "answer": "isiZulu"
+  },
+  {
+    "id": "sa-036",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What do South Africans mean when they say they are going on a \"jol\"?",
+    "answer": "Going to a party or having a good time"
+  },
+  {
+    "id": "sa-037",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Mrs Ball's is a famous South African brand of what?",
+    "answer": "Chutney"
+  },
+  {
+    "id": "sa-038",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is the Afrikaans name for milk tart?",
+    "answer": "Melktert"
+  },
+  {
+    "id": "sa-039",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which South African brand of rusks has a grandmother on the box?",
+    "answer": "Ouma"
+  },
+  {
+    "id": "sa-040",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What does the name Soweto stand for?",
+    "answer": "South Western Townships"
+  },
+  {
+    "id": "sa-041",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which Western Cape university town is the heart of the Winelands?",
+    "answer": "Stellenbosch"
+  },
+  {
+    "id": "sa-042",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is the name of the scenic coastal route between Mossel Bay and the Storms River?",
+    "answer": "The Garden Route"
+  },
+  {
+    "id": "sa-043",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "In which city is the Big Hole, a giant old diamond mine?",
+    "answer": "Kimberley"
+  },
+  {
+    "id": "sa-044",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "The Namaqualand region is famous for what every spring?",
+    "answer": "Wildflowers"
+  },
+  {
+    "id": "sa-045",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is the name of the famous viewpoint on Mpumalanga's Panorama Route?",
+    "answer": "God's Window"
+  },
+  {
+    "id": "sa-046",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which beach near Simon's Town is famous for its African penguin colony?",
+    "answer": "Boulders Beach"
+  },
+  {
+    "id": "sa-047",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "The Cradle of Humankind near Johannesburg is famous for what kind of discoveries?",
+    "answer": "Fossils of early humans"
+  },
+  {
+    "id": "sa-048",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which African word is often explained as \"I am because we are\"?",
+    "answer": "Ubuntu"
+  },
+  {
+    "id": "sa-049",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "How many languages are used in South Africa's national anthem?",
+    "answer": "Five"
+  },
+  {
+    "id": "sa-050",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which hymn forms the opening part of the South African national anthem?",
+    "answer": "Nkosi Sikelel' iAfrika"
+  },
+  {
+    "id": "sa-051",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which sparkling apple juice was first made in South Africa?",
+    "answer": "Appletiser"
+  },
+  {
+    "id": "sa-052",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "The cooldrink Stoney is what flavour?",
+    "answer": "Ginger beer"
+  },
+  {
+    "id": "sa-053",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which South African chips brand has a lion as its mascot?",
+    "answer": "Simba"
+  },
+  {
+    "id": "sa-054",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is South Africa's national bird?",
+    "answer": "The blue crane"
+  },
+  {
+    "id": "sa-055",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What does \"sharp sharp\" usually mean in South African slang?",
+    "answer": "Okay, or goodbye"
+  },
+  {
+    "id": "sa-056",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which long Cape Town sandwich is filled with chips, meat and sauce?",
+    "answer": "A Gatsby"
+  },
+  {
+    "id": "sa-057",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is a sosatie?",
+    "answer": "Meat on a skewer, a kebab"
+  },
+  {
+    "id": "sa-058",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which Western Cape town is famous for whale watching from the cliffs?",
+    "answer": "Hermanus"
+  },
+  {
+    "id": "sa-059",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Bloemfontein is the capital of which province?",
+    "answer": "Free State"
+  },
+  {
+    "id": "sa-060",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which baked pudding with apricot jam is served with a warm cream sauce?",
+    "answer": "Malva pudding"
+  },
+  {
+    "id": "sa-061",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is the name of Gauteng's high-speed train between Johannesburg, Pretoria and the airport?",
+    "answer": "Gautrain"
+  },
+  {
+    "id": "sa-062",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Pretoria is nicknamed the Jacaranda City because of what?",
+    "answer": "Its purple jacaranda trees"
+  },
+  {
+    "id": "sa-063",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "In South African slang, what does \"yebo\" mean?",
+    "answer": "Yes"
+  },
+  {
+    "id": "sa-064",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is a \"lappie\" in South African English?",
+    "answer": "A cloth"
+  },
+  {
+    "id": "sa-065",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which Soweto street was home to two Nobel Peace Prize winners?",
+    "answer": "Vilakazi Street"
+  },
+  {
+    "id": "sa-066",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is the English name of the Cape Town New Year carnival called the Kaapse Klopse?",
+    "answer": "The Cape Minstrel Carnival"
+  },
+  {
+    "id": "sa-067",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What nickname was given to the famous fossil skull found at Sterkfontein in 1947?",
+    "answer": "Mrs Ples"
+  },
+  {
+    "id": "sa-068",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which cylindrical apartment tower is a famous Johannesburg landmark?",
+    "answer": "Ponte City"
+  },
+  {
+    "id": "sa-069",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "In which ancient Khoisan language is the motto on South Africa's coat of arms written?",
+    "answer": "Xam"
+  },
+  {
+    "id": "sa-070",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is South Africa's national fish?",
+    "answer": "The galjoen"
+  },
+  {
+    "id": "sa-071",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is South Africa's national tree?",
+    "answer": "The real yellowwood"
+  },
+  {
+    "id": "sa-072",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is umqombothi?",
+    "answer": "A traditional sorghum beer"
+  },
+  {
+    "id": "sa-073",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which Eastern Cape city was formerly called Port Elizabeth?",
+    "answer": "Gqeberha"
+  },
+  {
+    "id": "sa-074",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which Mpumalanga canyon is one of the largest green canyons in the world?",
+    "answer": "Blyde River Canyon"
+  },
+  {
+    "id": "sa-075",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which Limpopo city was formerly called Pietersburg?",
+    "answer": "Polokwane"
+  },
+  {
+    "id": "sa-076",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Rooibos is grown mainly in which Western Cape mountain region?",
+    "answer": "The Cederberg"
+  },
+  {
+    "id": "sa-077",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which Free State town is famous for its annual Cherry Festival?",
+    "answer": "Ficksburg"
+  },
+  {
+    "id": "sa-078",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is the name of South Africa's highest waterfall?",
+    "answer": "Tugela Falls"
+  },
+  {
+    "id": "sa-079",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which language became South Africa's twelfth official language in 2023?",
+    "answer": "South African Sign Language"
+  },
+  {
+    "id": "sa-080",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "In which province is the Sun City resort?",
+    "answer": "North West"
   }
 ]

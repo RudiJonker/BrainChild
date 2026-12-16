@@ -3,14 +3,560 @@
     "id": "sci-001",
     "category": "Science & Inventions",
     "difficulty": "easy",
-    "question": "What is the chemical symbol for gold?",
-    "answer": "Au"
+    "question": "Which planet is closest to the Sun?",
+    "answer": "Mercury"
   },
   {
     "id": "sci-002",
     "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which planet is known as the Red Planet?",
+    "answer": "Mars"
+  },
+  {
+    "id": "sci-003",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the largest planet in our solar system?",
+    "answer": "Jupiter"
+  },
+  {
+    "id": "sci-004",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is H two O better known as?",
+    "answer": "Water"
+  },
+  {
+    "id": "sci-005",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which gas do plants take in from the air to make their food?",
+    "answer": "Carbon dioxide"
+  },
+  {
+    "id": "sci-006",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which gas do humans need to breathe in to stay alive?",
+    "answer": "Oxygen"
+  },
+  {
+    "id": "sci-007",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which American inventor is usually credited with the first practical light bulb?",
+    "answer": "Thomas Edison"
+  },
+  {
+    "id": "sci-008",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which scientist came up with the theory of relativity?",
+    "answer": "Albert Einstein"
+  },
+  {
+    "id": "sci-009",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "How many legs does a spider have?",
+    "answer": "Eight"
+  },
+  {
+    "id": "sci-010",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which company makes the PlayStation?",
+    "answer": "Sony"
+  },
+  {
+    "id": "sci-011",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Who founded Microsoft together with Paul Allen?",
+    "answer": "Bill Gates"
+  },
+  {
+    "id": "sci-012",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Mark Zuckerberg co-founded which social network?",
+    "answer": "Facebook"
+  },
+  {
+    "id": "sci-013",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which inventor is credited with the first telephone?",
+    "answer": "Alexander Graham Bell"
+  },
+  {
+    "id": "sci-014",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "At what temperature in degrees Celsius does water freeze?",
+    "answer": "Zero degrees"
+  },
+  {
+    "id": "sci-015",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "At what temperature in degrees Celsius does water boil at sea level?",
+    "answer": "One hundred degrees"
+  },
+  {
+    "id": "sci-016",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the hardest natural substance on Earth?",
+    "answer": "Diamond"
+  },
+  {
+    "id": "sci-017",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which organ pumps blood around the body?",
+    "answer": "The heart"
+  },
+  {
+    "id": "sci-018",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which brothers made the first powered aeroplane flight in 1903?",
+    "answer": "The Wright brothers"
+  },
+  {
+    "id": "sci-019",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which force keeps our feet on the ground?",
+    "answer": "Gravity"
+  },
+  {
+    "id": "sci-020",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which planet is most famous for its rings?",
+    "answer": "Saturn"
+  },
+  {
+    "id": "sci-021",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "How many planets are there in our solar system?",
+    "answer": "Eight"
+  },
+  {
+    "id": "sci-022",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What sweet food do bees make?",
+    "answer": "Honey"
+  },
+  {
+    "id": "sci-023",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which star is at the centre of our solar system?",
+    "answer": "The Sun"
+  },
+  {
+    "id": "sci-024",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the name of Earth's natural satellite?",
+    "answer": "The Moon"
+  },
+  {
+    "id": "sci-025",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do we call an animal that eats only plants?",
+    "answer": "A herbivore"
+  },
+  {
+    "id": "sci-026",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which South African surgeon performed the first human heart transplant in 1967?",
+    "answer": "Chris Barnard"
+  },
+  {
+    "id": "sci-027",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which Pretoria-born entrepreneur founded the rocket company SpaceX?",
+    "answer": "Elon Musk"
+  },
+  {
+    "id": "sci-028",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which company runs the search engine whose name became a verb meaning to look something up?",
+    "answer": "Google"
+  },
+  {
+    "id": "sci-029",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do the letters W W W stand for in web addresses?",
+    "answer": "World Wide Web"
+  },
+  {
+    "id": "sci-030",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the largest mammal on Earth?",
+    "answer": "The blue whale"
+  },
+  {
+    "id": "sci-031",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the fastest land animal?",
+    "answer": "The cheetah"
+  },
+  {
+    "id": "sci-032",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "How many colours are there in a rainbow?",
+    "answer": "Seven"
+  },
+  {
+    "id": "sci-033",
+    "category": "Science & Inventions",
     "difficulty": "medium",
-    "question": "In which year was the first iPhone released?",
-    "answer": "2007"
+    "question": "What is the largest organ of the human body?",
+    "answer": "The skin"
+  },
+  {
+    "id": "sci-034",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "How many bones are there in an adult human body?",
+    "answer": "Two hundred and six"
+  },
+  {
+    "id": "sci-035",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the centre of an atom called?",
+    "answer": "The nucleus"
+  },
+  {
+    "id": "sci-036",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which scientist discovered penicillin in 1928?",
+    "answer": "Alexander Fleming"
+  },
+  {
+    "id": "sci-037",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which scientist developed the theory of evolution by natural selection?",
+    "answer": "Charles Darwin"
+  },
+  {
+    "id": "sci-038",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which British scientist invented the World Wide Web?",
+    "answer": "Tim Berners-Lee"
+  },
+  {
+    "id": "sci-039",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Who was the first person to walk on the Moon?",
+    "answer": "Neil Armstrong"
+  },
+  {
+    "id": "sci-040",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "In which year did humans first land on the Moon?",
+    "answer": "1969"
+  },
+  {
+    "id": "sci-041",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Who became the first South African in space in 2002?",
+    "answer": "Mark Shuttleworth"
+  },
+  {
+    "id": "sci-042",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "The MeerKAT radio telescope is in which South African province?",
+    "answer": "Northern Cape"
+  },
+  {
+    "id": "sci-043",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which scientist is famous for his laws of motion and a falling apple?",
+    "answer": "Isaac Newton"
+  },
+  {
+    "id": "sci-044",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which company did Steve Jobs co-found in a garage in 1976?",
+    "answer": "Apple"
+  },
+  {
+    "id": "sci-045",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which planet is the hottest in our solar system?",
+    "answer": "Venus"
+  },
+  {
+    "id": "sci-046",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which gas makes up most of the Earth's atmosphere?",
+    "answer": "Nitrogen"
+  },
+  {
+    "id": "sci-047",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which Swedish inventor of dynamite gave his name to famous prizes?",
+    "answer": "Alfred Nobel"
+  },
+  {
+    "id": "sci-048",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is molten rock beneath the Earth's surface called?",
+    "answer": "Magma"
+  },
+  {
+    "id": "sci-049",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "How many teeth does an adult human usually have, including wisdom teeth?",
+    "answer": "Thirty-two"
+  },
+  {
+    "id": "sci-050",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which part of the cell is famously called \"the powerhouse of the cell\"?",
+    "answer": "Mitochondria"
+  },
+  {
+    "id": "sci-051",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which vitamin does your body make when your skin gets sunlight?",
+    "answer": "Vitamin D"
+  },
+  {
+    "id": "sci-052",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What does a seismograph measure?",
+    "answer": "Earthquakes"
+  },
+  {
+    "id": "sci-053",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which planet has a giant storm called the Great Red Spot?",
+    "answer": "Jupiter"
+  },
+  {
+    "id": "sci-054",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "The electric car company Tesla is named after which inventor?",
+    "answer": "Nikola Tesla"
+  },
+  {
+    "id": "sci-055",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What do the letters A I stand for in technology?",
+    "answer": "Artificial intelligence"
+  },
+  {
+    "id": "sci-056",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "How many hearts does an octopus have?",
+    "answer": "Three"
+  },
+  {
+    "id": "sci-057",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the name of the galaxy we live in?",
+    "answer": "The Milky Way"
+  },
+  {
+    "id": "sci-058",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which planet was reclassified as a dwarf planet in 2006?",
+    "answer": "Pluto"
+  },
+  {
+    "id": "sci-059",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What do we call a scientist who studies rocks?",
+    "answer": "A geologist"
+  },
+  {
+    "id": "sci-060",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Does sound travel faster through air or through water?",
+    "answer": "Water"
+  },
+  {
+    "id": "sci-061",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the process called where plants use sunlight to make food?",
+    "answer": "Photosynthesis"
+  },
+  {
+    "id": "sci-062",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the longest bone in the human body?",
+    "answer": "The femur (thigh bone)"
+  },
+  {
+    "id": "sci-063",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au"
+  },
+  {
+    "id": "sci-064",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the smallest basic unit of life?",
+    "answer": "The cell"
+  },
+  {
+    "id": "sci-065",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the chemical symbol for sodium?",
+    "answer": "Na"
+  },
+  {
+    "id": "sci-066",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Roughly how fast does light travel in kilometres per second?",
+    "answer": "About 300,000 km per second"
+  },
+  {
+    "id": "sci-067",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What do the letters D N A stand for?",
+    "answer": "Deoxyribonucleic acid"
+  },
+  {
+    "id": "sci-068",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which German inventor built the first printing press with movable type in Europe?",
+    "answer": "Johannes Gutenberg"
+  },
+  {
+    "id": "sci-069",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which blood type is known as the universal donor?",
+    "answer": "O negative"
+  },
+  {
+    "id": "sci-070",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What do the letters U S B stand for?",
+    "answer": "Universal Serial Bus"
+  },
+  {
+    "id": "sci-071",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which South African-invented pool cleaner is named after its creeping movement?",
+    "answer": "Kreepy Krauly"
+  },
+  {
+    "id": "sci-072",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "In which Cape Town hospital did the first human heart transplant take place?",
+    "answer": "Groote Schuur"
+  },
+  {
+    "id": "sci-073",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the chemical symbol for iron?",
+    "answer": "Fe"
+  },
+  {
+    "id": "sci-074",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What was the name of the first artificial satellite, launched in 1957?",
+    "answer": "Sputnik"
+  },
+  {
+    "id": "sci-075",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which concrete block, invented in East London, protects harbours around the world?",
+    "answer": "The dolos"
+  },
+  {
+    "id": "sci-076",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which South African-born physicist shared the 1979 Nobel Prize for work on the CT scanner?",
+    "answer": "Allan Cormack"
+  },
+  {
+    "id": "sci-077",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which South African-born scientist won a Nobel Prize for developing a yellow fever vaccine?",
+    "answer": "Max Theiler"
+  },
+  {
+    "id": "sci-078",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "The Southern African Large Telescope is near which Karoo town?",
+    "answer": "Sutherland"
+  },
+  {
+    "id": "sci-079",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the most common element in the universe?",
+    "answer": "Hydrogen"
+  },
+  {
+    "id": "sci-080",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Roughly how long does light from the Sun take to reach Earth?",
+    "answer": "About eight minutes"
   }
 ]

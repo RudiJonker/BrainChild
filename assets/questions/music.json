@@ -9,8 +9,554 @@
   {
     "id": "music-002",
     "category": "Music",
-    "difficulty": "medium",
-    "question": "Which artist released the 2019 hit \"Blinding Lights\"?",
+    "difficulty": "easy",
+    "question": "What nickname do Taylor Swift's fans go by?",
+    "answer": "Swifties"
+  },
+  {
+    "id": "music-003",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer had a huge hit with \"Shape of You\" in 2017?",
+    "answer": "Ed Sheeran"
+  },
+  {
+    "id": "music-004",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Canadian teen star released the song \"Baby\" featuring Ludacris in 2010?",
+    "answer": "Justin Bieber"
+  },
+  {
+    "id": "music-005",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer is nicknamed \"Queen Bey\"?",
+    "answer": "Beyoncé"
+  },
+  {
+    "id": "music-006",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which K-pop group released the song \"Dynamite\" in 2020?",
+    "answer": "BTS"
+  },
+  {
+    "id": "music-007",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released \"Umbrella\" featuring Jay-Z?",
+    "answer": "Rihanna"
+  },
+  {
+    "id": "music-008",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Harry Styles was a member of which boy band before going solo?",
+    "answer": "One Direction"
+  },
+  {
+    "id": "music-009",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which song by Master KG featuring Nomcebo became a worldwide dance challenge in 2020?",
+    "answer": "Jerusalema"
+  },
+  {
+    "id": "music-010",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which rapper's real name is Marshall Mathers?",
+    "answer": "Eminem"
+  },
+  {
+    "id": "music-011",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released \"Bad Guy\" in 2019?",
+    "answer": "Billie Eilish"
+  },
+  {
+    "id": "music-012",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer is famous for \"Poker Face\" and \"Bad Romance\"?",
+    "answer": "Lady Gaga"
+  },
+  {
+    "id": "music-013",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which artist released the hit song \"Blinding Lights\"?",
     "answer": "The Weeknd"
+  },
+  {
+    "id": "music-014",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which British band sang \"Yellow\" and \"Viva la Vida\"?",
+    "answer": "Coldplay"
+  },
+  {
+    "id": "music-015",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which musical instrument usually has eighty-eight keys?",
+    "answer": "Piano"
+  },
+  {
+    "id": "music-016",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "How many strings does a standard guitar have?",
+    "answer": "Six"
+  },
+  {
+    "id": "music-017",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer, known as the King of Pop, sang \"Billie Jean\" and \"Beat It\"?",
+    "answer": "Michael Jackson"
+  },
+  {
+    "id": "music-018",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which British band recorded \"Bohemian Rhapsody\"?",
+    "answer": "Queen"
+  },
+  {
+    "id": "music-019",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer featured on Mark Ronson's hit \"Uptown Funk\"?",
+    "answer": "Bruno Mars"
+  },
+  {
+    "id": "music-020",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which South African dance music genre is famous for its deep log drum bass?",
+    "answer": "Amapiano"
+  },
+  {
+    "id": "music-021",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released the songs \"Firework\" and \"Roar\"?",
+    "answer": "Katy Perry"
+  },
+  {
+    "id": "music-022",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Canadian rapper released \"God's Plan\" and \"Hotline Bling\"?",
+    "answer": "Drake"
+  },
+  {
+    "id": "music-023",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which girl group had a hit with \"Wannabe\" in 1996?",
+    "answer": "Spice Girls"
+  },
+  {
+    "id": "music-024",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which pop star sang \"Toxic\" and \"Baby One More Time\"?",
+    "answer": "Britney Spears"
+  },
+  {
+    "id": "music-025",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released the feel-good hit \"Happy\" in 2013?",
+    "answer": "Pharrell Williams"
+  },
+  {
+    "id": "music-026",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released the song \"Flowers\" in 2023?",
+    "answer": "Miley Cyrus"
+  },
+  {
+    "id": "music-027",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Canadian singer sang \"My Heart Will Go On\" from the movie Titanic?",
+    "answer": "Celine Dion"
+  },
+  {
+    "id": "music-028",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which band had the members John, Paul, George and Ringo?",
+    "answer": "The Beatles"
+  },
+  {
+    "id": "music-029",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released \"Drivers License\" in 2021?",
+    "answer": "Olivia Rodrigo"
+  },
+  {
+    "id": "music-030",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer performed \"Waka Waka\", the official song of the 2010 FIFA World Cup in South Africa?",
+    "answer": "Shakira"
+  },
+  {
+    "id": "music-031",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "K-pop music comes from which country?",
+    "answer": "South Korea"
+  },
+  {
+    "id": "music-032",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Jamaican reggae legend sang \"No Woman, No Cry\"?",
+    "answer": "Bob Marley"
+  },
+  {
+    "id": "music-033",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African singer was nicknamed \"Mama Africa\"?",
+    "answer": "Miriam Makeba"
+  },
+  {
+    "id": "music-034",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African DJ won a Grammy in 2022 for his album \"Subconsciously\"?",
+    "answer": "Black Coffee"
+  },
+  {
+    "id": "music-035",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African musician wrote \"Asimbonanga\", a song about Nelson Mandela?",
+    "answer": "Johnny Clegg"
+  },
+  {
+    "id": "music-036",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African singer had a hit with \"Wololo\" in 2016?",
+    "answer": "Babes Wodumo"
+  },
+  {
+    "id": "music-037",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Afrikaans singer had a massive hit with \"De La Rey\"?",
+    "answer": "Bok van Blerk"
+  },
+  {
+    "id": "music-038",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African rapper started the \"Fill Up\" concerts, beginning with the Dome in 2015?",
+    "answer": "Cassper Nyovest"
+  },
+  {
+    "id": "music-039",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African rapper, nicknamed \"Supa Mega\", released \"Fela in Versace\"?",
+    "answer": "AKA"
+  },
+  {
+    "id": "music-040",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer released \"All About That Bass\" in 2014?",
+    "answer": "Meghan Trainor"
+  },
+  {
+    "id": "music-041",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which band released \"Smells Like Teen Spirit\"?",
+    "answer": "Nirvana"
+  },
+  {
+    "id": "music-042",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "The band ABBA comes from which country?",
+    "answer": "Sweden"
+  },
+  {
+    "id": "music-043",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which rapper released the album \"To Pimp a Butterfly\" in 2015?",
+    "answer": "Kendrick Lamar"
+  },
+  {
+    "id": "music-044",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which actor sang \"Shallow\" with Lady Gaga in \"A Star Is Born\"?",
+    "answer": "Bradley Cooper"
+  },
+  {
+    "id": "music-045",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Ed Sheeran names his albums after maths symbols. What is the name of his 2017 album?",
+    "answer": "Divide"
+  },
+  {
+    "id": "music-046",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African band featured with Shakira on \"Waka Waka\"?",
+    "answer": "Freshlyground"
+  },
+  {
+    "id": "music-047",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which French duo recorded \"Get Lucky\" with Pharrell Williams?",
+    "answer": "Daft Punk"
+  },
+  {
+    "id": "music-048",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Scottish DJ had hits with \"Summer\" and \"This Is What You Came For\"?",
+    "answer": "Calvin Harris"
+  },
+  {
+    "id": "music-049",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which band released \"In the End\" in 2001?",
+    "answer": "Linkin Park"
+  },
+  {
+    "id": "music-050",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which British singer had a hit with \"Rehab\" in 2006?",
+    "answer": "Amy Winehouse"
+  },
+  {
+    "id": "music-051",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which rapper had a record-breaking hit with \"Old Town Road\" in 2019?",
+    "answer": "Lil Nas X"
+  },
+  {
+    "id": "music-052",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Nigerian singer released the hit \"Essence\" featuring Tems?",
+    "answer": "Wizkid"
+  },
+  {
+    "id": "music-053",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Beyoncé was the lead singer of which girl group before going solo?",
+    "answer": "Destiny's Child"
+  },
+  {
+    "id": "music-054",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African choir became famous worldwide through Paul Simon's album \"Graceland\"?",
+    "answer": "Ladysmith Black Mambazo"
+  },
+  {
+    "id": "music-055",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Michael Jackson album from 1982 is often called the best-selling album of all time?",
+    "answer": "Thriller"
+  },
+  {
+    "id": "music-056",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African duo had hits with \"Khona\" and \"Ndihamba Nawe\"?",
+    "answer": "Mafikizolo"
+  },
+  {
+    "id": "music-057",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Who is the lead singer of Coldplay?",
+    "answer": "Chris Martin"
+  },
+  {
+    "id": "music-058",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer is known as the \"Queen of Soul\"?",
+    "answer": "Aretha Franklin"
+  },
+  {
+    "id": "music-059",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "What two words does Taylor Swift add to the titles of her re-recorded albums?",
+    "answer": "Taylor's Version"
+  },
+  {
+    "id": "music-060",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer left the group Fifth Harmony and then had a hit with \"Havana\"?",
+    "answer": "Camila Cabello"
+  },
+  {
+    "id": "music-061",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which amapiano duo is made up of Kabza De Small and DJ Maphorisa?",
+    "answer": "Scorpion Kings"
+  },
+  {
+    "id": "music-062",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which famous music festival takes place in the Californian desert every April?",
+    "answer": "Coachella"
+  },
+  {
+    "id": "music-063",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which New Zealand singer had a hit with \"Royals\" in 2013?",
+    "answer": "Lorde"
+  },
+  {
+    "id": "music-064",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African singer won the first Grammy for Best African Music Performance with \"Water\"?",
+    "answer": "Tyla"
+  },
+  {
+    "id": "music-065",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which South African trumpeter had a 1968 American number one hit with \"Grazing in the Grass\"?",
+    "answer": "Hugh Masekela"
+  },
+  {
+    "id": "music-066",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which South African singer released \"Weekend Special\" in 1983?",
+    "answer": "Brenda Fassie"
+  },
+  {
+    "id": "music-067",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Swedish DJ released \"Wake Me Up\" in 2013?",
+    "answer": "Avicii"
+  },
+  {
+    "id": "music-068",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "What is the Italian music term for gradually getting louder?",
+    "answer": "Crescendo"
+  },
+  {
+    "id": "music-069",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "How many lines are there on a standard musical staff?",
+    "answer": "Five"
+  },
+  {
+    "id": "music-070",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which South African rock band was fronted by Arno Carstens?",
+    "answer": "Springbok Nude Girls"
+  },
+  {
+    "id": "music-071",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which band, formed in Pretoria, had a hit with \"Broken\" featuring Amy Lee?",
+    "answer": "Seether"
+  },
+  {
+    "id": "music-072",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Italian composer wrote \"The Four Seasons\"?",
+    "answer": "Vivaldi"
+  },
+  {
+    "id": "music-073",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which band released \"Seven Nation Army\" in 2003?",
+    "answer": "The White Stripes"
+  },
+  {
+    "id": "music-074",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "What is the lowest male singing voice called?",
+    "answer": "Bass"
+  },
+  {
+    "id": "music-075",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which American singer released the album and film \"Purple Rain\"?",
+    "answer": "Prince"
+  },
+  {
+    "id": "music-076",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Elton John song was rewritten for Princess Diana's funeral in 1997?",
+    "answer": "Candle in the Wind"
+  },
+  {
+    "id": "music-077",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Afrikaans singer had a hit with \"Kaptein, Span die Seile\"?",
+    "answer": "Kurt Darren"
+  },
+  {
+    "id": "music-078",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which rapper featured on the original version of Luis Fonsi's \"Despacito\"?",
+    "answer": "Daddy Yankee"
+  },
+  {
+    "id": "music-079",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which composer wrote the \"Moonlight Sonata\"?",
+    "answer": "Beethoven"
+  },
+  {
+    "id": "music-080",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Australian rock band recorded \"Thunderstruck\" and \"Back in Black\"?",
+    "answer": "AC/DC"
   }
 ]

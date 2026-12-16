@@ -3,14 +3,560 @@
     "id": "film-001",
     "category": "Film & TV",
     "difficulty": "easy",
-    "question": "In the series \"Stranger Things\", what is the name of the girl with psychokinetic powers?",
-    "answer": "Eleven"
+    "question": "What is the name of the snowman in \"Frozen\"?",
+    "answer": "Olaf"
   },
   {
     "id": "film-002",
     "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which school of witchcraft and wizardry does Harry Potter attend?",
+    "answer": "Hogwarts"
+  },
+  {
+    "id": "film-003",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is the name of the cowboy toy in \"Toy Story\"?",
+    "answer": "Woody"
+  },
+  {
+    "id": "film-004",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Tony Stark is the secret identity of which Marvel superhero?",
+    "answer": "Iron Man"
+  },
+  {
+    "id": "film-005",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In \"Finding Nemo\", what kind of fish is Nemo?",
+    "answer": "Clownfish"
+  },
+  {
+    "id": "film-006",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is the name of the lion cub in \"The Lion King\"?",
+    "answer": "Simba"
+  },
+  {
+    "id": "film-007",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which sitcom follows Ross, Rachel, Monica, Chandler, Joey and Phoebe?",
+    "answer": "Friends"
+  },
+  {
+    "id": "film-008",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What kind of creature is Shrek?",
+    "answer": "An ogre"
+  },
+  {
+    "id": "film-009",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Netflix series is set in the town of Hawkins and features the Upside Down?",
+    "answer": "Stranger Things"
+  },
+  {
+    "id": "film-010",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is the name of Harry Potter's snowy owl?",
+    "answer": "Hedwig"
+  },
+  {
+    "id": "film-011",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which actor played Jack in the 1997 film \"Titanic\"?",
+    "answer": "Leonardo DiCaprio"
+  },
+  {
+    "id": "film-012",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In \"The Matrix\", what colour pill does Neo take?",
+    "answer": "Red"
+  },
+  {
+    "id": "film-013",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Korean Netflix series features deadly children's games played for a huge cash prize?",
+    "answer": "Squid Game"
+  },
+  {
+    "id": "film-014",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which superhero is known as the Dark Knight?",
+    "answer": "Batman"
+  },
+  {
+    "id": "film-015",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Pixar film features a little robot cleaning up an abandoned Earth?",
+    "answer": "WALL-E"
+  },
+  {
+    "id": "film-016",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In \"Despicable Me\", what is the name of the villain who adopts three girls?",
+    "answer": "Gru"
+  },
+  {
+    "id": "film-017",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is the name of the princess Shrek marries?",
+    "answer": "Fiona"
+  },
+  {
+    "id": "film-018",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which South African comedian hosted \"The Daily Show\" from 2015 to 2022?",
+    "answer": "Trevor Noah"
+  },
+  {
+    "id": "film-019",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In which city does Batman fight crime?",
+    "answer": "Gotham City"
+  },
+  {
+    "id": "film-020",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is the name of Mickey Mouse's girlfriend?",
+    "answer": "Minnie Mouse"
+  },
+  {
+    "id": "film-021",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In which town do the Simpsons live?",
+    "answer": "Springfield"
+  },
+  {
+    "id": "film-022",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Marvel hero carries a hammer called Mjolnir?",
+    "answer": "Thor"
+  },
+  {
+    "id": "film-023",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is Spider-Man's real name?",
+    "answer": "Peter Parker"
+  },
+  {
+    "id": "film-024",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is the name of the princess in \"Sleeping Beauty\"?",
+    "answer": "Aurora"
+  },
+  {
+    "id": "film-025",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which film series follows Dom Toretto and his crew of street racers?",
+    "answer": "The Fast and the Furious"
+  },
+  {
+    "id": "film-026",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In \"SpongeBob SquarePants\", what kind of fruit does SpongeBob live in?",
+    "answer": "A pineapple"
+  },
+  {
+    "id": "film-027",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What breed of dog is Scooby-Doo?",
+    "answer": "Great Dane"
+  },
+  {
+    "id": "film-028",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Pixar film follows a rat who dreams of becoming a chef in Paris?",
+    "answer": "Ratatouille"
+  },
+  {
+    "id": "film-029",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Pixar film takes place inside the mind of a girl called Riley?",
+    "answer": "Inside Out"
+  },
+  {
+    "id": "film-030",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which hobbit carries the One Ring to Mordor in \"The Lord of the Rings\"?",
+    "answer": "Frodo"
+  },
+  {
+    "id": "film-031",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Arnold Schwarzenegger said \"I'll be back\" in which film?",
+    "answer": "The Terminator"
+  },
+  {
+    "id": "film-032",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Pixar film stars a racing car called Lightning McQueen?",
+    "answer": "Cars"
+  },
+  {
+    "id": "film-033",
+    "category": "Film & TV",
     "difficulty": "medium",
-    "question": "Which Disney film features the song \"Let It Go\"?",
-    "answer": "Frozen"
+    "question": "Which South African film won the Oscar for Best Foreign Language Film in 2006?",
+    "answer": "Tsotsi"
+  },
+  {
+    "id": "film-034",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which South African-born actress won an Oscar for the film \"Monster\"?",
+    "answer": "Charlize Theron"
+  },
+  {
+    "id": "film-035",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "The sci-fi film \"District 9\" is set in which South African city?",
+    "answer": "Johannesburg"
+  },
+  {
+    "id": "film-036",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played Nelson Mandela in the film \"Invictus\"?",
+    "answer": "Morgan Freeman"
+  },
+  {
+    "id": "film-037",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which South African comedian starred in \"Mr Bones\"?",
+    "answer": "Leon Schuster"
+  },
+  {
+    "id": "film-038",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which South African Netflix series is set at Parkhurst College and stars Ama Qamata?",
+    "answer": "Blood and Water"
+  },
+  {
+    "id": "film-039",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played Captain Jack Sparrow in \"Pirates of the Caribbean\"?",
+    "answer": "Johnny Depp"
+  },
+  {
+    "id": "film-040",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In \"Breaking Bad\", what subject did Walter White teach?",
+    "answer": "Chemistry"
+  },
+  {
+    "id": "film-041",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In which TV series do the Starks and Lannisters fight for the Iron Throne?",
+    "answer": "Game of Thrones"
+  },
+  {
+    "id": "film-042",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played Iron Man in the Marvel films?",
+    "answer": "Robert Downey Jr."
+  },
+  {
+    "id": "film-043",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "What is the name of the coffee shop in \"Friends\"?",
+    "answer": "Central Perk"
+  },
+  {
+    "id": "film-044",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In which Pixar film does an old man tie thousands of balloons to his house?",
+    "answer": "Up"
+  },
+  {
+    "id": "film-045",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "What is the name of the kingdom in \"Frozen\"?",
+    "answer": "Arendelle"
+  },
+  {
+    "id": "film-046",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actress played Hermione Granger in the Harry Potter films?",
+    "answer": "Emma Watson"
+  },
+  {
+    "id": "film-047",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which film features a blue alien people called the Na'vi?",
+    "answer": "Avatar"
+  },
+  {
+    "id": "film-048",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Who directed both \"Titanic\" and \"Avatar\"?",
+    "answer": "James Cameron"
+  },
+  {
+    "id": "film-049",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In the American version of \"The Office\", what is the name of the paper company?",
+    "answer": "Dunder Mifflin"
+  },
+  {
+    "id": "film-050",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Marvel villain snaps his fingers to wipe out half of all life?",
+    "answer": "Thanos"
+  },
+  {
+    "id": "film-051",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which TV series follows a Birmingham gangster family led by Tommy Shelby?",
+    "answer": "Peaky Blinders"
+  },
+  {
+    "id": "film-052",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Margot Robbie played the title role in which 2023 film directed by Greta Gerwig?",
+    "answer": "Barbie"
+  },
+  {
+    "id": "film-053",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which 2023 Christopher Nolan film tells the story of the creator of the atomic bomb?",
+    "answer": "Oppenheimer"
+  },
+  {
+    "id": "film-054",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Disney princess has a pet tiger called Rajah?",
+    "answer": "Jasmine"
+  },
+  {
+    "id": "film-055",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Marvel superhero is the king of Wakanda?",
+    "answer": "Black Panther"
+  },
+  {
+    "id": "film-056",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "What is the name of Simba's evil uncle in \"The Lion King\"?",
+    "answer": "Scar"
+  },
+  {
+    "id": "film-057",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which sitcom follows the physicists Sheldon and Leonard?",
+    "answer": "The Big Bang Theory"
+  },
+  {
+    "id": "film-058",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Spanish Netflix series follows a gang led by the Professor robbing the Royal Mint of Spain?",
+    "answer": "Money Heist"
+  },
+  {
+    "id": "film-059",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Disney film follows a girl who sails across the ocean with the demigod Maui?",
+    "answer": "Moana"
+  },
+  {
+    "id": "film-060",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played James Bond in \"Casino Royale\" in 2006?",
+    "answer": "Daniel Craig"
+  },
+  {
+    "id": "film-061",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which film series follows Katniss Everdeen?",
+    "answer": "The Hunger Games"
+  },
+  {
+    "id": "film-062",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Disney film follows Mirabel and her magical family in Colombia?",
+    "answer": "Encanto"
+  },
+  {
+    "id": "film-063",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In which film does the Joker ask \"Why so serious?\"",
+    "answer": "The Dark Knight"
+  },
+  {
+    "id": "film-064",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Bollywood is the film industry of which country?",
+    "answer": "India"
+  },
+  {
+    "id": "film-065",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which director made the Johannesburg sci-fi film \"District 9\"?",
+    "answer": "Neill Blomkamp"
+  },
+  {
+    "id": "film-066",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In \"The Gods Must Be Crazy\", what object falls from a plane into the Kalahari?",
+    "answer": "A Coca-Cola bottle"
+  },
+  {
+    "id": "film-067",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which spy series in 2020 was Netflix's first African original series?",
+    "answer": "Queen Sono"
+  },
+  {
+    "id": "film-068",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which actor played Springbok captain François Pienaar in \"Invictus\"?",
+    "answer": "Matt Damon"
+  },
+  {
+    "id": "film-069",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which Korean film became the first non-English-language film to win the Oscar for Best Picture?",
+    "answer": "Parasite"
+  },
+  {
+    "id": "film-070",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "What was the first fully computer-animated feature film, released in 1995?",
+    "answer": "Toy Story"
+  },
+  {
+    "id": "film-071",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In which country were \"The Lord of the Rings\" films shot?",
+    "answer": "New Zealand"
+  },
+  {
+    "id": "film-072",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which composer wrote the music for \"Star Wars\" and \"Jurassic Park\"?",
+    "answer": "John Williams"
+  },
+  {
+    "id": "film-073",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In Harry Potter, what is the name of Hagrid's three-headed dog?",
+    "answer": "Fluffy"
+  },
+  {
+    "id": "film-074",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which actor voiced Woody in \"Toy Story\"?",
+    "answer": "Tom Hanks"
+  },
+  {
+    "id": "film-075",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which Japanese animation studio made \"Spirited Away\"?",
+    "answer": "Studio Ghibli"
+  },
+  {
+    "id": "film-076",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In \"The Matrix\", which character offers Neo the red pill?",
+    "answer": "Morpheus"
+  },
+  {
+    "id": "film-077",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "How many Infinity Stones are there in the Marvel films?",
+    "answer": "Six"
+  },
+  {
+    "id": "film-078",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "What alias does Walter White use in \"Breaking Bad\"?",
+    "answer": "Heisenberg"
+  },
+  {
+    "id": "film-079",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which actor played the Joker in \"The Dark Knight\"?",
+    "answer": "Heath Ledger"
+  },
+  {
+    "id": "film-080",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "What address does Dory keep repeating in \"Finding Nemo\"?",
+    "answer": "P. Sherman, 42 Wallaby Way, Sydney"
   }
 ]

@@ -3,14 +3,560 @@
     "id": "hist-001",
     "category": "History & Events",
     "difficulty": "easy",
-    "question": "Which wall in Germany fell in 1989?",
-    "answer": "The Berlin Wall"
+    "question": "Who was South Africa's first democratically elected president?",
+    "answer": "Nelson Mandela"
   },
   {
     "id": "hist-002",
     "category": "History & Events",
+    "difficulty": "easy",
+    "question": "In which year did South Africa hold its first democratic elections?",
+    "answer": "1994"
+  },
+  {
+    "id": "hist-003",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which famous ship sank on its first voyage after hitting an iceberg?",
+    "answer": "Titanic"
+  },
+  {
+    "id": "hist-004",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which ancient civilisation built the pyramids at Giza?",
+    "answer": "The ancient Egyptians"
+  },
+  {
+    "id": "hist-005",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which wall, dividing a German city, came down in 1989?",
+    "answer": "The Berlin Wall"
+  },
+  {
+    "id": "hist-006",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "On which date in 2001 were the Twin Towers in New York attacked?",
+    "answer": "11 September"
+  },
+  {
+    "id": "hist-007",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Who was the first Black president of the United States?",
+    "answer": "Barack Obama"
+  },
+  {
+    "id": "hist-008",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which disease caused worldwide lockdowns in 2020?",
+    "answer": "COVID-19"
+  },
+  {
+    "id": "hist-009",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which South African public holiday is celebrated on 27 April?",
+    "answer": "Freedom Day"
+  },
+  {
+    "id": "hist-010",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which South African public holiday is celebrated on 16 June?",
+    "answer": "Youth Day"
+  },
+  {
+    "id": "hist-011",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "On which island off Cape Town was Nelson Mandela imprisoned for eighteen years?",
+    "answer": "Robben Island"
+  },
+  {
+    "id": "hist-012",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "In which country is the Great Wall?",
+    "answer": "China"
+  },
+  {
+    "id": "hist-013",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which ancient empire built the Colosseum?",
+    "answer": "The Roman Empire"
+  },
+  {
+    "id": "hist-014",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What were the kings of ancient Egypt called?",
+    "answer": "Pharaohs"
+  },
+  {
+    "id": "hist-015",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which explorer sailed across the Atlantic to the Americas in 1492?",
+    "answer": "Christopher Columbus"
+  },
+  {
+    "id": "hist-016",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which Jewish girl wrote a famous diary while hiding from the Nazis in Amsterdam?",
+    "answer": "Anne Frank"
+  },
+  {
+    "id": "hist-017",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which South African archbishop won the Nobel Peace Prize in 1984?",
+    "answer": "Desmond Tutu"
+  },
+  {
+    "id": "hist-018",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "By which clan name was Nelson Mandela affectionately known?",
+    "answer": "Madiba"
+  },
+  {
+    "id": "hist-019",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which British princess died in a car crash in Paris in 1997?",
+    "answer": "Princess Diana"
+  },
+  {
+    "id": "hist-020",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which British queen reigned for seventy years until her death in 2022?",
+    "answer": "Queen Elizabeth the Second"
+  },
+  {
+    "id": "hist-021",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Who became King of the United Kingdom in 2022?",
+    "answer": "King Charles the Third"
+  },
+  {
+    "id": "hist-022",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Heritage Day, also known as National Braai Day, is on which date?",
+    "answer": "24 September"
+  },
+  {
+    "id": "hist-023",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which white marble tomb in Agra, India, was built by an emperor for his wife?",
+    "answer": "The Taj Mahal"
+  },
+  {
+    "id": "hist-024",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which famous queen of ancient Egypt had a relationship with Mark Antony?",
+    "answer": "Cleopatra"
+  },
+  {
+    "id": "hist-025",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which artist painted the Mona Lisa?",
+    "answer": "Leonardo da Vinci"
+  },
+  {
+    "id": "hist-026",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which American civil rights leader gave the \"I Have a Dream\" speech?",
+    "answer": "Martin Luther King Jr."
+  },
+  {
+    "id": "hist-027",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Prince Harry married which American actress in 2018?",
+    "answer": "Meghan Markle"
+  },
+  {
+    "id": "hist-028",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What were the seafaring warriors from Scandinavia who raided Europe called?",
+    "answer": "Vikings"
+  },
+  {
+    "id": "hist-029",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which Ukrainian nuclear power plant had a disaster in 1986?",
+    "answer": "Chernobyl"
+  },
+  {
+    "id": "hist-030",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What kind of giant wave hit countries around the Indian Ocean on Boxing Day 2004?",
+    "answer": "A tsunami"
+  },
+  {
+    "id": "hist-031",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which war started in 1939?",
+    "answer": "The Second World War"
+  },
+  {
+    "id": "hist-032",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which French emperor was defeated at the Battle of Waterloo?",
+    "answer": "Napoleon"
+  },
+  {
+    "id": "hist-033",
+    "category": "History & Events",
     "difficulty": "medium",
-    "question": "Which country hosted the 2012 Summer Olympics?",
-    "answer": "The United Kingdom (London)"
+    "question": "In which year did the Second World War end?",
+    "answer": "1945"
+  },
+  {
+    "id": "hist-034",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which country gave the Statue of Liberty to the United States?",
+    "answer": "France"
+  },
+  {
+    "id": "hist-035",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Who was the first person to travel into space?",
+    "answer": "Yuri Gagarin"
+  },
+  {
+    "id": "hist-036",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Mandela Day is celebrated every year on Nelson Mandela's birthday. What is the date?",
+    "answer": "18 July"
+  },
+  {
+    "id": "hist-037",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Who was President of the United States during the attacks of 11 September 2001?",
+    "answer": "George W. Bush"
+  },
+  {
+    "id": "hist-038",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "The Aztec Empire was in which present-day country?",
+    "answer": "Mexico"
+  },
+  {
+    "id": "hist-039",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "In which year did Barack Obama first become president?",
+    "answer": "2009"
+  },
+  {
+    "id": "hist-040",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which Cape Town neighbourhood was destroyed and its people forcibly removed under apartheid?",
+    "answer": "District Six"
+  },
+  {
+    "id": "hist-041",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "In which year was Nelson Mandela released from prison?",
+    "answer": "1990"
+  },
+  {
+    "id": "hist-042",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What name is given to the 1976 student protests against Afrikaans in schools?",
+    "answer": "The Soweto Uprising"
+  },
+  {
+    "id": "hist-043",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which schoolboy became the symbol of the 1976 Soweto Uprising through a famous photograph?",
+    "answer": "Hector Pieterson"
+  },
+  {
+    "id": "hist-044",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which South African president released Nelson Mandela from prison?",
+    "answer": "F. W. de Klerk"
+  },
+  {
+    "id": "hist-045",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Who succeeded Nelson Mandela as President of South Africa in 1999?",
+    "answer": "Thabo Mbeki"
+  },
+  {
+    "id": "hist-046",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which famous Zulu king built the Zulu nation in the early 1800s?",
+    "answer": "Shaka"
+  },
+  {
+    "id": "hist-047",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which war was fought between the British and the Boer republics from 1899 to 1902?",
+    "answer": "The Anglo-Boer War"
+  },
+  {
+    "id": "hist-048",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which Dutchman set up a refreshment station at the Cape for the Dutch East India Company?",
+    "answer": "Jan van Riebeeck"
+  },
+  {
+    "id": "hist-049",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which city was the Titanic sailing to when it sank?",
+    "answer": "New York"
+  },
+  {
+    "id": "hist-050",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "In which year did the Titanic sink?",
+    "answer": "1912"
+  },
+  {
+    "id": "hist-051",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Who was the leader of Nazi Germany during the Second World War?",
+    "answer": "Adolf Hitler"
+  },
+  {
+    "id": "hist-052",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which Japanese city was the first to be hit by an atomic bomb?",
+    "answer": "Hiroshima"
+  },
+  {
+    "id": "hist-053",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+    "answer": "Amelia Earhart"
+  },
+  {
+    "id": "hist-054",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What nickname was given to Britain's decision to leave the European Union?",
+    "answer": "Brexit"
+  },
+  {
+    "id": "hist-055",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Who was the first woman to become Prime Minister of the United Kingdom?",
+    "answer": "Margaret Thatcher"
+  },
+  {
+    "id": "hist-056",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which Roman city was buried by the eruption of Mount Vesuvius?",
+    "answer": "Pompeii"
+  },
+  {
+    "id": "hist-057",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which Roman leader was murdered on the Ides of March?",
+    "answer": "Julius Caesar"
+  },
+  {
+    "id": "hist-058",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What is the title of Nelson Mandela's autobiography?",
+    "answer": "Long Walk to Freedom"
+  },
+  {
+    "id": "hist-059",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "In which year did South Africa go into its first COVID-19 lockdown?",
+    "answer": "2020"
+  },
+  {
+    "id": "hist-060",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Who was the first President of the United States?",
+    "answer": "George Washington"
+  },
+  {
+    "id": "hist-061",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which British prime minister led the country through most of the Second World War?",
+    "answer": "Winston Churchill"
+  },
+  {
+    "id": "hist-062",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which European country colonised Mozambique?",
+    "answer": "Portugal"
+  },
+  {
+    "id": "hist-063",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What name was given to the Dutch-speaking settlers who left the Cape Colony on the Great Trek?",
+    "answer": "Voortrekkers"
+  },
+  {
+    "id": "hist-064",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which Egyptian boy king's tomb was discovered in 1922?",
+    "answer": "Tutankhamun"
+  },
+  {
+    "id": "hist-065",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "At which 1879 battle did the Zulu army defeat a British force?",
+    "answer": "Isandlwana"
+  },
+  {
+    "id": "hist-066",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which Portuguese explorer was the first European to sail around the Cape, in 1488?",
+    "answer": "Bartolomeu Dias"
+  },
+  {
+    "id": "hist-067",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which Portuguese explorer was the first to sail from Europe to India around the Cape?",
+    "answer": "Vasco da Gama"
+  },
+  {
+    "id": "hist-068",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which year did the Soviet Union collapse?",
+    "answer": "1991"
+  },
+  {
+    "id": "hist-069",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which huge 1985 concert raised money for famine relief in Ethiopia?",
+    "answer": "Live Aid"
+  },
+  {
+    "id": "hist-070",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which year did the United Kingdom officially leave the European Union?",
+    "answer": "2020"
+  },
+  {
+    "id": "hist-071",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which of the Seven Wonders of the Ancient World is still standing today?",
+    "answer": "The Great Pyramid of Giza"
+  },
+  {
+    "id": "hist-072",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which ancient Greek poet is said to have written the Iliad and the Odyssey?",
+    "answer": "Homer"
+  },
+  {
+    "id": "hist-073",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "What was the name of the ship that carried the Pilgrims to America in 1620?",
+    "answer": "The Mayflower"
+  },
+  {
+    "id": "hist-074",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which document was adopted at the Congress of the People in Kliptown in 1955?",
+    "answer": "The Freedom Charter"
+  },
+  {
+    "id": "hist-075",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which South African public holiday on 21 March remembers the Sharpeville massacre?",
+    "answer": "Human Rights Day"
+  },
+  {
+    "id": "hist-076",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which South African public holiday on 9 August remembers the 1956 march to the Union Buildings?",
+    "answer": "National Women's Day"
+  },
+  {
+    "id": "hist-077",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which 1960s trial was Nelson Mandela sentenced to life imprisonment?",
+    "answer": "The Rivonia Trial"
+  },
+  {
+    "id": "hist-078",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which ancient city were the famous Hanging Gardens said to be?",
+    "answer": "Babylon"
+  },
+  {
+    "id": "hist-079",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which year did Jan van Riebeeck arrive at the Cape?",
+    "answer": "1652"
+  },
+  {
+    "id": "hist-080",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which empire was founded by Genghis Khan?",
+    "answer": "The Mongol Empire"
   }
 ]
