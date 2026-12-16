@@ -1,7 +1,7 @@
 // Players screen (home): add players, pick categories and game length, start.
 
 import { useRef, useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
@@ -11,12 +11,14 @@ import { useGame, GAME_LENGTHS, MAX_NAME_LENGTH } from '../src/store/GameContext
 import { CATEGORIES, MIXED } from '../src/questions/categories';
 import Button from '../src/components/Button';
 import Chip from '../src/components/Chip';
+import { useDialog } from '../src/components/Dialog';
 
 const MIN_PLAYERS = 2;
 
 export default function PlayersScreen() {
   const { loaded, setup, addPlayer, removePlayer, toggleCategory, setGameLength, startGame } =
     useGame();
+  const showDialog = useDialog();
   const [name, setName] = useState('');
   const [message, setMessage] = useState(''); // small hint shown under the input
   const inputRef = useRef(null);
@@ -41,10 +43,13 @@ export default function PlayersScreen() {
   function handleStart() {
     const started = startGame();
     if (!started) {
-      Alert.alert(
-        'No questions',
-        'There are no questions for the chosen categories and difficulty levels. Try picking more categories, or turn on more difficulty levels in Settings.'
-      );
+      showDialog({
+        icon: 'help-circle',
+        title: 'No questions',
+        message:
+          'There are no questions for the chosen categories and difficulty levels. Try picking more categories, or turn on more difficulty levels in Settings.',
+        buttons: [{ text: 'OK' }],
+      });
       return;
     }
     router.push('/game');

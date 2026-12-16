@@ -2,7 +2,7 @@
 // Changes are kept in a "draft" until you tap Save.
 
 import { useEffect, useState } from 'react';
-import { Alert, BackHandler, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { BackHandler, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { Feather } from '@expo/vector-icons';
@@ -14,6 +14,7 @@ import { PITCHES, SOUND_OPTIONS, playSound } from '../src/audio/sounds';
 import { speakQuestion, stopSpeaking } from '../src/audio/speech';
 import Button from '../src/components/Button';
 import Segmented from '../src/components/Segmented';
+import { useDialog } from '../src/components/Dialog';
 
 const SPEECH_SPEEDS = [
   { key: 'normal', label: 'Normal' },
@@ -22,6 +23,7 @@ const SPEECH_SPEEDS = [
 
 export default function SettingsScreen() {
   const { settings, updateSettings } = useGame();
+  const showDialog = useDialog();
   const [draft, setDraft] = useState(settings); // the settings being edited
   const changed = JSON.stringify(draft) !== JSON.stringify(settings);
 
@@ -60,17 +62,22 @@ export default function SettingsScreen() {
       goBack();
       return;
     }
-    Alert.alert('Discard changes?', 'Your changes have not been saved.', [
-      { text: 'Keep editing', style: 'cancel' },
-      {
-        text: 'Discard',
-        style: 'destructive',
-        onPress: () => {
-          stopSpeaking();
-          goBack();
+    showDialog({
+      icon: 'edit-3',
+      title: 'Discard changes?',
+      message: 'Your changes have not been saved.',
+      buttons: [
+        { text: 'Keep editing', style: 'cancel' },
+        {
+          text: 'Discard',
+          style: 'destructive',
+          onPress: () => {
+            stopSpeaking();
+            goBack();
+          },
         },
-      },
-    ]);
+      ],
+    });
   }
 
   // The phone's back button / gesture works like the back arrow

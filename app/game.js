@@ -5,7 +5,6 @@
 
 import { useEffect, useRef, useState } from 'react';
 import {
-  Alert,
   Animated,
   BackHandler,
   Easing,
@@ -28,6 +27,7 @@ import { categoryLabel } from '../src/questions/categories';
 import { speakQuestion, stopSpeaking } from '../src/audio/speech';
 import { playSound, preloadSound } from '../src/audio/sounds';
 import Button from '../src/components/Button';
+import { useDialog } from '../src/components/Dialog';
 
 const FIRST_TO_END_DELAY = 1500; // ms to wait before ending a "First to 10" game (time for Undo)
 
@@ -35,6 +35,7 @@ export default function GameScreen() {
   useKeepAwake(); // keep the screen on during the game
 
   const { game, settings, nextQuestion, markRevealed, givePoint, undoPoint } = useGame();
+  const showDialog = useDialog();
   const [phase, setPhase] = useState('hidden');
   const [secondsLeft, setSecondsLeft] = useState(settings.answerTime);
   const [flashId, setFlashId] = useState(null); // the player tile that was just tapped
@@ -154,10 +155,15 @@ export default function GameScreen() {
       return;
     }
     // Safety check, in case the host forgot to tap the player who got it right
-    Alert.alert('No point given', 'Nobody got a point for this question. Did someone answer correctly?', [
-      { text: 'Give a point', style: 'cancel' }, // closes the popup so the host can tap a player
-      { text: 'Nobody knew it', onPress: goToNext },
-    ]);
+    showDialog({
+      icon: 'alert-circle',
+      title: 'No point given',
+      message: 'Nobody got a point for this question. Did someone answer correctly?',
+      buttons: [
+        { text: 'Give a point', style: 'cancel' }, // closes the popup so the host can tap a player
+        { text: 'Nobody knew it', onPress: goToNext },
+      ],
+    });
   }
 
   function goToNext() {
@@ -192,24 +198,34 @@ export default function GameScreen() {
   // ---------- Confirmations ----------
 
   function confirmEnd() {
-    Alert.alert('End game?', 'Go to the final scores now?', [
-      { text: 'Keep playing', style: 'cancel' },
-      { text: 'End game', style: 'destructive', onPress: finishGame },
-    ]);
+    showDialog({
+      icon: 'flag',
+      title: 'End game?',
+      message: 'Go to the final scores now?',
+      buttons: [
+        { text: 'Keep playing', style: 'cancel' },
+        { text: 'End game', style: 'destructive', onPress: finishGame },
+      ],
+    });
   }
 
   function confirmLeave() {
-    Alert.alert('Leave game?', 'This game will be lost.', [
-      { text: 'Keep playing', style: 'cancel' },
-      {
-        text: 'Leave',
-        style: 'destructive',
-        onPress: () => {
-          stopQuestion();
-          goBack();
+    showDialog({
+      icon: 'log-out',
+      title: 'Leave game?',
+      message: 'This game and its scores will be lost.',
+      buttons: [
+        { text: 'Keep playing', style: 'cancel' },
+        {
+          text: 'Leave',
+          style: 'destructive',
+          onPress: () => {
+            stopQuestion();
+            goBack();
+          },
         },
-      },
-    ]);
+      ],
+    });
   }
 
   // ---------- What the card shows in each stage ----------

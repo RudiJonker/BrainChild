@@ -12,6 +12,7 @@ import {
 import { Inter_400Regular, Inter_500Medium, Inter_600SemiBold } from '@expo-google-fonts/inter';
 import { colors } from '../src/theme';
 import { GameProvider } from '../src/store/GameContext';
+import { DialogProvider } from '../src/components/Dialog';
 
 export default function RootLayout() {
   const [fontsLoaded] = useFonts({
@@ -28,16 +29,19 @@ export default function RootLayout() {
   }
 
   // GameProvider shares the players and game choices with every screen.
+  // DialogProvider lets every screen show the app's styled popup.
   return (
     <GameProvider>
-      <StatusBar style="light" />
-      <Stack
-        screenOptions={{
-          headerShown: false, // each screen draws its own header
-          contentStyle: { backgroundColor: colors.background },
-          animation: 'fade',
-        }}
-      />
+      <DialogProvider>
+        <StatusBar style="light" />
+        <Stack
+          screenOptions={{
+            headerShown: false, // each screen draws its own header
+            contentStyle: { backgroundColor: colors.background },
+            animation: 'fade',
+          }}
+        />
+      </DialogProvider>
     </GameProvider>
   );
 }

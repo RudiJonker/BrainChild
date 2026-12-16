@@ -1,6 +1,6 @@
 // Leaderboard: the winner (or a tie), every player's score, and what to do next.
 
-import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Redirect, router } from 'expo-router';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
@@ -8,6 +8,7 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { colors, fonts, playerColor, radius, spacing } from '../src/theme';
 import { useGame } from '../src/store/GameContext';
 import Button from '../src/components/Button';
+import { useDialog } from '../src/components/Dialog';
 
 // "Cam", "Cam & Josh", "Cam, Josh & Ninx"
 function joinNames(names) {
@@ -21,6 +22,7 @@ function plural(count, word) {
 
 export default function LeaderboardScreen() {
   const { game, startGame } = useGame();
+  const showDialog = useDialog();
 
   // No finished game (for example after the app reloaded): go home
   if (!game) return <Redirect href="/" />;
@@ -56,7 +58,12 @@ export default function LeaderboardScreen() {
 
   function handleRematch() {
     if (!startGame()) {
-      Alert.alert('No questions', 'There are no questions left for these choices.');
+      showDialog({
+        icon: 'help-circle',
+        title: 'No questions',
+        message: 'There are no questions left for these choices.',
+        buttons: [{ text: 'OK' }],
+      });
       return;
     }
     router.replace('/game');
