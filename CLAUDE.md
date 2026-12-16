@@ -7,7 +7,10 @@
 - `AGENTS.md` is Expo's own general guidance from the template. Where it mentions TypeScript, `tsc` or `src/app/`, this brief wins: plain JavaScript only, screens in `app/`.
 - Always install packages with `npx expo install <package>` so the versions match the SDK.
 - Placeholder sounds come from `node scripts/make-sounds.js`. Replace the `.wav` files in `assets/sounds/` with real ones, keeping the same names.
-- Build progress: step 1 (setup and theme) done.
+- npm `overrides` pins `react-dom` to the same version as `react`; without it `npm install` fails on a web-only peer dependency.
+- Shared state lives in `src/store/GameContext.js` (`useGame()`); saving helpers in `src/store/storage.js`. Category list in `src/questions/categories.js` (keys = JSON file names).
+- Expo Go's floating developer-menu button sits over the top-right corner; it's not part of the app.
+- Build progress: step 1 (setup and theme) and step 2 (Players screen) done.
 
 ---
 

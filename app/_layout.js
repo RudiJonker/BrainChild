@@ -11,6 +11,7 @@ import {
 } from '@expo-google-fonts/space-grotesk';
 import { Inter_400Regular, Inter_500Medium, Inter_600SemiBold } from '@expo-google-fonts/inter';
 import { colors } from '../src/theme';
+import { GameProvider } from '../src/store/GameContext';
 
 export default function RootLayout() {
   const [fontsLoaded] = useFonts({
@@ -26,8 +27,9 @@ export default function RootLayout() {
     return <View style={{ flex: 1, backgroundColor: colors.background }} />;
   }
 
+  // GameProvider shares the players and game choices with every screen.
   return (
-    <>
+    <GameProvider>
       <StatusBar style="light" />
       <Stack
         screenOptions={{
@@ -36,6 +38,6 @@ export default function RootLayout() {
           animation: 'fade',
         }}
       />
-    </>
+    </GameProvider>
   );
 }
