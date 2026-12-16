@@ -1,4 +1,4 @@
-﻿# Brain Child: project setup and context
+# Brain Child: project setup and context
 
 ## Project notes (decisions made during the build)
 
