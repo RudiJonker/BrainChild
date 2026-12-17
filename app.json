@@ -2,6 +2,7 @@
   "expo": {
     "name": "Brain Child",
     "slug": "brain-child",
+    "owner": "rudij",
     "scheme": "brainchild",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +20,13 @@
         "foregroundImage": "./assets/brain-child/adaptive-foreground.png",
         "monochromeImage": "./assets/brain-child/adaptive-monochrome.png",
         "backgroundColor": "#14172B"
-      }
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
     },
     "web": {
       "favicon": "./assets/brain-child/favicon.png"
@@ -37,6 +44,16 @@
           "backgroundColor": "#14172B"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "5f072757-23c8-4e8b-98b6-0702345d861a"
+      }
+    }
   }
 }
