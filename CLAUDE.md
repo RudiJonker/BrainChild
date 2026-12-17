@@ -24,7 +24,8 @@
 - Logo and icons (my own artwork) live in `assets/brain-child/` (originals in `C:\Projects\brain-child files\BrainChild-Assets`). `app.json` uses them for the app icon, Android adaptive icon (with monochrome layer), splash screen (`expo-splash-screen` plugin) and favicon. `logo.png` sits above "Who's playing?". The launcher icon and splash only show in a real build, not in Expo Go.
 - Build settings: `eas.json` has a `preview` profile that builds a release APK (`android.buildType: "apk"`, internal distribution). Versions are kept in `app.json` (`appVersionSource: "local"`): raise `android.versionCode` (and `version`) for every new APK, or phones won't install it over the old one.
 - Questions: 8 categories × 160 = 1,280 (batch 2 added Dec 2026, ids 081–160, pasted straight into the main files). After any change, validate: fields, category name, duplicate ids, numbering gaps, repeated questions across files.
-- Build progress: steps 1–6 done (setup, Players screen, question flow, scoring and leaderboard, settings, no-repeat questions). Next: step 7, EAS build of a release APK.
+- EAS: project is `@rudij/brain-child` on my personal Expo account (`owner` in app.json; not the company account). Expo stores the Android signing key; keep using it, or phones won't accept updates. Build with `npx eas-cli@latest build --profile preview --platform android`.
+- Build progress: all 7 steps done. First APK built 17 Dec 2026 (version 1.0.0, versionCode 1).
 
 ---
 
