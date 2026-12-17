@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "Which empire was founded by Genghis Khan?",
     "answer": "The Mongol Empire"
+  },
+  {
+    "id": "hist-081",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which royal couple got married at Westminster Abbey in 2011?",
+    "answer": "Prince William and Kate Middleton"
+  },
+  {
+    "id": "hist-082",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "In the legend of Troy, what did the Greeks hide their soldiers inside?",
+    "answer": "A wooden horse"
+  },
+  {
+    "id": "hist-083",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which giant reptiles died out about sixty-six million years ago?",
+    "answer": "The dinosaurs"
+  },
+  {
+    "id": "hist-084",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What were the warriors of old Japan called?",
+    "answer": "Samurai"
+  },
+  {
+    "id": "hist-085",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which legendary outlaw robbed the rich to give to the poor?",
+    "answer": "Robin Hood"
+  },
+  {
+    "id": "hist-086",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which legendary king of Britain pulled the sword from the stone?",
+    "answer": "King Arthur"
+  },
+  {
+    "id": "hist-087",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What is the picture writing of ancient Egypt called?",
+    "answer": "Hieroglyphics"
+  },
+  {
+    "id": "hist-088",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "In which Greek city is the Parthenon?",
+    "answer": "Athens"
+  },
+  {
+    "id": "hist-089",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What were the large stone homes of medieval kings and knights called?",
+    "answer": "Castles"
+  },
+  {
+    "id": "hist-090",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which country celebrates its Independence Day on 4 July?",
+    "answer": "The United States"
+  },
+  {
+    "id": "hist-091",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which English king had six wives?",
+    "answer": "Henry the Eighth"
+  },
+  {
+    "id": "hist-092",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which social media platform was renamed X in 2023?",
+    "answer": "Twitter"
+  },
+  {
+    "id": "hist-093",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which language did the ancient Romans speak?",
+    "answer": "Latin"
+  },
+  {
+    "id": "hist-094",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "In which country is Stonehenge?",
+    "answer": "England"
+  },
+  {
+    "id": "hist-095",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which famous pirate was known for his long dark beard?",
+    "answer": "Blackbeard"
+  },
+  {
+    "id": "hist-096",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which family lives in Buckingham Palace?",
+    "answer": "The British royal family"
+  },
+  {
+    "id": "hist-097",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which Indian leader led peaceful protests against British rule and once lived in South Africa?",
+    "answer": "Mahatma Gandhi"
+  },
+  {
+    "id": "hist-098",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What were the fighters who battled in Roman arenas called?",
+    "answer": "Gladiators"
+  },
+  {
+    "id": "hist-099",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What precious stones were discovered around Kimberley in the late 1800s?",
+    "answer": "Diamonds"
+  },
+  {
+    "id": "hist-100",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What do the letters B C stand for in historical dates?",
+    "answer": "Before Christ"
+  },
+  {
+    "id": "hist-101",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "On which date do South Africans celebrate the Day of Reconciliation?",
+    "answer": "16 December"
+  },
+  {
+    "id": "hist-102",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which South African public holiday falls on 26 December?",
+    "answer": "Day of Goodwill"
+  },
+  {
+    "id": "hist-103",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which Paris landmark was built for the 1889 World Fair?",
+    "answer": "The Eiffel Tower"
+  },
+  {
+    "id": "hist-104",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which old London castle is guarded by the Beefeaters?",
+    "answer": "The Tower of London"
+  },
+  {
+    "id": "hist-105",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which ancient Egyptian statue has the body of a lion and the head of a man?",
+    "answer": "The Sphinx"
+  },
+  {
+    "id": "hist-106",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What do historians call the age of knights and castles in Europe?",
+    "answer": "The Middle Ages"
+  },
+  {
+    "id": "hist-107",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which English playwright wrote \"Romeo and Juliet\"?",
+    "answer": "William Shakespeare"
+  },
+  {
+    "id": "hist-108",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which Italian city is famous for its leaning tower?",
+    "answer": "Pisa"
+  },
+  {
+    "id": "hist-109",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which Johannesburg museum tells the story of apartheid?",
+    "answer": "The Apartheid Museum"
+  },
+  {
+    "id": "hist-110",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What do we call a country ruled by a king or queen?",
+    "answer": "A monarchy"
+  },
+  {
+    "id": "hist-111",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "What do we call a person who digs up and studies objects from the past?",
+    "answer": "An archaeologist"
+  },
+  {
+    "id": "hist-112",
+    "category": "History & Events",
+    "difficulty": "easy",
+    "question": "Which international organisation was set up in 1945 to keep world peace?",
+    "answer": "The United Nations"
+  },
+  {
+    "id": "hist-113",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "In which country did the Renaissance begin?",
+    "answer": "Italy"
+  },
+  {
+    "id": "hist-114",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which British nurse was known as \"the Lady with the Lamp\"?",
+    "answer": "Florence Nightingale"
+  },
+  {
+    "id": "hist-115",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "The Cold War was a long rivalry between the United States and which other country?",
+    "answer": "The Soviet Union"
+  },
+  {
+    "id": "hist-116",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "In which year did the First World War begin?",
+    "answer": "1914"
+  },
+  {
+    "id": "hist-117",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What computer scare, also called the Millennium bug, worried the world as 2000 began?",
+    "answer": "The Y2K bug"
+  },
+  {
+    "id": "hist-118",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which French queen is famously, though probably wrongly, said to have said \"let them eat cake\"?",
+    "answer": "Marie Antoinette"
+  },
+  {
+    "id": "hist-119",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "During which war did soldiers hold a famous Christmas truce in 1914?",
+    "answer": "The First World War"
+  },
+  {
+    "id": "hist-120",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which American woman refused to give up her bus seat in 1955?",
+    "answer": "Rosa Parks"
+  },
+  {
+    "id": "hist-121",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which two men were the first to reach the top of Mount Everest in 1953?",
+    "answer": "Edmund Hillary and Tenzing Norgay"
+  },
+  {
+    "id": "hist-122",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which car company made the famous Model T?",
+    "answer": "Ford"
+  },
+  {
+    "id": "hist-123",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which people, among the earliest in southern Africa, are famous for their rock paintings?",
+    "answer": "The San"
+  },
+  {
+    "id": "hist-124",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "King Moshoeshoe the First founded which nation?",
+    "answer": "Lesotho"
+  },
+  {
+    "id": "hist-125",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which South African city was founded after gold was discovered in 1886?",
+    "answer": "Johannesburg"
+  },
+  {
+    "id": "hist-126",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which American mountain has the faces of four presidents carved into it?",
+    "answer": "Mount Rushmore"
+  },
+  {
+    "id": "hist-127",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What were the emperors of Russia called?",
+    "answer": "Tsars"
+  },
+  {
+    "id": "hist-128",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "In which city did the famous Notre-Dame cathedral catch fire in 2019?",
+    "answer": "Paris"
+  },
+  {
+    "id": "hist-129",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which ancient civilisation of Central America is famous for its calendar and pyramids?",
+    "answer": "The Maya"
+  },
+  {
+    "id": "hist-130",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What were the Vikings' long, narrow wooden ships called?",
+    "answer": "Longships"
+  },
+  {
+    "id": "hist-131",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which English queen's navy defeated the Spanish Armada in 1588?",
+    "answer": "Elizabeth the First"
+  },
+  {
+    "id": "hist-132",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which country sent the first person into space?",
+    "answer": "The Soviet Union"
+  },
+  {
+    "id": "hist-133",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "The tradition of the Christmas tree is said to have come from which country?",
+    "answer": "Germany"
+  },
+  {
+    "id": "hist-134",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which age came between the Stone Age and the Iron Age?",
+    "answer": "The Bronze Age"
+  },
+  {
+    "id": "hist-135",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which Cape Town fort is the oldest surviving colonial building in South Africa?",
+    "answer": "The Castle of Good Hope"
+  },
+  {
+    "id": "hist-136",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which city was badly damaged by a great fire in 1666?",
+    "answer": "London"
+  },
+  {
+    "id": "hist-137",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "The Black Death was spread by fleas living on which animals?",
+    "answer": "Rats"
+  },
+  {
+    "id": "hist-138",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What did the ancient Egyptians make paper from?",
+    "answer": "Papyrus reeds"
+  },
+  {
+    "id": "hist-139",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What animals did Hannibal famously take across the Alps?",
+    "answer": "Elephants"
+  },
+  {
+    "id": "hist-140",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which political party did Nelson Mandela lead?",
+    "answer": "The African National Congress"
+  },
+  {
+    "id": "hist-141",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What was the name of the sheep that became the first cloned mammal in 1996?",
+    "answer": "Dolly"
+  },
+  {
+    "id": "hist-142",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Which famous music festival took place on a farm in New York State in 1969?",
+    "answer": "Woodstock"
+  },
+  {
+    "id": "hist-143",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "What is the name given to the Allied landings in Normandy in June 1944?",
+    "answer": "D-Day"
+  },
+  {
+    "id": "hist-144",
+    "category": "History & Events",
+    "difficulty": "medium",
+    "question": "Queen Victoria ruled over which huge empire?",
+    "answer": "The British Empire"
+  },
+  {
+    "id": "hist-145",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which famous English charter limiting the power of the king was signed in 1215?",
+    "answer": "The Magna Carta"
+  },
+  {
+    "id": "hist-146",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "What was the name of Jan van Riebeeck's ship?",
+    "answer": "The Drommedaris"
+  },
+  {
+    "id": "hist-147",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "At which South African railway station was Gandhi thrown off a train in 1893?",
+    "answer": "Pietermaritzburg"
+  },
+  {
+    "id": "hist-148",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Who led the first expedition to reach the South Pole?",
+    "answer": "Roald Amundsen"
+  },
+  {
+    "id": "hist-149",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "What was the name of the ship on which Charles Darwin sailed around the world?",
+    "answer": "HMS Beagle"
+  },
+  {
+    "id": "hist-150",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which year did Elizabeth the Second become queen?",
+    "answer": "1952"
+  },
+  {
+    "id": "hist-151",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which movement in South Africa was led by Steve Biko?",
+    "answer": "The Black Consciousness Movement"
+  },
+  {
+    "id": "hist-152",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which troopship sank off the English coast in 1917, killing over six hundred South Africans?",
+    "answer": "The SS Mendi"
+  },
+  {
+    "id": "hist-153",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which year did South Africa become a republic?",
+    "answer": "1961"
+  },
+  {
+    "id": "hist-154",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "In which year was the Union of South Africa formed?",
+    "answer": "1910"
+  },
+  {
+    "id": "hist-155",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "What was the name of the dog that orbited the Earth in 1957?",
+    "answer": "Laika"
+  },
+  {
+    "id": "hist-156",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "What was the name of the giant container ship that blocked the Suez Canal in 2021?",
+    "answer": "The Ever Given"
+  },
+  {
+    "id": "hist-157",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "What are the giant stone heads on Easter Island called?",
+    "answer": "Moai"
+  },
+  {
+    "id": "hist-158",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "What was the name of Christopher Columbus's largest ship in 1492?",
+    "answer": "The Santa Maria"
+  },
+  {
+    "id": "hist-159",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which ancient Egyptian city had a famous library and a giant lighthouse?",
+    "answer": "Alexandria"
+  },
+  {
+    "id": "hist-160",
+    "category": "History & Events",
+    "difficulty": "hard",
+    "question": "Which ancient stone city gave the modern country of Zimbabwe its name?",
+    "answer": "Great Zimbabwe"
   }
 ]

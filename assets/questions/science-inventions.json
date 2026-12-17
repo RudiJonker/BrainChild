@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "Roughly how long does light from the Sun take to reach Earth?",
     "answer": "About eight minutes"
+  },
+  {
+    "id": "sci-081",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which organ do we use to think?",
+    "answer": "The brain"
+  },
+  {
+    "id": "sci-082",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which organs help us breathe?",
+    "answer": "The lungs"
+  },
+  {
+    "id": "sci-083",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which planet is third from the Sun?",
+    "answer": "Earth"
+  },
+  {
+    "id": "sci-084",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do we call animals that eat both plants and meat?",
+    "answer": "Omnivores"
+  },
+  {
+    "id": "sci-085",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do we call an animal that eats only meat?",
+    "answer": "A carnivore"
+  },
+  {
+    "id": "sci-086",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which instrument do astronomers use to look at distant stars and planets?",
+    "answer": "A telescope"
+  },
+  {
+    "id": "sci-087",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which instrument makes tiny things look much bigger?",
+    "answer": "A microscope"
+  },
+  {
+    "id": "sci-088",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Roughly how many hours does it take the Earth to spin around once?",
+    "answer": "Twenty-four"
+  },
+  {
+    "id": "sci-089",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Roughly how many days does it take the Earth to travel around the Sun?",
+    "answer": "Three hundred and sixty-five"
+  },
+  {
+    "id": "sci-090",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which navigation tool has a magnetic needle that points north?",
+    "answer": "A compass"
+  },
+  {
+    "id": "sci-091",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which company makes the Windows operating system?",
+    "answer": "Microsoft"
+  },
+  {
+    "id": "sci-092",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which company makes the Galaxy range of smartphones?",
+    "answer": "Samsung"
+  },
+  {
+    "id": "sci-093",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which video-sharing website started in 2005 and is now owned by Google?",
+    "answer": "YouTube"
+  },
+  {
+    "id": "sci-094",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which part of a plant grows underground and takes in water?",
+    "answer": "The roots"
+  },
+  {
+    "id": "sci-095",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which sense do we use our nose for?",
+    "answer": "Smell"
+  },
+  {
+    "id": "sci-096",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "How many senses are humans traditionally said to have?",
+    "answer": "Five"
+  },
+  {
+    "id": "sci-097",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do bees collect from flowers to make honey?",
+    "answer": "Nectar"
+  },
+  {
+    "id": "sci-098",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which part of the body contains the eardrum?",
+    "answer": "The ear"
+  },
+  {
+    "id": "sci-099",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which gas puts the bubbles in fizzy drinks?",
+    "answer": "Carbon dioxide"
+  },
+  {
+    "id": "sci-100",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do we call animals that are active at night and sleep during the day?",
+    "answer": "Nocturnal"
+  },
+  {
+    "id": "sci-101",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the name of Apple's tablet computer?",
+    "answer": "The iPad"
+  },
+  {
+    "id": "sci-102",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do we call the path a planet follows around the Sun?",
+    "answer": "Its orbit"
+  },
+  {
+    "id": "sci-103",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which lizard is famous for changing colour to blend in?",
+    "answer": "The chameleon"
+  },
+  {
+    "id": "sci-104",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the largest land animal?",
+    "answer": "The African elephant"
+  },
+  {
+    "id": "sci-105",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the tallest animal in the world?",
+    "answer": "The giraffe"
+  },
+  {
+    "id": "sci-106",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Is a whale a fish or a mammal?",
+    "answer": "A mammal"
+  },
+  {
+    "id": "sci-107",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What do we call scientists who study stars and planets?",
+    "answer": "Astronomers"
+  },
+  {
+    "id": "sci-108",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What does a battery store?",
+    "answer": "Energy"
+  },
+  {
+    "id": "sci-109",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is the force that makes a magnet pull iron towards it called?",
+    "answer": "Magnetism"
+  },
+  {
+    "id": "sci-110",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What kind of energy do solar panels turn into electricity?",
+    "answer": "Sunlight, or solar energy"
+  },
+  {
+    "id": "sci-111",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "What is molten rock called once it flows out of a volcano?",
+    "answer": "Lava"
+  },
+  {
+    "id": "sci-112",
+    "category": "Science & Inventions",
+    "difficulty": "easy",
+    "question": "Which light gas is used to make party balloons float?",
+    "answer": "Helium"
+  },
+  {
+    "id": "sci-113",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is it called when liquid water turns into a gas?",
+    "answer": "Evaporation"
+  },
+  {
+    "id": "sci-114",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which pair of organs filters the blood and makes urine?",
+    "answer": "The kidneys"
+  },
+  {
+    "id": "sci-115",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What green substance in leaves helps plants capture sunlight?",
+    "answer": "Chlorophyll"
+  },
+  {
+    "id": "sci-116",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the Earth's thin outer layer called?",
+    "answer": "The crust"
+  },
+  {
+    "id": "sci-117",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the smallest planet in our solar system?",
+    "answer": "Mercury"
+  },
+  {
+    "id": "sci-118",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which force slows things down when they rub against each other?",
+    "answer": "Friction"
+  },
+  {
+    "id": "sci-119",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which German engineer built the first practical petrol-powered car in the 1880s?",
+    "answer": "Karl Benz"
+  },
+  {
+    "id": "sci-120",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which part of a computer is often called its brain?",
+    "answer": "The processor, or CPU"
+  },
+  {
+    "id": "sci-121",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which instrument measures air pressure to help forecast the weather?",
+    "answer": "A barometer"
+  },
+  {
+    "id": "sci-122",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which scientist discovered radium and won Nobel Prizes in two different sciences?",
+    "answer": "Marie Curie"
+  },
+  {
+    "id": "sci-123",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which Italian scientist used a telescope to discover four moons of Jupiter?",
+    "answer": "Galileo"
+  },
+  {
+    "id": "sci-124",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which large space telescope, the successor to Hubble, was launched in 2021?",
+    "answer": "The James Webb Space Telescope"
+  },
+  {
+    "id": "sci-125",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "How many chambers does the human heart have?",
+    "answer": "Four"
+  },
+  {
+    "id": "sci-126",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which blood cells help the body fight infection?",
+    "answer": "White blood cells"
+  },
+  {
+    "id": "sci-127",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the largest organ inside the human body?",
+    "answer": "The liver"
+  },
+  {
+    "id": "sci-128",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is the scientific study of animals called?",
+    "answer": "Zoology"
+  },
+  {
+    "id": "sci-129",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "In which year was the first iPhone released?",
+    "answer": "2007"
+  },
+  {
+    "id": "sci-130",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What do the letters G P S stand for?",
+    "answer": "Global Positioning System"
+  },
+  {
+    "id": "sci-131",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What do we call a harmful program that spreads from computer to computer?",
+    "answer": "A computer virus"
+  },
+  {
+    "id": "sci-132",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What do we call animals that have a backbone?",
+    "answer": "Vertebrates"
+  },
+  {
+    "id": "sci-133",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Frogs, toads and salamanders belong to which group of animals?",
+    "answer": "Amphibians"
+  },
+  {
+    "id": "sci-134",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What do we call a group of stars that forms a pattern in the sky?",
+    "answer": "A constellation"
+  },
+  {
+    "id": "sci-135",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which constellation looks like a hunter with a belt of three bright stars?",
+    "answer": "Orion"
+  },
+  {
+    "id": "sci-136",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which cross-shaped group of stars helps people in South Africa find south at night?",
+    "answer": "The Southern Cross"
+  },
+  {
+    "id": "sci-137",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Elon Musk helped build which online payment company?",
+    "answer": "PayPal"
+  },
+  {
+    "id": "sci-138",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What are the three main states of matter?",
+    "answer": "Solid, liquid and gas"
+  },
+  {
+    "id": "sci-139",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "What is it called when an animal sleeps through the winter?",
+    "answer": "Hibernation"
+  },
+  {
+    "id": "sci-140",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which vitamin are oranges famous for?",
+    "answer": "Vitamin C"
+  },
+  {
+    "id": "sci-141",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which body system is made up of the brain, spinal cord and nerves?",
+    "answer": "The nervous system"
+  },
+  {
+    "id": "sci-142",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which instrument does a doctor use to listen to your heartbeat?",
+    "answer": "A stethoscope"
+  },
+  {
+    "id": "sci-143",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which coloured part of the eye controls how much light gets in?",
+    "answer": "The iris"
+  },
+  {
+    "id": "sci-144",
+    "category": "Science & Inventions",
+    "difficulty": "medium",
+    "question": "Which kind of renewable energy uses turbines turned by moving air?",
+    "answer": "Wind power"
+  },
+  {
+    "id": "sci-145",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which monk is known as the father of genetics for his experiments with pea plants?",
+    "answer": "Gregor Mendel"
+  },
+  {
+    "id": "sci-146",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What do the letters N A S A stand for?",
+    "answer": "National Aeronautics and Space Administration"
+  },
+  {
+    "id": "sci-147",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which planet spins on its side?",
+    "answer": "Uranus"
+  },
+  {
+    "id": "sci-148",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the closest star to Earth after the Sun?",
+    "answer": "Proxima Centauri"
+  },
+  {
+    "id": "sci-149",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the upward force that helps things float in water called?",
+    "answer": "Buoyancy"
+  },
+  {
+    "id": "sci-150",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which organ produces insulin?",
+    "answer": "The pancreas"
+  },
+  {
+    "id": "sci-151",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which Italian inventor is usually credited with inventing radio?",
+    "answer": "Guglielmo Marconi"
+  },
+  {
+    "id": "sci-152",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the smallest bone in the human body, found in the ear?",
+    "answer": "The stirrup, or stapes"
+  },
+  {
+    "id": "sci-153",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which free computer operating system is backed by Mark Shuttleworth's company Canonical?",
+    "answer": "Ubuntu"
+  },
+  {
+    "id": "sci-154",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which metal is liquid at room temperature?",
+    "answer": "Mercury"
+  },
+  {
+    "id": "sci-155",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the chemical symbol for silver?",
+    "answer": "Ag"
+  },
+  {
+    "id": "sci-156",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What is the chemical symbol for potassium?",
+    "answer": "K"
+  },
+  {
+    "id": "sci-157",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Roughly what temperature in degrees Celsius is absolute zero?",
+    "answer": "Minus 273 degrees"
+  },
+  {
+    "id": "sci-158",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "What was the name of the supercontinent that existed millions of years ago?",
+    "answer": "Pangaea"
+  },
+  {
+    "id": "sci-159",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which astronomer argued in the 1500s that the Earth goes around the Sun?",
+    "answer": "Nicolaus Copernicus"
+  },
+  {
+    "id": "sci-160",
+    "category": "Science & Inventions",
+    "difficulty": "hard",
+    "question": "Which part of the brain mainly controls balance and coordination?",
+    "answer": "The cerebellum"
   }
 ]

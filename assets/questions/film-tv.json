@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "What address does Dory keep repeating in \"Finding Nemo\"?",
     "answer": "P. Sherman, 42 Wallaby Way, Sydney"
+  },
+  {
+    "id": "film-081",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In \"Home Alone\", what is the name of the boy accidentally left behind at Christmas?",
+    "answer": "Kevin"
+  },
+  {
+    "id": "film-082",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In which Christmas film does Will Ferrell play Buddy, a man raised by elves?",
+    "answer": "Elf"
+  },
+  {
+    "id": "film-083",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which grumpy green character tries to steal Christmas from Whoville?",
+    "answer": "The Grinch"
+  },
+  {
+    "id": "film-084",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which miserly old man is visited by three ghosts in \"A Christmas Carol\"?",
+    "answer": "Ebenezer Scrooge"
+  },
+  {
+    "id": "film-085",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Who is the headmaster of Hogwarts for most of the Harry Potter story?",
+    "answer": "Dumbledore"
+  },
+  {
+    "id": "film-086",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What kind of animal is Shrek's talkative best friend?",
+    "answer": "A donkey"
+  },
+  {
+    "id": "film-087",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Pixar film follows monsters who scare children to power their city?",
+    "answer": "Monsters, Inc."
+  },
+  {
+    "id": "film-088",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Disney film features a street boy, a magic lamp and a genie?",
+    "answer": "Aladdin"
+  },
+  {
+    "id": "film-089",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What kind of animal is Dumbo?",
+    "answer": "An elephant"
+  },
+  {
+    "id": "film-090",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which superhero comes from the planet Krypton?",
+    "answer": "Superman"
+  },
+  {
+    "id": "film-091",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is Batman's real name?",
+    "answer": "Bruce Wayne"
+  },
+  {
+    "id": "film-092",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Marvel hero turns into a huge green giant when he gets angry?",
+    "answer": "The Hulk"
+  },
+  {
+    "id": "film-093",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Marvel hero carries a round shield with a star on it?",
+    "answer": "Captain America"
+  },
+  {
+    "id": "film-094",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which cartoon family is made up of Homer, Marge, Bart, Lisa and Maggie?",
+    "answer": "The Simpsons"
+  },
+  {
+    "id": "film-095",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Disney film features Cruella de Vil and lots of spotted puppies?",
+    "answer": "101 Dalmatians"
+  },
+  {
+    "id": "film-096",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In Star Wars, who is Luke Skywalker's father?",
+    "answer": "Darth Vader"
+  },
+  {
+    "id": "film-097",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which small green Jedi Master speaks with his words in an unusual order?",
+    "answer": "Yoda"
+  },
+  {
+    "id": "film-098",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What are the small yellow helpers in \"Despicable Me\" called?",
+    "answer": "Minions"
+  },
+  {
+    "id": "film-099",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "What is the name of the panda in \"Kung Fu Panda\"?",
+    "answer": "Po"
+  },
+  {
+    "id": "film-100",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In the animated film \"Madagascar\", what kind of animal is Alex?",
+    "answer": "A lion"
+  },
+  {
+    "id": "film-101",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Disney mermaid dreams of living on land?",
+    "answer": "Ariel"
+  },
+  {
+    "id": "film-102",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Netflix series follows Wednesday Addams at Nevermore Academy?",
+    "answer": "Wednesday"
+  },
+  {
+    "id": "film-103",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In \"Ice Age\", what kind of animal is Manny?",
+    "answer": "A woolly mammoth"
+  },
+  {
+    "id": "film-104",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In which singing show do the judges spin their chairs around when they like a voice?",
+    "answer": "The Voice"
+  },
+  {
+    "id": "film-105",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Pixar film follows a boy called Miguel into the Land of the Dead?",
+    "answer": "Coco"
+  },
+  {
+    "id": "film-106",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which 1975 film features a giant shark attacking swimmers?",
+    "answer": "Jaws"
+  },
+  {
+    "id": "film-107",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which actor plays Spider-Man in the Marvel films alongside Zendaya?",
+    "answer": "Tom Holland"
+  },
+  {
+    "id": "film-108",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which Disney film tells the story of a young deer growing up in the forest?",
+    "answer": "Bambi"
+  },
+  {
+    "id": "film-109",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "In Harry Potter, which sport is played on flying broomsticks?",
+    "answer": "Quidditch"
+  },
+  {
+    "id": "film-110",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which wizard in \"The Lord of the Rings\" goes from Grey to White?",
+    "answer": "Gandalf"
+  },
+  {
+    "id": "film-111",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which children's show features Big Bird, Elmo and Cookie Monster?",
+    "answer": "Sesame Street"
+  },
+  {
+    "id": "film-112",
+    "category": "Film & TV",
+    "difficulty": "easy",
+    "question": "Which film series follows a boy called Hiccup and his dragon Toothless?",
+    "answer": "How to Train Your Dragon"
+  },
+  {
+    "id": "film-113",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played Kevin in \"Home Alone\"?",
+    "answer": "Macaulay Culkin"
+  },
+  {
+    "id": "film-114",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which 2004 Christmas film follows a magical train ride to the North Pole?",
+    "answer": "The Polar Express"
+  },
+  {
+    "id": "film-115",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played the Grinch in the 2000 live-action film?",
+    "answer": "Jim Carrey"
+  },
+  {
+    "id": "film-116",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In which language is the South African soapie \"7de Laan\" mainly performed?",
+    "answer": "Afrikaans"
+  },
+  {
+    "id": "film-117",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "What is the South African version of Sesame Street called?",
+    "answer": "Takalani Sesame"
+  },
+  {
+    "id": "film-118",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played Wolverine in the X-Men films?",
+    "answer": "Hugh Jackman"
+  },
+  {
+    "id": "film-119",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor played Captain America in the Marvel films?",
+    "answer": "Chris Evans"
+  },
+  {
+    "id": "film-120",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actress played Wonder Woman in the 2017 film?",
+    "answer": "Gal Gadot"
+  },
+  {
+    "id": "film-121",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actor plays the wisecracking antihero Deadpool?",
+    "answer": "Ryan Reynolds"
+  },
+  {
+    "id": "film-122",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Wolverine, Storm and Cyclops belong to which team of mutants?",
+    "answer": "The X-Men"
+  },
+  {
+    "id": "film-123",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Stranger Things character, played by Millie Bobby Brown, has psychic powers?",
+    "answer": "Eleven"
+  },
+  {
+    "id": "film-124",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In the American \"The Office\", which salesman constantly pranks Dwight?",
+    "answer": "Jim Halpert"
+  },
+  {
+    "id": "film-125",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Friends character's catchphrase is \"How you doin'?\"",
+    "answer": "Joey"
+  },
+  {
+    "id": "film-126",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which comedy series is set in a New York police precinct with Jake Peralta?",
+    "answer": "Brooklyn Nine-Nine"
+  },
+  {
+    "id": "film-127",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which medical drama follows the surgeon Meredith Grey?",
+    "answer": "Grey's Anatomy"
+  },
+  {
+    "id": "film-128",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Netflix drama follows the life of Queen Elizabeth the Second?",
+    "answer": "The Crown"
+  },
+  {
+    "id": "film-129",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In \"Ice Age\", what is the name of the squirrel obsessed with his acorn?",
+    "answer": "Scrat"
+  },
+  {
+    "id": "film-130",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Pixar film follows a family of superheroes led by Mr. Incredible?",
+    "answer": "The Incredibles"
+  },
+  {
+    "id": "film-131",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In the Shrek films, what is the name of the kingdom ruled by Fiona's parents?",
+    "answer": "Far Far Away"
+  },
+  {
+    "id": "film-132",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In which 1994 film does the main character say \"Life is like a box of chocolates\"?",
+    "answer": "Forrest Gump"
+  },
+  {
+    "id": "film-133",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Hogwarts house is Harry Potter sorted into?",
+    "answer": "Gryffindor"
+  },
+  {
+    "id": "film-134",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which film series features the Autobots and the Decepticons?",
+    "answer": "Transformers"
+  },
+  {
+    "id": "film-135",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In which film series does Tom Cruise play the agent Ethan Hunt?",
+    "answer": "Mission: Impossible"
+  },
+  {
+    "id": "film-136",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which actress played Katniss Everdeen?",
+    "answer": "Jennifer Lawrence"
+  },
+  {
+    "id": "film-137",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Disney film follows a young woman who takes her father's place in the Chinese army?",
+    "answer": "Mulan"
+  },
+  {
+    "id": "film-138",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which film series is famous for the line \"May the Force be with you\"?",
+    "answer": "Star Wars"
+  },
+  {
+    "id": "film-139",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "What is Chandler's surname in Friends?",
+    "answer": "Bing"
+  },
+  {
+    "id": "film-140",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Star Wars series follows a bounty hunter protecting a little alien called Grogu?",
+    "answer": "The Mandalorian"
+  },
+  {
+    "id": "film-141",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which cooking competition show features Gordon Ramsay running a tough restaurant kitchen?",
+    "answer": "Hell's Kitchen"
+  },
+  {
+    "id": "film-142",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which 2019 Marvel film ended the Infinity Saga with a final battle against Thanos?",
+    "answer": "Avengers: Endgame"
+  },
+  {
+    "id": "film-143",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "In \"Finding Nemo\", what is the name of Nemo's father?",
+    "answer": "Marlin"
+  },
+  {
+    "id": "film-144",
+    "category": "Film & TV",
+    "difficulty": "medium",
+    "question": "Which Netflix series follows the chess prodigy Beth Harmon?",
+    "answer": "The Queen's Gambit"
+  },
+  {
+    "id": "film-145",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which 2019 Netflix animated film tells how a lazy postman and a toymaker began the Santa legend?",
+    "answer": "Klaus"
+  },
+  {
+    "id": "film-146",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which South African actor played T'Chaka, the Black Panther's father, in the Marvel films?",
+    "answer": "John Kani"
+  },
+  {
+    "id": "film-147",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which South African actress starred alongside Viola Davis in \"The Woman King\"?",
+    "answer": "Thuso Mbedu"
+  },
+  {
+    "id": "film-148",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which South African comedian, who is also a medical doctor, starred in the film \"Material\"?",
+    "answer": "Riaad Moosa"
+  },
+  {
+    "id": "film-149",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which British comedian played \"The Guv\" in the South African film \"Spud\"?",
+    "answer": "John Cleese"
+  },
+  {
+    "id": "film-150",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In Harry Potter, what is the name of Voldemort's snake?",
+    "answer": "Nagini"
+  },
+  {
+    "id": "film-151",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which actor voices Shrek?",
+    "answer": "Mike Myers"
+  },
+  {
+    "id": "film-152",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which film won the very first Oscar for Best Animated Feature?",
+    "answer": "Shrek"
+  },
+  {
+    "id": "film-153",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "What is the name of Captain Jack Sparrow's ship with black sails?",
+    "answer": "The Black Pearl"
+  },
+  {
+    "id": "film-154",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In \"Toy Story\", what is the name of the boy who owns Woody and Buzz?",
+    "answer": "Andy"
+  },
+  {
+    "id": "film-155",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which director made \"Jurassic Park\" and \"E.T.\"?",
+    "answer": "Steven Spielberg"
+  },
+  {
+    "id": "film-156",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In \"The Lion King\", what does \"Hakuna Matata\" mean?",
+    "answer": "No worries"
+  },
+  {
+    "id": "film-157",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "Which 1939 film follows Dorothy along the Yellow Brick Road?",
+    "answer": "The Wizard of Oz"
+  },
+  {
+    "id": "film-158",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "What is the name of Han Solo's spaceship in Star Wars?",
+    "answer": "The Millennium Falcon"
+  },
+  {
+    "id": "film-159",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In \"Breaking Bad\", what is Jesse's surname?",
+    "answer": "Pinkman"
+  },
+  {
+    "id": "film-160",
+    "category": "Film & TV",
+    "difficulty": "hard",
+    "question": "In Friends, what is the name of Ross's pet monkey?",
+    "answer": "Marcel"
   }
 ]

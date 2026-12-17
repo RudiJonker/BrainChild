@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "In which city is the Hagia Sophia?",
     "answer": "Istanbul"
+  },
+  {
+    "id": "geo-081",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital of China?",
+    "answer": "Beijing"
+  },
+  {
+    "id": "geo-082",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital of Russia?",
+    "answer": "Moscow"
+  },
+  {
+    "id": "geo-083",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital of Ireland?",
+    "answer": "Dublin"
+  },
+  {
+    "id": "geo-084",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which country is the Eiffel Tower?",
+    "answer": "France"
+  },
+  {
+    "id": "geo-085",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "On which continent is Egypt?",
+    "answer": "Africa"
+  },
+  {
+    "id": "geo-086",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "On which continent is Brazil?",
+    "answer": "South America"
+  },
+  {
+    "id": "geo-087",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the name of the world's largest coral reef, off the coast of Australia?",
+    "answer": "The Great Barrier Reef"
+  },
+  {
+    "id": "geo-088",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which country is the clock tower known as Big Ben?",
+    "answer": "The United Kingdom"
+  },
+  {
+    "id": "geo-089",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which American desert city is famous for its casinos?",
+    "answer": "Las Vegas"
+  },
+  {
+    "id": "geo-090",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which American city is the Golden Gate Bridge?",
+    "answer": "San Francisco"
+  },
+  {
+    "id": "geo-091",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which Australian city is the famous Opera House?",
+    "answer": "Sydney"
+  },
+  {
+    "id": "geo-092",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which city are the Union Buildings?",
+    "answer": "Pretoria"
+  },
+  {
+    "id": "geo-093",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which province is Cape Town?",
+    "answer": "Western Cape"
+  },
+  {
+    "id": "geo-094",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which province is Johannesburg?",
+    "answer": "Gauteng"
+  },
+  {
+    "id": "geo-095",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "How many oceans are there on Earth?",
+    "answer": "Five"
+  },
+  {
+    "id": "geo-096",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which country is the city of Barcelona?",
+    "answer": "Spain"
+  },
+  {
+    "id": "geo-097",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What do we call a piece of land completely surrounded by water?",
+    "answer": "An island"
+  },
+  {
+    "id": "geo-098",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which mountain range stretches across Switzerland, France, Italy and Austria?",
+    "answer": "The Alps"
+  },
+  {
+    "id": "geo-099",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which mountain range is Mount Everest?",
+    "answer": "The Himalayas"
+  },
+  {
+    "id": "geo-100",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which American state is made up of islands in the Pacific Ocean?",
+    "answer": "Hawaii"
+  },
+  {
+    "id": "geo-101",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which country has a flag with a red circle on a white background?",
+    "answer": "Japan"
+  },
+  {
+    "id": "geo-102",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which Italian city is famous for its canals and gondolas?",
+    "answer": "Venice"
+  },
+  {
+    "id": "geo-103",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital of South Korea?",
+    "answer": "Seoul"
+  },
+  {
+    "id": "geo-104",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital of Mexico?",
+    "answer": "Mexico City"
+  },
+  {
+    "id": "geo-105",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which island country is famous for geysers, glaciers and the Northern Lights?",
+    "answer": "Iceland"
+  },
+  {
+    "id": "geo-106",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which direction does the Sun rise?",
+    "answer": "East"
+  },
+  {
+    "id": "geo-107",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What do we call a mountain that can erupt with lava?",
+    "answer": "A volcano"
+  },
+  {
+    "id": "geo-108",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Is South Africa in the Northern or Southern Hemisphere?",
+    "answer": "The Southern Hemisphere"
+  },
+  {
+    "id": "geo-109",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the frozen region around the North Pole called?",
+    "answer": "The Arctic"
+  },
+  {
+    "id": "geo-110",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which country is the city of Lagos?",
+    "answer": "Nigeria"
+  },
+  {
+    "id": "geo-111",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What do we call a book of maps?",
+    "answer": "An atlas"
+  },
+  {
+    "id": "geo-112",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "In which country is the city of Toronto?",
+    "answer": "Canada"
+  },
+  {
+    "id": "geo-113",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the capital of Scotland?",
+    "answer": "Edinburgh"
+  },
+  {
+    "id": "geo-114",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the largest country in Africa by area?",
+    "answer": "Algeria"
+  },
+  {
+    "id": "geo-115",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which long, thin country stretches down the west coast of South America?",
+    "answer": "Chile"
+  },
+  {
+    "id": "geo-116",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which South African city is known as the City of Roses?",
+    "answer": "Bloemfontein"
+  },
+  {
+    "id": "geo-117",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is South Africa's largest province by area?",
+    "answer": "Northern Cape"
+  },
+  {
+    "id": "geo-118",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is South Africa's smallest province by area?",
+    "answer": "Gauteng"
+  },
+  {
+    "id": "geo-119",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the name of the huge inland river delta in Botswana?",
+    "answer": "The Okavango Delta"
+  },
+  {
+    "id": "geo-120",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which canal connects the Atlantic and Pacific oceans through Central America?",
+    "answer": "The Panama Canal"
+  },
+  {
+    "id": "geo-121",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "In which country is the volcano Mount Etna?",
+    "answer": "Italy"
+  },
+  {
+    "id": "geo-122",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the smallest of the world's oceans?",
+    "answer": "The Arctic Ocean"
+  },
+  {
+    "id": "geo-123",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the capital of Nigeria?",
+    "answer": "Abuja"
+  },
+  {
+    "id": "geo-124",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Accra is the capital of which country?",
+    "answer": "Ghana"
+  },
+  {
+    "id": "geo-125",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Maputo is the capital of which country?",
+    "answer": "Mozambique"
+  },
+  {
+    "id": "geo-126",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the capital of Lesotho?",
+    "answer": "Maseru"
+  },
+  {
+    "id": "geo-127",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which river carries more water than any other river in the world?",
+    "answer": "The Amazon"
+  },
+  {
+    "id": "geo-128",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which desert runs along Namibia's Atlantic coast?",
+    "answer": "The Namib"
+  },
+  {
+    "id": "geo-129",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the name of the giant red rock in Australia's outback?",
+    "answer": "Uluru"
+  },
+  {
+    "id": "geo-130",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the largest state in the United States by area?",
+    "answer": "Alaska"
+  },
+  {
+    "id": "geo-131",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which peninsula ends at Cape Point near Cape Town?",
+    "answer": "The Cape Peninsula"
+  },
+  {
+    "id": "geo-132",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which island nation east of Madagascar was once home to the dodo?",
+    "answer": "Mauritius"
+  },
+  {
+    "id": "geo-133",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the capital of Thailand?",
+    "answer": "Bangkok"
+  },
+  {
+    "id": "geo-134",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the capital of India?",
+    "answer": "New Delhi"
+  },
+  {
+    "id": "geo-135",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the capital of Austria?",
+    "answer": "Vienna"
+  },
+  {
+    "id": "geo-136",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the capital of Norway?",
+    "answer": "Oslo"
+  },
+  {
+    "id": "geo-137",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What name is often given to the region made up of Australia, New Zealand and the Pacific islands?",
+    "answer": "Oceania"
+  },
+  {
+    "id": "geo-138",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which American city is nicknamed the Windy City?",
+    "answer": "Chicago"
+  },
+  {
+    "id": "geo-139",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What are the imaginary lines running from the North Pole to the South Pole on a map called?",
+    "answer": "Lines of longitude"
+  },
+  {
+    "id": "geo-140",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which large desert covers parts of Mongolia and China?",
+    "answer": "The Gobi Desert"
+  },
+  {
+    "id": "geo-141",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "In which American state is the Grand Canyon?",
+    "answer": "Arizona"
+  },
+  {
+    "id": "geo-142",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which sea is so salty that people can easily float in it?",
+    "answer": "The Dead Sea"
+  },
+  {
+    "id": "geo-143",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which island country lies just south of India?",
+    "answer": "Sri Lanka"
+  },
+  {
+    "id": "geo-144",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which line of latitude passes through Limpopo in the north of South Africa?",
+    "answer": "The Tropic of Capricorn"
+  },
+  {
+    "id": "geo-145",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the line of zero degrees longitude called?",
+    "answer": "The Prime Meridian"
+  },
+  {
+    "id": "geo-146",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Kampala is the capital of which country?",
+    "answer": "Uganda"
+  },
+  {
+    "id": "geo-147",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Kigali is the capital of which country?",
+    "answer": "Rwanda"
+  },
+  {
+    "id": "geo-148",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the capital of Zambia?",
+    "answer": "Lusaka"
+  },
+  {
+    "id": "geo-149",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the capital of Eswatini?",
+    "answer": "Mbabane (Lobamba is the royal capital)"
+  },
+  {
+    "id": "geo-150",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is South Africa's largest dam?",
+    "answer": "The Gariep Dam"
+  },
+  {
+    "id": "geo-151",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which river flows through Rome?",
+    "answer": "The Tiber"
+  },
+  {
+    "id": "geo-152",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is a narrow strip of land that joins two larger pieces of land called?",
+    "answer": "An isthmus"
+  },
+  {
+    "id": "geo-153",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which mountain range in Russia is said to divide Europe from Asia?",
+    "answer": "The Ural Mountains"
+  },
+  {
+    "id": "geo-154",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which desert in Chile is one of the driest places on Earth?",
+    "answer": "The Atacama Desert"
+  },
+  {
+    "id": "geo-155",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which African country has more ancient pyramids than Egypt?",
+    "answer": "Sudan"
+  },
+  {
+    "id": "geo-156",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "The island of Zanzibar is part of which country?",
+    "answer": "Tanzania"
+  },
+  {
+    "id": "geo-157",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which narrow stretch of sea separates Spain from Morocco?",
+    "answer": "The Strait of Gibraltar"
+  },
+  {
+    "id": "geo-158",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the capital of New Zealand?",
+    "answer": "Wellington"
+  },
+  {
+    "id": "geo-159",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which river forms part of the border between the United States and Mexico?",
+    "answer": "The Rio Grande"
+  },
+  {
+    "id": "geo-160",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the capital of Morocco?",
+    "answer": "Rabat"
   }
 ]

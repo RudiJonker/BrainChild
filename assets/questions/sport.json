@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "At which Johannesburg stadium did the Springboks win the 1995 Rugby World Cup final?",
     "answer": "Ellis Park"
+  },
+  {
+    "id": "sport-081",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport do players use a cue to pot coloured balls into pockets?",
+    "answer": "Snooker"
+  },
+  {
+    "id": "sport-082",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport do the forwards pack down in a scrum?",
+    "answer": "Rugby"
+  },
+  {
+    "id": "sport-083",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In soccer, what colour card means a player is sent off?",
+    "answer": "Red"
+  },
+  {
+    "id": "sport-084",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In soccer, what is it called when one player scores three goals in a match?",
+    "answer": "A hat-trick"
+  },
+  {
+    "id": "sport-085",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which part of the body may outfield soccer players not use to touch the ball?",
+    "answer": "Their hands"
+  },
+  {
+    "id": "sport-086",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which sport is played with a bat, a ball and wickets?",
+    "answer": "Cricket"
+  },
+  {
+    "id": "sport-087",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "American star Simone Biles is famous in which sport?",
+    "answer": "Gymnastics"
+  },
+  {
+    "id": "sport-088",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "How many players are there in a cricket team?",
+    "answer": "Eleven"
+  },
+  {
+    "id": "sport-089",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport do players try to get strikes and spares?",
+    "answer": "Ten-pin bowling"
+  },
+  {
+    "id": "sport-090",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "How long does a normal soccer match last, not counting extra time?",
+    "answer": "Ninety minutes"
+  },
+  {
+    "id": "sport-091",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which racket sport do two players hit a ball against the walls of a closed court?",
+    "answer": "Squash"
+  },
+  {
+    "id": "sport-092",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What do golfers call the sticks they use to hit the ball?",
+    "answer": "Clubs"
+  },
+  {
+    "id": "sport-093",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport do jockeys compete?",
+    "answer": "Horse racing"
+  },
+  {
+    "id": "sport-094",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which water sport involves riding waves on a board?",
+    "answer": "Surfing"
+  },
+  {
+    "id": "sport-095",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which sport is played with a high net, often on the beach, hitting the ball with your hands?",
+    "answer": "Volleyball"
+  },
+  {
+    "id": "sport-096",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which sport combines swimming, cycling and running in one race?",
+    "answer": "Triathlon"
+  },
+  {
+    "id": "sport-097",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which sport is played with small paddles and a light ball on a table?",
+    "answer": "Table tennis"
+  },
+  {
+    "id": "sport-098",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which country won the 2023 Rugby World Cup?",
+    "answer": "South Africa"
+  },
+  {
+    "id": "sport-099",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What is the nickname of New Zealand's national rugby team?",
+    "answer": "The All Blacks"
+  },
+  {
+    "id": "sport-100",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which city hosted the 2024 Summer Olympics?",
+    "answer": "Paris"
+  },
+  {
+    "id": "sport-101",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Who is the official in charge of a soccer match on the field?",
+    "answer": "The referee"
+  },
+  {
+    "id": "sport-102",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which game would you say \"checkmate\"?",
+    "answer": "Chess"
+  },
+  {
+    "id": "sport-103",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Soccer star Neymar comes from which country?",
+    "answer": "Brazil"
+  },
+  {
+    "id": "sport-104",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Soccer star Kylian Mbappé plays for which national team?",
+    "answer": "France"
+  },
+  {
+    "id": "sport-105",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What shape is a rugby ball?",
+    "answer": "Oval"
+  },
+  {
+    "id": "sport-106",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which winter sport do teams slide heavy stones across the ice towards a target?",
+    "answer": "Curling"
+  },
+  {
+    "id": "sport-107",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "Which soccer player is allowed to handle the ball inside the penalty area?",
+    "answer": "The goalkeeper"
+  },
+  {
+    "id": "sport-108",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "What do you call a match that ends with both teams on the same score?",
+    "answer": "A draw"
+  },
+  {
+    "id": "sport-109",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which kind of race do runners pass a baton to each other?",
+    "answer": "A relay race"
+  },
+  {
+    "id": "sport-110",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which country is the club Real Madrid based?",
+    "answer": "Spain"
+  },
+  {
+    "id": "sport-111",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport can a knockout match be decided by a penalty shootout?",
+    "answer": "Soccer"
+  },
+  {
+    "id": "sport-112",
+    "category": "Sport",
+    "difficulty": "easy",
+    "question": "In which sport does a caddie carry the player's bag?",
+    "answer": "Golf"
+  },
+  {
+    "id": "sport-113",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many players does a volleyball team have on the court?",
+    "answer": "Six"
+  },
+  {
+    "id": "sport-114",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Tennis star Novak Djokovic comes from which country?",
+    "answer": "Serbia"
+  },
+  {
+    "id": "sport-115",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In soccer, what word is often used for a score of zero?",
+    "answer": "Nil"
+  },
+  {
+    "id": "sport-116",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In which country were the modern rules of soccer first written down?",
+    "answer": "England"
+  },
+  {
+    "id": "sport-117",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What is the name of the trophy awarded to the Rugby World Cup winners?",
+    "answer": "The Webb Ellis Cup"
+  },
+  {
+    "id": "sport-118",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which athletics event involves throwing a heavy metal ball?",
+    "answer": "Shot put"
+  },
+  {
+    "id": "sport-119",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which South African rugby team is based in Durban?",
+    "answer": "The Sharks"
+  },
+  {
+    "id": "sport-120",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which country did the Springboks beat in the 2023 Rugby World Cup final?",
+    "answer": "New Zealand"
+  },
+  {
+    "id": "sport-121",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What is the nickname of Australia's national rugby team?",
+    "answer": "The Wallabies"
+  },
+  {
+    "id": "sport-122",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which city will host the 2028 Summer Olympics?",
+    "answer": "Los Angeles"
+  },
+  {
+    "id": "sport-123",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many points is a try worth in rugby union?",
+    "answer": "Five"
+  },
+  {
+    "id": "sport-124",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In basketball, how many points is a shot from behind the arc worth?",
+    "answer": "Three"
+  },
+  {
+    "id": "sport-125",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Bafana Bafana captain also captained the English club Leeds United?",
+    "answer": "Lucas Radebe"
+  },
+  {
+    "id": "sport-126",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What shape is a boxing ring, despite its name?",
+    "answer": "Square"
+  },
+  {
+    "id": "sport-127",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In tennis, what is a serve that the opponent cannot even touch called?",
+    "answer": "An ace"
+  },
+  {
+    "id": "sport-128",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What sport is held at the Kyalami circuit in Midrand?",
+    "answer": "Motor racing"
+  },
+  {
+    "id": "sport-129",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What is the name of South Africa's main provincial rugby competition, first played in 1892?",
+    "answer": "The Currie Cup"
+  },
+  {
+    "id": "sport-130",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which famous golf tournament at Augusta gives its winner a green jacket?",
+    "answer": "The Masters"
+  },
+  {
+    "id": "sport-131",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Proteas fast bowler was nicknamed the \"Steyn Gun\"?",
+    "answer": "Dale Steyn"
+  },
+  {
+    "id": "sport-132",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Who captained the Proteas to victory in the 2025 World Test Championship final?",
+    "answer": "Temba Bavuma"
+  },
+  {
+    "id": "sport-133",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What is the nickname of Orlando Pirates?",
+    "answer": "The Buccaneers"
+  },
+  {
+    "id": "sport-134",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Bafana Bafana player scored the opening goal of the 2010 World Cup against Mexico?",
+    "answer": "Siphiwe Tshabalala"
+  },
+  {
+    "id": "sport-135",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In which sport do countries compete for the Davis Cup?",
+    "answer": "Tennis"
+  },
+  {
+    "id": "sport-136",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Cape Town event is one of the biggest timed cycling races in the world?",
+    "answer": "The Cape Town Cycle Tour"
+  },
+  {
+    "id": "sport-137",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In golf, what is the area of short grass around the hole called?",
+    "answer": "The green"
+  },
+  {
+    "id": "sport-138",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "In cricket, what is it called when a bowler takes three wickets with three balls in a row?",
+    "answer": "A hat-trick"
+  },
+  {
+    "id": "sport-139",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which Grand Slam tennis tournament is played on clay in Paris?",
+    "answer": "The French Open"
+  },
+  {
+    "id": "sport-140",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many points is a drop goal worth in rugby union?",
+    "answer": "Three"
+  },
+  {
+    "id": "sport-141",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which coach led the Springboks to the 2019 Rugby World Cup title?",
+    "answer": "Rassie Erasmus"
+  },
+  {
+    "id": "sport-142",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "What was Caster Semenya's main running event?",
+    "answer": "The 800 metres"
+  },
+  {
+    "id": "sport-143",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "How many minutes does a normal rugby union match last?",
+    "answer": "Eighty"
+  },
+  {
+    "id": "sport-144",
+    "category": "Sport",
+    "difficulty": "medium",
+    "question": "Which sports brand is famous for its three stripes?",
+    "answer": "Adidas"
+  },
+  {
+    "id": "sport-145",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "In which sport might a bowler deliver a googly?",
+    "answer": "Cricket"
+  },
+  {
+    "id": "sport-146",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "What is the swimming race that uses all four strokes called?",
+    "answer": "The medley"
+  },
+  {
+    "id": "sport-147",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which fast bowler became the first Black African to play Test cricket for South Africa?",
+    "answer": "Makhaya Ntini"
+  },
+  {
+    "id": "sport-148",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which running race includes hurdles and a water jump?",
+    "answer": "The steeplechase"
+  },
+  {
+    "id": "sport-149",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which country hosted the first FIFA World Cup in 1930?",
+    "answer": "Uruguay"
+  },
+  {
+    "id": "sport-150",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "In which year were the first modern Olympic Games held in Athens?",
+    "answer": "1896"
+  },
+  {
+    "id": "sport-151",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which South African golfer won the Masters in 2011?",
+    "answer": "Charl Schwartzel"
+  },
+  {
+    "id": "sport-152",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which South African tennis player reached the 2017 US Open final?",
+    "answer": "Kevin Anderson"
+  },
+  {
+    "id": "sport-153",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which South African swimmer won breaststroke gold at the 1996 Atlanta Olympics?",
+    "answer": "Penny Heyns"
+  },
+  {
+    "id": "sport-154",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "In darts, what is the centre of the board called?",
+    "answer": "The bullseye"
+  },
+  {
+    "id": "sport-155",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "What is a perfect score in a game of ten-pin bowling?",
+    "answer": "Three hundred"
+  },
+  {
+    "id": "sport-156",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which country won the very first Rugby World Cup in 1987?",
+    "answer": "New Zealand"
+  },
+  {
+    "id": "sport-157",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "What is the name of South Africa's most famous horse race, held in Durban every winter?",
+    "answer": "The Durban July"
+  },
+  {
+    "id": "sport-158",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which athletics event involves throwing a long spear?",
+    "answer": "The javelin"
+  },
+  {
+    "id": "sport-159",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "Which tiny South African boxer, nicknamed \"Baby Jake\", was a world champion?",
+    "answer": "Jacob Matlala"
+  },
+  {
+    "id": "sport-160",
+    "category": "Sport",
+    "difficulty": "hard",
+    "question": "The Ryder Cup is contested between Europe and the United States in which sport?",
+    "answer": "Golf"
   }
 ]

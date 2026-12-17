@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "How many zeros are there in one million?",
     "answer": "Six"
+  },
+  {
+    "id": "gk-081",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many sides does a pentagon have?",
+    "answer": "Five"
+  },
+  {
+    "id": "gk-082",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which colour do you get when you mix red and yellow?",
+    "answer": "Orange"
+  },
+  {
+    "id": "gk-083",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is a baby cow called?",
+    "answer": "A calf"
+  },
+  {
+    "id": "gk-084",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is a group of wolves called?",
+    "answer": "A pack"
+  },
+  {
+    "id": "gk-085",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known as the \"ship of the desert\"?",
+    "answer": "The camel"
+  },
+  {
+    "id": "gk-086",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which flightless black and white bird lives mostly in the cold Southern Hemisphere?",
+    "answer": "The penguin"
+  },
+  {
+    "id": "gk-087",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the evening before Christmas Day called?",
+    "answer": "Christmas Eve"
+  },
+  {
+    "id": "gk-088",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Under which Christmas plant are people supposed to kiss?",
+    "answer": "Mistletoe"
+  },
+  {
+    "id": "gk-089",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many days of Christmas are there in the famous carol?",
+    "answer": "Twelve"
+  },
+  {
+    "id": "gk-090",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What do we call a period of one hundred years?",
+    "answer": "A century"
+  },
+  {
+    "id": "gk-091",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many things are there in a dozen?",
+    "answer": "Twelve"
+  },
+  {
+    "id": "gk-092",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which colour do you get when you mix blue and red?",
+    "answer": "Purple"
+  },
+  {
+    "id": "gk-093",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which Italian dish is a flat dough base topped with tomato and cheese?",
+    "answer": "Pizza"
+  },
+  {
+    "id": "gk-094",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which fast-food chain has a clown mascot called Ronald?",
+    "answer": "McDonald's"
+  },
+  {
+    "id": "gk-095",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which fast-food chain is famous for Colonel Sanders and fried chicken?",
+    "answer": "KFC"
+  },
+  {
+    "id": "gk-096",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which messaging app has a white phone in a green speech bubble as its logo?",
+    "answer": "WhatsApp"
+  },
+  {
+    "id": "gk-097",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which photo app, owned by Meta, is famous for Stories and Reels?",
+    "answer": "Instagram"
+  },
+  {
+    "id": "gk-098",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which streaming service has a red letter N as its logo?",
+    "answer": "Netflix"
+  },
+  {
+    "id": "gk-099",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which Nintendo console can be played on a TV or as a handheld?",
+    "answer": "The Nintendo Switch"
+  },
+  {
+    "id": "gk-100",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which mobile game is all about matching and crushing coloured sweets?",
+    "answer": "Candy Crush"
+  },
+  {
+    "id": "gk-101",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the famous twisting puzzle cube with coloured squares called?",
+    "answer": "The Rubik's Cube"
+  },
+  {
+    "id": "gk-102",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the home of a bee colony called?",
+    "answer": "A hive"
+  },
+  {
+    "id": "gk-103",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which number is often thought of as unlucky?",
+    "answer": "Thirteen"
+  },
+  {
+    "id": "gk-104",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What does \"ASAP\" stand for?",
+    "answer": "As soon as possible"
+  },
+  {
+    "id": "gk-105",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What does \"DIY\" stand for?",
+    "answer": "Do it yourself"
+  },
+  {
+    "id": "gk-106",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "In text messages, what does \"IDK\" mean?",
+    "answer": "I don't know"
+  },
+  {
+    "id": "gk-107",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "In text messages, what does \"BRB\" mean?",
+    "answer": "Be right back"
+  },
+  {
+    "id": "gk-108",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the day after Christmas Day called in South Africa and Britain?",
+    "answer": "Boxing Day"
+  },
+  {
+    "id": "gk-109",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "In which month is Halloween?",
+    "answer": "October"
+  },
+  {
+    "id": "gk-110",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the plural of goose?",
+    "answer": "Geese"
+  },
+  {
+    "id": "gk-111",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Who wrote the Harry Potter books?",
+    "answer": "J.K. Rowling"
+  },
+  {
+    "id": "gk-112",
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "On which date is Valentine's Day?",
+    "answer": "14 February"
+  },
+  {
+    "id": "gk-113",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is a word with the same meaning as another word called?",
+    "answer": "A synonym"
+  },
+  {
+    "id": "gk-114",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many sides does a heptagon have?",
+    "answer": "Seven"
+  },
+  {
+    "id": "gk-115",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which bird is the fastest in the world when diving?",
+    "answer": "The peregrine falcon"
+  },
+  {
+    "id": "gk-116",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the largest member of the cat family?",
+    "answer": "The tiger"
+  },
+  {
+    "id": "gk-117",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is a female fox called?",
+    "answer": "A vixen"
+  },
+  {
+    "id": "gk-118",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is a group of fish swimming together called?",
+    "answer": "A school, or shoal"
+  },
+  {
+    "id": "gk-119",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the plural of cactus?",
+    "answer": "Cacti"
+  },
+  {
+    "id": "gk-120",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which daily online word game gives you six tries to guess a five-letter word?",
+    "answer": "Wordle"
+  },
+  {
+    "id": "gk-121",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "In the radio alphabet that starts Alpha, Bravo, which word stands for the letter C?",
+    "answer": "Charlie"
+  },
+  {
+    "id": "gk-122",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which number does the Roman numeral X stand for?",
+    "answer": "Ten"
+  },
+  {
+    "id": "gk-123",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Who was the king of the gods in Greek mythology?",
+    "answer": "Zeus"
+  },
+  {
+    "id": "gk-124",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What are you being asked to do when an invitation says R S V P?",
+    "answer": "Reply to say if you are coming"
+  },
+  {
+    "id": "gk-125",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "In text messages, what does \"TBH\" stand for?",
+    "answer": "To be honest"
+  },
+  {
+    "id": "gk-126",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "In text messages, what does \"NGL\" stand for?",
+    "answer": "Not gonna lie"
+  },
+  {
+    "id": "gk-127",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Feta cheese comes from which country?",
+    "answer": "Greece"
+  },
+  {
+    "id": "gk-128",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "The rice dish paella comes from which country?",
+    "answer": "Spain"
+  },
+  {
+    "id": "gk-129",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which nut is used to make Nutella?",
+    "answer": "Hazelnuts"
+  },
+  {
+    "id": "gk-130",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which spice gives curry its bright yellow colour?",
+    "answer": "Turmeric"
+  },
+  {
+    "id": "gk-131",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is tofu made from?",
+    "answer": "Soya beans"
+  },
+  {
+    "id": "gk-132",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Raisins are dried versions of which fruit?",
+    "answer": "Grapes"
+  },
+  {
+    "id": "gk-133",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which wedding anniversary is celebrated after fifty years?",
+    "answer": "Golden"
+  },
+  {
+    "id": "gk-134",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which Italian car brand has a charging bull as its logo?",
+    "answer": "Lamborghini"
+  },
+  {
+    "id": "gk-135",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which car brand has a three-pointed star as its logo?",
+    "answer": "Mercedes-Benz"
+  },
+  {
+    "id": "gk-136",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which chess piece moves in an L shape?",
+    "answer": "The knight"
+  },
+  {
+    "id": "gk-137",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which is the most powerful piece in chess?",
+    "answer": "The queen"
+  },
+  {
+    "id": "gk-138",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is claustrophobia a fear of?",
+    "answer": "Small or enclosed spaces"
+  },
+  {
+    "id": "gk-139",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many animals are there in the Chinese zodiac?",
+    "answer": "Twelve"
+  },
+  {
+    "id": "gk-140",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which fictional detective lived at 221B Baker Street?",
+    "answer": "Sherlock Holmes"
+  },
+  {
+    "id": "gk-141",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote \"Charlie and the Chocolate Factory\"?",
+    "answer": "Roald Dahl"
+  },
+  {
+    "id": "gk-142",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What do we call someone who eats no animal products at all?",
+    "answer": "A vegan"
+  },
+  {
+    "id": "gk-143",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Origami is the Japanese art of doing what?",
+    "answer": "Folding paper"
+  },
+  {
+    "id": "gk-144",
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the Japanese art of growing miniature trees in pots called?",
+    "answer": "Bonsai"
+  },
+  {
+    "id": "gk-145",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "How many minutes are there in a day?",
+    "answer": "One thousand four hundred and forty"
+  },
+  {
+    "id": "gk-146",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Who was the Greek goddess of wisdom?",
+    "answer": "Athena"
+  },
+  {
+    "id": "gk-147",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What do you call a person who speaks many languages?",
+    "answer": "A polyglot"
+  },
+  {
+    "id": "gk-148",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "The word \"emoji\" comes from which language?",
+    "answer": "Japanese"
+  },
+  {
+    "id": "gk-149",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "How many pieces does each player start with in chess?",
+    "answer": "Sixteen"
+  },
+  {
+    "id": "gk-150",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the word for an extreme fear of heights?",
+    "answer": "Acrophobia"
+  },
+  {
+    "id": "gk-151",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a one-hundredth anniversary called?",
+    "answer": "A centenary"
+  },
+  {
+    "id": "gk-152",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Who wrote \"The Lion, the Witch and the Wardrobe\"?",
+    "answer": "C.S. Lewis"
+  },
+  {
+    "id": "gk-153",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "From which African language does the English word \"safari\" come?",
+    "answer": "Swahili"
+  },
+  {
+    "id": "gk-154",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What does a philatelist collect?",
+    "answer": "Stamps"
+  },
+  {
+    "id": "gk-155",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a word made from the first letters of other words, like NASA, called?",
+    "answer": "An acronym"
+  },
+  {
+    "id": "gk-156",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a haiku?",
+    "answer": "A short Japanese poem"
+  },
+  {
+    "id": "gk-157",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a group of flamingos called?",
+    "answer": "A flamboyance"
+  },
+  {
+    "id": "gk-158",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the hole in a sewing needle called?",
+    "answer": "The eye"
+  },
+  {
+    "id": "gk-159",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is a baby hare called?",
+    "answer": "A leveret"
+  },
+  {
+    "id": "gk-160",
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the name of the savoury fifth basic taste?",
+    "answer": "Umami"
   }
 ]

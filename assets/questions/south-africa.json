@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "In which province is the Sun City resort?",
     "answer": "North West"
+  },
+  {
+    "id": "sa-081",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is potjiekos?",
+    "answer": "A stew cooked slowly in a three-legged iron pot"
+  },
+  {
+    "id": "sa-082",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is a braaibroodjie?",
+    "answer": "A toasted sandwich cooked on the braai"
+  },
+  {
+    "id": "sa-083",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of dried thin sausage, a cousin of biltong?",
+    "answer": "Droëwors"
+  },
+  {
+    "id": "sa-084",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What fruit do South Africans call a naartjie?",
+    "answer": "A tangerine"
+  },
+  {
+    "id": "sa-085",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is a stoep?",
+    "answer": "A veranda or porch"
+  },
+  {
+    "id": "sa-086",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "When a South African says \"just now\", what do they usually mean?",
+    "answer": "Later, at some point"
+  },
+  {
+    "id": "sa-087",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Who would a South African call \"tannie\"?",
+    "answer": "An older woman, like an auntie"
+  },
+  {
+    "id": "sa-088",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a soft drink?",
+    "answer": "A cooldrink"
+  },
+  {
+    "id": "sa-089",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What feeling do South Africans show when they say \"ag shame\"?",
+    "answer": "Sympathy"
+  },
+  {
+    "id": "sa-090",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Who are South Africans talking to when they say \"bru\"?",
+    "answer": "A friend, like a brother"
+  },
+  {
+    "id": "sa-091",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the veld?",
+    "answer": "Open grassland or countryside"
+  },
+  {
+    "id": "sa-092",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Nik Naks are what kind of snack?",
+    "answer": "Cheesy maize puffs"
+  },
+  {
+    "id": "sa-093",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which loud grey ibis is famous for waking South Africans up in the morning?",
+    "answer": "The hadeda"
+  },
+  {
+    "id": "sa-094",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which Johannesburg theme park is built around an old gold mine?",
+    "answer": "Gold Reef City"
+  },
+  {
+    "id": "sa-095",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which Cape Town neighbourhood is famous for its brightly painted houses?",
+    "answer": "Bo-Kaap"
+  },
+  {
+    "id": "sa-096",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of South Africa's best-known satellite TV service?",
+    "answer": "DStv"
+  },
+  {
+    "id": "sa-097",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What does the Afrikaans word \"dankie\" mean?",
+    "answer": "Thank you"
+  },
+  {
+    "id": "sa-098",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which South African language, spoken by Nelson Mandela, is famous for its click sounds?",
+    "answer": "isiXhosa"
+  },
+  {
+    "id": "sa-099",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is the name of Johannesburg's main international airport?",
+    "answer": "O.R. Tambo International"
+  },
+  {
+    "id": "sa-100",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "In which season is Christmas in South Africa?",
+    "answer": "Summer"
+  },
+  {
+    "id": "sa-101",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which cured pork joint is a favourite at South African Christmas lunches?",
+    "answer": "Gammon"
+  },
+  {
+    "id": "sa-102",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "Which isiZulu greeting means \"I see you\"?",
+    "answer": "Sawubona"
+  },
+  {
+    "id": "sa-103",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What does a South African mean when they shout \"eina\"?",
+    "answer": "Ouch"
+  },
+  {
+    "id": "sa-104",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is a boerie roll?",
+    "answer": "A boerewors sausage in a bread roll"
+  },
+  {
+    "id": "sa-105",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans usually dunk their rusks into?",
+    "answer": "Coffee or tea"
+  },
+  {
+    "id": "sa-106",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call the minibuses used for public transport?",
+    "answer": "Taxis"
+  },
+  {
+    "id": "sa-107",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a swimming costume?",
+    "answer": "A cozzie"
+  },
+  {
+    "id": "sa-108",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What colour is creme soda in South Africa?",
+    "answer": "Green"
+  },
+  {
+    "id": "sa-109",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What is Chappies?",
+    "answer": "A bubble gum"
+  },
+  {
+    "id": "sa-110",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a plastic shopping bag?",
+    "answer": "A packet"
+  },
+  {
+    "id": "sa-111",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What does the Afrikaans word \"skrik\" mean?",
+    "answer": "A fright"
+  },
+  {
+    "id": "sa-112",
+    "category": "South Africa",
+    "difficulty": "easy",
+    "question": "What do South Africans call a car horn?",
+    "answer": "A hooter"
+  },
+  {
+    "id": "sa-113",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is samp?",
+    "answer": "Dried, crushed maize kernels"
+  },
+  {
+    "id": "sa-114",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Amagwinya is another name for which fried treat?",
+    "answer": "Vetkoek"
+  },
+  {
+    "id": "sa-115",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which Afrikaans word, starting with J, do South Africans say when something is amazing or shocking?",
+    "answer": "Jislaaik"
+  },
+  {
+    "id": "sa-116",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What does \"a sho't left\" mean in South African slang?",
+    "answer": "A short local trip, or a quick drop-off"
+  },
+  {
+    "id": "sa-117",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What does it mean to have a babbelas?",
+    "answer": "To have a hangover"
+  },
+  {
+    "id": "sa-118",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What does it mean to \"skinner\" about someone?",
+    "answer": "To gossip"
+  },
+  {
+    "id": "sa-119",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which greeting, popular in Cape Town, means \"hey\" or \"hello\"?",
+    "answer": "Aweh"
+  },
+  {
+    "id": "sa-120",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is a dorp?",
+    "answer": "A small country town"
+  },
+  {
+    "id": "sa-121",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which chocolate-covered marshmallow treat by Beacon is popular at Easter?",
+    "answer": "Mallow Eggs"
+  },
+  {
+    "id": "sa-122",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which Bakers biscuit is a chocolate-coated coconut biscuit with chocolate filling?",
+    "answer": "Romany Creams"
+  },
+  {
+    "id": "sa-123",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which South African company makes Tennis biscuits and Romany Creams?",
+    "answer": "Bakers"
+  },
+  {
+    "id": "sa-124",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is a dassie also called?",
+    "answer": "A rock hyrax"
+  },
+  {
+    "id": "sa-125",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which South African bird is named after its call that sounds like \"go away\"?",
+    "answer": "The grey go-away-bird"
+  },
+  {
+    "id": "sa-126",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is the name of the huge winter migration of sardines along the KwaZulu-Natal coast?",
+    "answer": "The Sardine Run"
+  },
+  {
+    "id": "sa-127",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is the name of the marine theme park on the Durban beachfront?",
+    "answer": "uShaka Marine World"
+  },
+  {
+    "id": "sa-128",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "In which province is Addo Elephant National Park?",
+    "answer": "Eastern Cape"
+  },
+  {
+    "id": "sa-129",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which famous winding coastal road runs between Hout Bay and Noordhoek?",
+    "answer": "Chapman's Peak Drive"
+  },
+  {
+    "id": "sa-130",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which huge granite monument near Pretoria honours the Voortrekkers?",
+    "answer": "The Voortrekker Monument"
+  },
+  {
+    "id": "sa-131",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which famous caves are near Oudtshoorn?",
+    "answer": "The Cango Caves"
+  },
+  {
+    "id": "sa-132",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What is lobola?",
+    "answer": "Payment made by a groom's family to the bride's family"
+  },
+  {
+    "id": "sa-133",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "The Ndebele people are famous for which kind of art on their homes?",
+    "answer": "Colourful geometric wall paintings"
+  },
+  {
+    "id": "sa-134",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Gumboot dancing started among which workers?",
+    "answer": "Mineworkers"
+  },
+  {
+    "id": "sa-135",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which South African comic strip follows Madam and her domestic worker Eve?",
+    "answer": "Madam and Eve"
+  },
+  {
+    "id": "sa-136",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What do the letters S A B C stand for?",
+    "answer": "South African Broadcasting Corporation"
+  },
+  {
+    "id": "sa-137",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "How do you say \"thank you\" in isiZulu?",
+    "answer": "Ngiyabonga"
+  },
+  {
+    "id": "sa-138",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which Big Five animal appears on the R200 banknote?",
+    "answer": "The leopard"
+  },
+  {
+    "id": "sa-139",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which national road links Johannesburg and Durban?",
+    "answer": "The N3"
+  },
+  {
+    "id": "sa-140",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What nickname is given to the strong south-easterly wind in Cape Town?",
+    "answer": "The Cape Doctor"
+  },
+  {
+    "id": "sa-141",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which South African city is in the eThekwini metro?",
+    "answer": "Durban"
+  },
+  {
+    "id": "sa-142",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which South African city is in the Tshwane metro?",
+    "answer": "Pretoria"
+  },
+  {
+    "id": "sa-143",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "Which dry region of South Africa is famous for its lamb?",
+    "answer": "The Karoo"
+  },
+  {
+    "id": "sa-144",
+    "category": "South Africa",
+    "difficulty": "medium",
+    "question": "What does \"hayibo\" express in South African slang?",
+    "answer": "Surprise or disbelief"
+  },
+  {
+    "id": "sa-145",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is the name of the spiced Cape Malay doughnut that is a cousin of the koeksister?",
+    "answer": "The koesister"
+  },
+  {
+    "id": "sa-146",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is mogodu?",
+    "answer": "Tripe"
+  },
+  {
+    "id": "sa-147",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which KwaZulu-Natal park is the oldest proclaimed game reserve in Africa?",
+    "answer": "Hluhluwe-iMfolozi Park"
+  },
+  {
+    "id": "sa-148",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "In which Eastern Cape city is the National Arts Festival held every year?",
+    "answer": "Makhanda"
+  },
+  {
+    "id": "sa-149",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which World Heritage wetland park in KwaZulu-Natal includes Lake St Lucia?",
+    "answer": "iSimangaliso Wetland Park"
+  },
+  {
+    "id": "sa-150",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is the name of the traditional Zulu dance with high kicks and stamping?",
+    "answer": "Indlamu"
+  },
+  {
+    "id": "sa-151",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is South Africa's largest natural freshwater lake?",
+    "answer": "Lake Sibaya"
+  },
+  {
+    "id": "sa-152",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which bird with outstretched wings appears on South Africa's coat of arms?",
+    "answer": "The secretary bird"
+  },
+  {
+    "id": "sa-153",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "On which date is Tweede Nuwejaar celebrated in Cape Town?",
+    "answer": "2 January"
+  },
+  {
+    "id": "sa-154",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is South Africa's smallest antelope?",
+    "answer": "The blue duiker"
+  },
+  {
+    "id": "sa-155",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Which mountain range lies between Pretoria and Rustenburg?",
+    "answer": "The Magaliesberg"
+  },
+  {
+    "id": "sa-156",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "Where does the nine-metre bronze statue of Nelson Mandela stand in Pretoria?",
+    "answer": "At the Union Buildings"
+  },
+  {
+    "id": "sa-157",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is the name of the metro municipality that includes East London?",
+    "answer": "Buffalo City"
+  },
+  {
+    "id": "sa-158",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is a kraal?",
+    "answer": "An enclosure for livestock"
+  },
+  {
+    "id": "sa-159",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What is the Afrikaans word for a farmer?",
+    "answer": "Boer"
+  },
+  {
+    "id": "sa-160",
+    "category": "South Africa",
+    "difficulty": "hard",
+    "question": "What does the isiZulu word \"kusasa\" mean?",
+    "answer": "Tomorrow"
   }
 ]

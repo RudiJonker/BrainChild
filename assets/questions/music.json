@@ -558,5 +558,565 @@
     "difficulty": "hard",
     "question": "Which Australian rock band recorded \"Thunderstruck\" and \"Back in Black\"?",
     "answer": "AC/DC"
+  },
+  {
+    "id": "music-081",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer is famous for the Christmas hit \"All I Want for Christmas Is You\"?",
+    "answer": "Mariah Carey"
+  },
+  {
+    "id": "music-082",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which eighties duo, featuring George Michael, released \"Last Christmas\"?",
+    "answer": "Wham!"
+  },
+  {
+    "id": "music-083",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Christmas song begins with the words \"Dashing through the snow\"?",
+    "answer": "Jingle Bells"
+  },
+  {
+    "id": "music-084",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released \"Thank U, Next\" in 2018?",
+    "answer": "Ariana Grande"
+  },
+  {
+    "id": "music-085",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Canadian singer recorded \"Señorita\" with Camila Cabello?",
+    "answer": "Shawn Mendes"
+  },
+  {
+    "id": "music-086",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which former One Direction member released \"As It Was\" in 2022?",
+    "answer": "Harry Styles"
+  },
+  {
+    "id": "music-087",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which American band had hits with \"Radioactive\" and \"Believer\"?",
+    "answer": "Imagine Dragons"
+  },
+  {
+    "id": "music-088",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which band recorded \"Moves Like Jagger\" with Christina Aguilera?",
+    "answer": "Maroon 5"
+  },
+  {
+    "id": "music-089",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which rapper is nicknamed \"Mr. Worldwide\"?",
+    "answer": "Pitbull"
+  },
+  {
+    "id": "music-090",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which group had a huge party hit with \"I Gotta Feeling\" in 2009?",
+    "answer": "The Black Eyed Peas"
+  },
+  {
+    "id": "music-091",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Korean singer had a worldwide hit with \"Gangnam Style\"?",
+    "answer": "Psy"
+  },
+  {
+    "id": "music-092",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer recorded \"Can't Stop the Feeling!\" for the movie \"Trolls\"?",
+    "answer": "Justin Timberlake"
+  },
+  {
+    "id": "music-093",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which British-Albanian singer released \"Levitating\" and \"Don't Start Now\"?",
+    "answer": "Dua Lipa"
+  },
+  {
+    "id": "music-094",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "In which language is the hit song \"Despacito\" sung?",
+    "answer": "Spanish"
+  },
+  {
+    "id": "music-095",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer's song \"Never Gonna Give You Up\" became the famous \"Rickroll\" prank?",
+    "answer": "Rick Astley"
+  },
+  {
+    "id": "music-096",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which music streaming service was started in Sweden?",
+    "answer": "Spotify"
+  },
+  {
+    "id": "music-097",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Reggae music comes from which country?",
+    "answer": "Jamaica"
+  },
+  {
+    "id": "music-098",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Canadian singer had a hit with \"Call Me Maybe\"?",
+    "answer": "Carly Rae Jepsen"
+  },
+  {
+    "id": "music-099",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released the hit \"Espresso\" in 2024?",
+    "answer": "Sabrina Carpenter"
+  },
+  {
+    "id": "music-100",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "How many musicians are there in a trio?",
+    "answer": "Three"
+  },
+  {
+    "id": "music-101",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which South African rapper had a hit with \"John Cena\" in 2019?",
+    "answer": "Sho Madjozi"
+  },
+  {
+    "id": "music-102",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which rapper starred in the film \"8 Mile\"?",
+    "answer": "Eminem"
+  },
+  {
+    "id": "music-103",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Barbadian singer founded the make-up brand Fenty Beauty?",
+    "answer": "Rihanna"
+  },
+  {
+    "id": "music-104",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which instrument includes a snare, a bass and cymbals?",
+    "answer": "The drums"
+  },
+  {
+    "id": "music-105",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which singer released the album \"1989\"?",
+    "answer": "Taylor Swift"
+  },
+  {
+    "id": "music-106",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "What do you call a song performed by two singers?",
+    "answer": "A duet"
+  },
+  {
+    "id": "music-107",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "How many members are there in BTS?",
+    "answer": "Seven"
+  },
+  {
+    "id": "music-108",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which string instrument is played with a bow and held under the chin?",
+    "answer": "The violin"
+  },
+  {
+    "id": "music-109",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "What do you call the person who leads an orchestra with a baton?",
+    "answer": "The conductor"
+  },
+  {
+    "id": "music-110",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which female rapper is known for \"Super Bass\" and \"Starships\"?",
+    "answer": "Nicki Minaj"
+  },
+  {
+    "id": "music-111",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "What do DJs traditionally use to play and mix vinyl records?",
+    "answer": "Turntables"
+  },
+  {
+    "id": "music-112",
+    "category": "Music",
+    "difficulty": "easy",
+    "question": "Which Australian singer often hides her face behind a big two-tone wig?",
+    "answer": "Sia"
+  },
+  {
+    "id": "music-113",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Canadian crooner is famous for his Christmas albums?",
+    "answer": "Michael Bublé"
+  },
+  {
+    "id": "music-114",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Ed Sheeran released \"Merry Christmas\" in 2021 with which music legend?",
+    "answer": "Elton John"
+  },
+  {
+    "id": "music-115",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer starred in the Disney Channel show \"Wizards of Waverly Place\"?",
+    "answer": "Selena Gomez"
+  },
+  {
+    "id": "music-116",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which rapper sang \"Sunflower\" with Swae Lee for \"Spider-Man: Into the Spider-Verse\"?",
+    "answer": "Post Malone"
+  },
+  {
+    "id": "music-117",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which rapper and singer had a hit with \"Say So\" in 2020?",
+    "answer": "Doja Cat"
+  },
+  {
+    "id": "music-118",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer released \"Kill Bill\" from the album \"SOS\"?",
+    "answer": "SZA"
+  },
+  {
+    "id": "music-119",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer had a 2011 hit with \"Somebody That I Used to Know\"?",
+    "answer": "Gotye"
+  },
+  {
+    "id": "music-120",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Jamaican dancehall star had hits with \"Temperature\" and \"Get Busy\"?",
+    "answer": "Sean Paul"
+  },
+  {
+    "id": "music-121",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which British singer had a hit with \"Stay With Me\" in 2014?",
+    "answer": "Sam Smith"
+  },
+  {
+    "id": "music-122",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Who was the very first winner of \"American Idol\"?",
+    "answer": "Kelly Clarkson"
+  },
+  {
+    "id": "music-123",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Who is the lead singer of The Rolling Stones?",
+    "answer": "Mick Jagger"
+  },
+  {
+    "id": "music-124",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "On which TV talent show was One Direction put together?",
+    "answer": "The X Factor"
+  },
+  {
+    "id": "music-125",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer is known as \"the King of Rock and Roll\"?",
+    "answer": "Elvis Presley"
+  },
+  {
+    "id": "music-126",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which band recorded \"Livin' on a Prayer\"?",
+    "answer": "Bon Jovi"
+  },
+  {
+    "id": "music-127",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which American band recorded the eighties classic \"Africa\"?",
+    "answer": "Toto"
+  },
+  {
+    "id": "music-128",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "What was the name of Taylor Swift's record-breaking tour that ended in 2024?",
+    "answer": "The Eras Tour"
+  },
+  {
+    "id": "music-129",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "The tango dance and music style comes from which country?",
+    "answer": "Argentina"
+  },
+  {
+    "id": "music-130",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "In which English city were the Beatles formed?",
+    "answer": "Liverpool"
+  },
+  {
+    "id": "music-131",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which band released \"Mr. Brightside\"?",
+    "answer": "The Killers"
+  },
+  {
+    "id": "music-132",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which rapper had a hit with \"In Da Club\" in 2003?",
+    "answer": "50 Cent"
+  },
+  {
+    "id": "music-133",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which DJ duo recorded \"Closer\" with Halsey?",
+    "answer": "The Chainsmokers"
+  },
+  {
+    "id": "music-134",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which singer recorded \"Die With a Smile\" with Lady Gaga in 2024?",
+    "answer": "Bruno Mars"
+  },
+  {
+    "id": "music-135",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Nigerian singer had a worldwide hit with \"Calm Down\"?",
+    "answer": "Rema"
+  },
+  {
+    "id": "music-136",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African music style of the nineties includes stars like Mandoza and Arthur Mafokate?",
+    "answer": "Kwaito"
+  },
+  {
+    "id": "music-137",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African reggae star sang \"Prisoner\" and \"Together As One\"?",
+    "answer": "Lucky Dube"
+  },
+  {
+    "id": "music-138",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African kwaito star had a massive hit with \"Nkalakatha\"?",
+    "answer": "Mandoza"
+  },
+  {
+    "id": "music-139",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which kwaito group recorded \"Shibobo\" with soccer star Benni McCarthy?",
+    "answer": "TKZee"
+  },
+  {
+    "id": "music-140",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African singer released the hit album \"Loliwe\" in 2011?",
+    "answer": "Zahara"
+  },
+  {
+    "id": "music-141",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which Durban rapper released \"Hell Naw\" and \"SMA\"?",
+    "answer": "Nasty C"
+  },
+  {
+    "id": "music-142",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which South African rapper released \"Ngud'\" featuring Cassper Nyovest?",
+    "answer": "Kwesta"
+  },
+  {
+    "id": "music-143",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which brass instrument has a long sliding tube?",
+    "answer": "The trombone"
+  },
+  {
+    "id": "music-144",
+    "category": "Music",
+    "difficulty": "medium",
+    "question": "Which amapiano DJ went viral in 2021 dancing to the song \"Adiwele\"?",
+    "answer": "Uncle Waffles"
+  },
+  {
+    "id": "music-145",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "In which language was the carol \"Silent Night\" originally written?",
+    "answer": "German"
+  },
+  {
+    "id": "music-146",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which charity supergroup recorded \"Do They Know It's Christmas?\" in 1984?",
+    "answer": "Band Aid"
+  },
+  {
+    "id": "music-147",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "What is the name of Billie Eilish's brother, who produces her music?",
+    "answer": "Finneas"
+  },
+  {
+    "id": "music-148",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "What is the largest string instrument in a standard orchestra?",
+    "answer": "The double bass"
+  },
+  {
+    "id": "music-149",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "What is the African instrument with metal keys plucked by the thumbs called?",
+    "answer": "The mbira, or thumb piano"
+  },
+  {
+    "id": "music-150",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which American city is known as the home of country music?",
+    "answer": "Nashville"
+  },
+  {
+    "id": "music-151",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Nigerian star won a Grammy in 2021 for the album \"Twice as Tall\"?",
+    "answer": "Burna Boy"
+  },
+  {
+    "id": "music-152",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which South African flautist won a 2023 Grammy for \"Bayethe\" with Zakes Bantwini and Nomcebo?",
+    "answer": "Wouter Kellerman"
+  },
+  {
+    "id": "music-153",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which South African singer, nicknamed Thandeka, sang \"World in Union\" at the 1995 Rugby World Cup?",
+    "answer": "PJ Powers"
+  },
+  {
+    "id": "music-154",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Afrikaans rock singer had a hit with \"Afrikaners is Plesierig\"?",
+    "answer": "Karen Zoid"
+  },
+  {
+    "id": "music-155",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which South African band had a hit with \"Indigo Girl\"?",
+    "answer": "Watershed"
+  },
+  {
+    "id": "music-156",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Who was the original lead singer of Freshlyground?",
+    "answer": "Zolani Mahola"
+  },
+  {
+    "id": "music-157",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which rapper first became famous as an actor on the teen drama \"Degrassi\"?",
+    "answer": "Drake"
+  },
+  {
+    "id": "music-158",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "Which Spanish duo recorded the dance hit \"Macarena\"?",
+    "answer": "Los del Río"
+  },
+  {
+    "id": "music-159",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "What is a group of eight musicians called?",
+    "answer": "An octet"
+  },
+  {
+    "id": "music-160",
+    "category": "Music",
+    "difficulty": "hard",
+    "question": "In music, which Italian word means \"play softly\"?",
+    "answer": "Piano"
   }
 ]
